@@ -128,28 +128,77 @@ def article_text(url):
     return " ".join(p for p in paras if len(p) > 40)
 
 
-def translate(text):
-    """Translate with Google's free web endpoint; on any failure keep the original."""
-    if not TRANSLATE_TO or not text:
-        return text
+def google_batch(lines):
+    """Translate several one-line strings in one request (newline-separated)."""
+    data = urllib.parse.urlencode({"q": "\n".join(lines)}).encode()
+    url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&dt=t"
+           f"&tl={TRANSLATE_TO}")
+    for wait in (0, 3, 8, 20):
+        time.sleep(wait)
+        try:
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                res = json.loads(r.read())
+            out = "".join(seg[0] for seg in res[0] if seg and seg[0]).split("\n")
+            if len(out) == len(lines):
+                return [o.strip() or s for o, s in zip(out, lines)]
+            print(f"[warn] translate: got {len(out)} lines for {len(lines)}", file=sys.stderr)
+            return None
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                print(f"[warn] translate: {e}", file=sys.stderr)
+                return None
+        except Exception as e:
+            print(f"[warn] translate: {e}", file=sys.stderr)
+            return None
+    print("[warn] translate: rate limited", file=sys.stderr)
+    return None
+
+
+def mymemory(text):
+    """Fallback translator, one short string at a time."""
     try:
-        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&dt=t"
-               f"&tl={TRANSLATE_TO}&q=" + urllib.parse.quote(text[:1800]))
-        data = json.loads(fetch(url))
-        return "".join(seg[0] for seg in data[0] if seg and seg[0]) or text
+        src = "ro" if re.search(r"[ăâîșşțţ]", text, re.I) else "en"
+        url = ("https://api.mymemory.translated.net/get?langpair=" + src + "|" + TRANSLATE_TO
+               + "&q=" + urllib.parse.quote(text[:480]))
+        res = json.loads(fetch(url))
+        t = (res.get("responseData") or {}).get("translatedText") or ""
+        return t if t and res.get("responseStatus") == 200 else text
     except Exception as e:
-        print(f"[warn] translate: {e}", file=sys.stderr)
+        print(f"[warn] mymemory: {e}", file=sys.stderr)
         return text
+
+
+def translate_all(texts):
+    """Translate a list of one-line strings, batching to keep requests few."""
+    if not TRANSLATE_TO:
+        return texts
+    out, batch, size = [], [], 0
+    def flush():
+        nonlocal batch, size
+        if batch:
+            res = google_batch(batch)
+            out.extend(res if res else [mymemory(t) for t in batch])
+        batch, size = [], 0
+    for t in texts:
+        if size + len(t) > 4000:
+            flush()
+        batch.append(t)
+        size += len(t) + 1
+    flush()
+    return out
 
 
 def enrich(items):
-    """Fill in missing text for Moldovan items, then translate title and text."""
+    """Fill in missing text for Moldovan items, then translate titles and texts."""
     for it in items:
         if not it["text"] and it["source"] in ("BNM", "Минфин") and "/bdi/" not in it["link"]:
             it["text"] = article_text(it["link"])
         it["text"] = shorten(it["text"])
-        it["title"] = translate(it["title"])
-        it["text"] = translate(it["text"])
+    idx = [(i, k) for i, it in enumerate(items) for k in ("title", "text") if it[k]]
+    done = translate_all([items[i][k] for i, k in idx])
+    for (i, k), t in zip(idx, done):
+        items[i][k] = t
     return items
 
 
