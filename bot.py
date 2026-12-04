@@ -304,7 +304,12 @@ def explain(it):
                 "Authorization": f"Bearer {key}", "Content-Type": "application/json",
                 "Accept": "application/json", "User-Agent": UA})
             with urllib.request.urlopen(req, timeout=60) as r:
-                out = json.loads(r.read())["choices"][0]["message"]["content"].strip()
+                raw, status = r.read(), r.status
+            try:
+                out = json.loads(raw)["choices"][0]["message"]["content"].strip()
+            except (ValueError, KeyError, IndexError):
+                print(f"[warn] explain: HTTP {status}, unexpected reply {raw[:300]!r}", file=sys.stderr)
+                return ""
             return "" if out.upper().startswith("SKIP") else out
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < 2:
