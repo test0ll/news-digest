@@ -73,11 +73,13 @@ TICKERS = [
 
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 
-# Plain-language explanation under each post, written by a model on GitHub Models
-# (free with the workflow's GITHUB_TOKEN). Set EXPLAIN = False to turn it off.
+# Plain-language explanation under each post, written by Claude (needs the
+# ANTHROPIC_API_KEY secret). Set EXPLAIN = False to turn it off. The model can be
+# changed without editing code: repository variable AI_MODEL, e.g. claude-haiku-5-5.
 EXPLAIN = True
-AI_MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
-AI_URL = "https://models.github.ai/inference/chat/completions"
+AI_MODEL = os.environ.get("AI_MODEL") or "claude-opus-5-5"
+# Models that support server-side refusal fallbacks.
+FALLBACK_MODELS = ("claude-opus-5-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1")
 AI_PROMPT = """Ты объясняешь финансовые новости начинающему инвестору из Молдовы простым русским языком.
 Его ситуация: зарплата в долларах, живёт в леях; откладывает каждый месяц; часть держит
 в депозитах и гособлигациях Молдовы (VMS) в леях, часть регулярно покупает широкие
@@ -289,38 +291,54 @@ def post_html(it, limit):
 
 
 def explain(it):
-    """Ask the model for a plain-language explanation; "" if off, skipped or failed."""
-    key = os.environ.get("GITHUB_TOKEN", "")
-    if not EXPLAIN or not key:
+    """Ask Claude for a plain-language explanation; "" if off, skipped or failed."""
+    if not EXPLAIN or not os.environ.get("ANTHROPIC_API_KEY"):
+        return ""
+    try:
+        import anthropic
+    except ImportError:
+        print("[warn] explain: the anthropic package is not installed", file=sys.stderr)
         return ""
     news = (f"Заголовок: {it['title']}\nТекст: {it['text']}\n"
             f"Оригинальный заголовок: {it.get('orig_title', '')}\nИсточник: {it['source']}")
-    body = json.dumps({"model": AI_MODEL, "temperature": 0.3, "max_tokens": 400,
-                       "messages": [{"role": "system", "content": AI_PROMPT},
-                                    {"role": "user", "content": news}]}).encode()
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(AI_URL, data=body, headers={
-                "Authorization": f"Bearer {key}", "Content-Type": "application/json",
-                "Accept": "application/json", "User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                raw, status = r.read(), r.status
-            try:
-                out = json.loads(raw)["choices"][0]["message"]["content"].strip()
-            except (ValueError, KeyError, IndexError):
-                print(f"[warn] explain: HTTP {status}, unexpected reply {raw[:300]!r}", file=sys.stderr)
-                return ""
-            return "" if out.upper().startswith("SKIP") else out
-        except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 2:
-                time.sleep(20)
-                continue
-            print(f"[warn] explain: {e} {e.read()[:200]!r}", file=sys.stderr)
-            return ""
-        except Exception as e:
-            print(f"[warn] explain: {e}", file=sys.stderr)
-            return ""
-    return ""
+    extra = {}
+    if AI_MODEL in FALLBACK_MODELS:
+        extra = {"betas": ["server-side-fallback-2026-07-01"], "fallbacks": "default"}
+    try:
+        client = anthropic.Anthropic(max_retries=3)
+        resp = client.beta.messages.create(
+            model=AI_MODEL,
+            max_tokens=4000,
+            output_config={"effort": "low"},
+            system=AI_PROMPT,
+            messages=[{"role": "user", "content": news}],
+            **extra,
+        )
+    except anthropic.AuthenticationError:
+        print("[warn] explain: ANTHROPIC_API_KEY is invalid", file=sys.stderr)
+        return ""
+    except anthropic.PermissionDeniedError as e:
+        print(f"[warn] explain: no access ({e.message})", file=sys.stderr)
+        return ""
+    except anthropic.BadRequestError as e:
+        print(f"[warn] explain: bad request ({e.message})", file=sys.stderr)
+        return ""
+    except anthropic.RateLimitError:
+        print("[warn] explain: rate limited", file=sys.stderr)
+        return ""
+    except anthropic.APIStatusError as e:
+        print(f"[warn] explain: HTTP {e.status_code} {e.message}", file=sys.stderr)
+        return ""
+    except anthropic.APIConnectionError as e:
+        print(f"[warn] explain: connection error {e}", file=sys.stderr)
+        return ""
+    if resp.stop_reason == "refusal":
+        print("[warn] explain: model declined", file=sys.stderr)
+        return ""
+    out = "".join(b.text for b in resp.content if b.type == "text").strip()
+    if not out or out.upper().startswith("SKIP"):
+        return ""
+    return out
 
 
 def send_post(it, token, chat_id):
