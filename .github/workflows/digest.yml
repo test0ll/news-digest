@@ -2,11 +2,16 @@ name: News digest
 
 on:
   schedule:
-    # 05:00 and 17:00 UTC = 07:00 and 19:00 in Chisinau in winter (08:00 and 20:00 in summer).
-    # GitHub may start scheduled runs a few minutes late.
-    - cron: "0 5 * * *"
-    - cron: "0 17 * * *"
-  workflow_dispatch: {}   # "Run workflow" button for a manual test
+    # News: every 30 minutes (at :10 and :40). Each new item is sent right away.
+    - cron: "10,40 * * * *"
+    # Prices: 05:00 and 17:00 UTC = 07:00 and 19:00 in Chisinau in winter
+    # (08:00 and 20:00 in summer).
+    - cron: "0 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "news, prices or both"
+        default: "both"
 
 permissions:
   contents: write         # to save state.json, so news is not sent twice
@@ -26,16 +31,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build and send the digest
+      - name: Send
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python bot.py
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '0 5,17 * * *' && 'prices' || 'news') }}
+        run: python bot.py "$MODE"
 
       - name: Save state
         run: |
           git config user.name "news-digest-bot"
           git config user.email "news-digest-bot@users.noreply.github.com"
           git add state.json
-          git diff --cached --quiet || git commit -m "Update digest state"
+          git diff --cached --quiet && exit 0
+          git commit -m "Update digest state"
+          git pull --rebase -q || true
           git push

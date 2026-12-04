@@ -1,17 +1,22 @@
 #!/usr/bin/env python3
-"""Telegram digest: market news, BNM / Ministry of Finance updates and ETF prices.
+"""Telegram news bot: market news, BNM / Ministry of Finance updates and ETF prices.
 
-Runs on a schedule (GitHub Actions) and sends one message per run.
+Two modes, both run by GitHub Actions:
+  news    every 30 minutes: each new item is sent right away as its own post,
+          with the source's photo, a Russian title and the text.
+  prices  twice a day: prices of S&P 500 and ETFs, with alerts on big falls.
+
 Only the Python standard library is used.
 
 Environment:
   TELEGRAM_BOT_TOKEN  token from @BotFather
   TELEGRAM_CHAT_ID    your chat id (see `python3 bot.py --chat-id`)
+  MYMEMORY_EMAIL      optional; raises the free translator's daily limit
 
 Usage:
-  python3 bot.py            build the digest and send it
-  python3 bot.py --dry-run  print the digest instead of sending it
-  python3 bot.py --chat-id  print chat ids of people who wrote to the bot
+  python3 bot.py news|prices|both   send
+  python3 bot.py news --dry-run     print instead of sending
+  python3 bot.py --chat-id          print chat ids of people who wrote to the bot
 """
 import html
 import json
@@ -19,6 +24,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -29,14 +35,14 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Chisinau")
 UA = "Mozilla/5.0 (compatible; news-digest/1.0)"
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
-FIRST_RUN_HOURS = 24      # on the very first run, only show items this fresh
-MAX_PER_SECTION = 6
+NEWS_MAX_AGE_HOURS = 6    # never send news older than this
+MAX_POSTS_PER_RUN = 8     # protects against floods (e.g. after a pause)
 TRANSLATE_TO = "ru"       # language for titles and text; "" keeps the original
-TEXT_LIMIT = 600          # max characters of news text per item
+TEXT_LIMIT = 700          # max characters of news text per post
+CAPTION_LIMIT = 1024      # Telegram's limit for a photo caption
 DROP_ALERT_PCT = -2.0     # flag a daily move at or below this
 DRAWDOWN_ALERT_PCT = -10.0  # flag a fall from the 1-year high at or below this
 
-# Market news (English).
 MARKET_FEEDS = [
     ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),   # Economy / markets
     ("CNBC", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),   # Finance
@@ -49,7 +55,6 @@ MARKET_KEEP = re.compile(
     r"unemployment|\bgdp\b|recession|s&p|nasdaq|\bdow\b|stock market|\bstocks\b|\betfs?\b|"
     r"earnings|wall street|\boil\b|\bgold\b|tariff)", re.I)
 
-# Moldova (Romanian).
 MD_FEEDS = [
     ("BNM", "https://www.bnm.md/ro/rss.xml"),
     ("Минфин", "https://mf.gov.md/ro/rss.xml"),
@@ -58,14 +63,18 @@ MD_KEEP = re.compile(
     r"(politic[ăa] monetar|rata de baz|infla[țt]i|VMS|valori mobiliare|licita[țt]i|"
     r"depozit|curs(ul)? oficial|comunicat)", re.I)
 MD_DROP = re.compile(r"(Ratele dobânzilor de referință|Activele oficiale de rezervă)", re.I)
+MD_SITES = {"BNM": "https://www.bnm.md", "Минфин": "https://mf.gov.md"}
 
-# Prices from Yahoo Finance's public chart endpoint.
 TICKERS = [
     ("S&P 500", "^GSPC", ""),
     ("VWCE · весь мир", "VWCE.DE", "€"),
     ("CSPX · S&P 500 ETF", "CSPX.L", "$"),
 ]
 
+MEDIA_NS = "{http://search.yahoo.com/mrss/}"
+
+
+# ---------- fetching and parsing ----------
 
 def fetch(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -73,11 +82,24 @@ def fetch(url, timeout=20):
         return r.read()
 
 
+def clean(s):
+    """HTML fragment -> plain one-line text."""
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split())
+
+
+def shorten(s, limit=TEXT_LIMIT):
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > limit // 2 else cut.rsplit(" ", 1)[0] + "…"
+
+
 def read_feed(name, url):
-    """Return items as dicts: source, title, link, date (aware datetime or None)."""
+    """Items as dicts: source, title, link, date, text, image."""
     try:
         root = ET.fromstring(fetch(url))
-    except Exception as e:  # one broken feed must not stop the digest
+    except Exception as e:  # one broken feed must not stop the run
         print(f"[warn] {name}: {e}", file=sys.stderr)
         return []
     out = []
@@ -95,45 +117,69 @@ def read_feed(name, url):
                     date = date.replace(tzinfo=timezone.utc)
             except (TypeError, ValueError):
                 pass
+        image = ""
+        for tag in (MEDIA_NS + "content", MEDIA_NS + "thumbnail", "enclosure"):
+            el = it.find(tag)
+            if el is not None and el.get("url") and "image" in (el.get("type") or el.get("medium") or "image"):
+                image = el.get("url")
+                break
         out.append({"source": name, "title": title, "link": link, "date": date,
-                    "text": clean(it.findtext("description") or "")})
+                    "text": clean(it.findtext("description") or ""), "image": image})
     return out
 
 
-def clean(s):
-    """HTML fragment -> plain one-line text."""
-    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split())
+def collect(feeds, keep, drop=None):
+    items, seen_titles = [], set()
+    for name, url in feeds:
+        for it in read_feed(name, url):
+            key = it["title"].lower()
+            if key in seen_titles or not keep.search(it["title"]):
+                continue
+            if drop and drop.search(it["title"]):
+                continue
+            seen_titles.add(key)
+            items.append(it)
+    return items
 
 
-def shorten(s, limit=TEXT_LIMIT):
-    if len(s) <= limit:
-        return s
-    cut = s[:limit]
-    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
-    return cut[:end + 1] if end > limit // 2 else cut.rsplit(" ", 1)[0] + "…"
-
-
-def article_text(url):
-    """First paragraphs of a BNM / Minfin press release (Drupal body field)."""
+def page_details(it):
+    """Fill text and photo from the article page when the feed has none."""
+    if "/bdi/" in it["link"] or (it["text"] and it["image"]):
+        return
     try:
-        page = fetch(url).decode("utf-8", "replace")
+        page = fetch(it["link"]).decode("utf-8", "replace")
     except Exception as e:
-        print(f"[warn] text {url}: {e}", file=sys.stderr)
-        return ""
-    m = re.search(r"field-+name-+body", page)
-    if not m:
-        # Auction results and reports are attached as PDF without page text.
-        return "Цифры — в PDF-документе по ссылке «подробнее»." if re.search(r"\.pdf\"", page) else ""
-    paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page[m.start():m.start() + 40000], re.S)]
-    return " ".join(p for p in paras if len(p) > 40)
+        print(f"[warn] page {it['link']}: {e}", file=sys.stderr)
+        return
+    if not it["image"]:
+        m = (re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"', page)
+             or re.search(r'<meta[^>]+content="([^"]+)"[^>]+property="og:image"', page))
+        if m:
+            it["image"] = html.unescape(m.group(1))
+    body = re.search(r"field-+name-+body", page)  # BNM / Minfin (Drupal)
+    if body:
+        part = page[body.start():body.start() + 40000]
+        if not it["text"]:
+            paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", part, re.S)]
+            it["text"] = " ".join(p for p in paras if len(p) > 40)
+        if not it["image"]:
+            for src in re.findall(r'<img[^>]+src="([^"]+)"', part):
+                if re.search(r"(themes|logo|icon|\.svg)", src, re.I):
+                    continue
+                it["image"] = urllib.parse.urljoin(MD_SITES.get(it["source"], it["link"]), src)
+                break
+    elif not it["text"] and it["source"] in MD_SITES and re.search(r"\.pdf\"", page):
+        it["text"] = "Цифры — в PDF-документе по ссылке «подробнее»."
 
+
+# ---------- translation ----------
 
 def google_batch(lines):
     """Translate several one-line strings in one request (newline-separated)."""
     data = urllib.parse.urlencode({"q": "\n".join(lines)}).encode()
     url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&dt=t"
            f"&tl={TRANSLATE_TO}")
-    for wait in (0, 3, 8, 20):
+    for wait in (0, 3, 8):
         time.sleep(wait)
         try:
             req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
@@ -151,85 +197,97 @@ def google_batch(lines):
         except Exception as e:
             print(f"[warn] translate: {e}", file=sys.stderr)
             return None
-    print("[warn] translate: rate limited", file=sys.stderr)
+    print("[warn] translate: Google rate limited, using MyMemory", file=sys.stderr)
     return None
 
 
 def mymemory(text):
-    """Fallback translator, one short string at a time."""
-    try:
-        src = "ro" if re.search(r"[ăâîșşțţ]", text, re.I) else "en"
-        url = ("https://api.mymemory.translated.net/get?langpair=" + src + "|" + TRANSLATE_TO
-               + "&q=" + urllib.parse.quote(text[:480]))
-        res = json.loads(fetch(url))
-        t = (res.get("responseData") or {}).get("translatedText") or ""
-        return t if t and res.get("responseStatus") == 200 else text
-    except Exception as e:
-        print(f"[warn] mymemory: {e}", file=sys.stderr)
-        return text
+    """Fallback translator, one string at a time (500 chars max per request)."""
+    src = "ro" if re.search(r"[ăâîșşțţ]", text, re.I) else "en"
+    parts, cur = [], ""
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if cur and len(cur) + len(sent) > 480:
+            parts.append(cur)
+            cur = sent
+        else:
+            cur = f"{cur} {sent}".strip()
+    if cur:
+        parts.append(cur)
+    email = os.environ.get("MYMEMORY_EMAIL", "")
+    out = []
+    for p in parts:
+        try:
+            url = (f"https://api.mymemory.translated.net/get?langpair={src}|{TRANSLATE_TO}"
+                   + (f"&de={urllib.parse.quote(email)}" if email else "")
+                   + "&q=" + urllib.parse.quote(p[:500]))
+            res = json.loads(fetch(url))
+            t = (res.get("responseData") or {}).get("translatedText") or ""
+            out.append(html.unescape(t) if t and res.get("responseStatus") == 200 else p)
+        except Exception as e:
+            print(f"[warn] mymemory: {e}", file=sys.stderr)
+            out.append(p)
+    return " ".join(out)
 
 
 def translate_all(texts):
-    """Translate a list of one-line strings, batching to keep requests few."""
-    if not TRANSLATE_TO:
+    if not TRANSLATE_TO or not texts:
         return texts
-    out, batch, size = [], [], 0
-    def flush():
-        nonlocal batch, size
-        if batch:
-            res = google_batch(batch)
-            out.extend(res if res else [mymemory(t) for t in batch])
-        batch, size = [], 0
-    for t in texts:
-        if size + len(t) > 4000:
-            flush()
-        batch.append(t)
-        size += len(t) + 1
-    flush()
-    return out
+    res = google_batch(texts) if sum(len(t) for t in texts) < 4500 else None
+    return res if res else [mymemory(t) for t in texts]
 
 
-def enrich(items):
-    """Fill in missing text for Moldovan items, then translate titles and texts."""
+# ---------- telegram ----------
+
+def tg(method, token, **params):
+    data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+
+def post_html(it, limit):
+    when = it["date"].astimezone(TZ).strftime("%d.%m %H:%M") if it["date"] else ""
+    flag = "📌 " if it["source"] in MD_SITES else ""
+    head = f"{flag}<b>{html.escape(it['title'])}</b>"
+    foot = (f"<i>{html.escape(it['source'])}{', ' + when if when else ''}</i> · "
+            f"<a href=\"{html.escape(it['link'], quote=True)}\">подробнее</a>")
+    room = limit - len(head) - len(foot) - 4
+    text = html.escape(shorten(it["text"], max(room, 0))) if it["text"] and room > 80 else ""
+    return head + (f"\n\n{text}" if text else "") + f"\n\n{foot}"
+
+
+def send_post(it, token, chat_id):
+    if it["image"]:
+        try:
+            tg("sendPhoto", token, chat_id=chat_id, photo=it["image"],
+               caption=post_html(it, CAPTION_LIMIT), parse_mode="HTML")
+            return
+        except Exception as e:  # bad image URL: fall back to text
+            print(f"[warn] photo {it['image']}: {e}", file=sys.stderr)
+    tg("sendMessage", token, chat_id=chat_id, text=post_html(it, 4000),
+       parse_mode="HTML", disable_web_page_preview="true")
+
+
+# ---------- modes ----------
+
+def new_items(state):
+    seen = set(state.get("seen", []))
+    cutoff = datetime.now(timezone.utc) - timedelta(hours=NEWS_MAX_AGE_HOURS)
+    items = collect(MD_FEEDS, MD_KEEP, MD_DROP) + collect(MARKET_FEEDS, MARKET_KEEP)
+    items = [i for i in items if i["link"] not in seen and (i["date"] is None or i["date"] >= cutoff)]
+    items.sort(key=lambda i: i["date"] or datetime.now(timezone.utc))
+    return items[-MAX_POSTS_PER_RUN:]  # oldest first, newest last
+
+
+def prepare(items):
     for it in items:
-        if not it["text"] and it["source"] in ("BNM", "Минфин") and "/bdi/" not in it["link"]:
-            it["text"] = article_text(it["link"])
+        page_details(it)
         it["text"] = shorten(it["text"])
     idx = [(i, k) for i, it in enumerate(items) for k in ("title", "text") if it[k]]
     done = translate_all([items[i][k] for i, k in idx])
     for (i, k), t in zip(idx, done):
         items[i][k] = t
     return items
-
-
-def collect(feeds, keep, drop=None):
-    items, seen_titles = [], set()
-    for name, url in feeds:
-        for it in read_feed(name, url):
-            key = it["title"].lower()
-            if key in seen_titles or not keep.search(it["title"]):
-                continue
-            if drop and drop.search(it["title"]):
-                continue
-            seen_titles.add(key)
-            items.append(it)
-    items.sort(key=lambda i: i["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
-    return items
-
-
-def fresh(items, state):
-    """Drop items already sent; on the first run, keep only recent ones."""
-    seen = set(state.get("seen", []))
-    first = not seen
-    cutoff = datetime.now(timezone.utc) - timedelta(hours=FIRST_RUN_HOURS)
-    out = []
-    for it in items:
-        if it["link"] in seen:
-            continue
-        if first and it["date"] and it["date"] < cutoff:
-            continue
-        out.append(it)
-    return out
 
 
 def quote(symbol):
@@ -248,11 +306,9 @@ def quote(symbol):
     return price, (price / prev - 1) * 100, (price / high - 1) * 100
 
 
-def fmt_num(x):
-    return f"{x:,.2f}".replace(",", " ")
-
-
-def prices_section():
+def prices_text():
+    now = datetime.now(TZ)
+    part = "Утренние" if now.hour < 14 else "Вечерние"
     lines, alerts = [], []
     for label, sym, cur in TICKERS:
         try:
@@ -262,67 +318,20 @@ def prices_section():
             lines.append(f"{html.escape(label)}: нет данных")
             continue
         arrow = "▲" if day >= 0 else "▼"
-        lines.append(f"{html.escape(label)}: <b>{cur}{fmt_num(price)}</b> {arrow} {day:+.1f}% · от максимума за год {dd:+.1f}%")
+        price_s = f"{price:,.2f}".replace(",", " ")
+        lines.append(f"{html.escape(label)}: <b>{cur}{price_s}</b> {arrow} {day:+.1f}% · "
+                     f"от максимума за год {dd:+.1f}%")
         if day <= DROP_ALERT_PCT:
             alerts.append(f"⚠️ {html.escape(label)} упал за день на {day:.1f}%")
         if dd <= DRAWDOWN_ALERT_PCT:
             alerts.append(f"⚠️ {html.escape(label)} ниже годового максимума на {abs(dd):.1f}%")
-    return lines, alerts
-
-
-def news_blocks(items):
-    """One paragraph per item: bold title, the text, then source and time."""
-    out = []
-    for it in items:
-        when = it["date"].astimezone(TZ).strftime("%d.%m %H:%M") if it["date"] else ""
-        meta = html.escape(it["source"]) + (", " + when if when else "")
-        link = f"<a href=\"{html.escape(it['link'], quote=True)}\">подробнее</a>"
-        body = f"\n{html.escape(it['text'])}" if it["text"] else ""
-        out.append(f"<b>{html.escape(it['title'])}</b>{body}\n<i>{meta}</i> · {link}")
-    return out
-
-
-def build(state):
-    now = datetime.now(TZ)
-    part = "Утренний" if now.hour < 14 else "Вечерний"
-    md = enrich(fresh(collect(MD_FEEDS, MD_KEEP, MD_DROP), state)[:MAX_PER_SECTION])
-    mk = enrich(fresh(collect(MARKET_FEEDS, MARKET_KEEP), state)[:MAX_PER_SECTION])
-    price_lines, alerts = prices_section()
-
-    blocks = [f"<b>{part} дайджест · {now.strftime('%d.%m.%Y')}</b>"]
+    text = f"📈 <b>{part} цены · {now.strftime('%d.%m.%Y')}</b>\n\n" + "\n".join(lines)
     if alerts:
-        blocks.append("\n".join(alerts) + "\nПлан не меняется: регулярные покупки продолжаются.")
-    blocks.append("<b>Цены</b>\n" + "\n".join(price_lines))
-    if md:
-        blocks.append("📌 <b>Молдова: BNM и Минфин</b>")
-        blocks.extend(news_blocks(md))
-    blocks.append("🌍 <b>Рынки</b>" + ("" if mk else "\nНовых важных новостей нет."))
-    blocks.extend(news_blocks(mk))
-
-    sent = [i["link"] for i in md + mk]
-    return "\n\n".join(blocks), sent
+        text += "\n\n" + "\n".join(alerts) + "\nПлан не меняется: регулярные покупки продолжаются."
+    return text
 
 
-def chunks(text, limit=4000):
-    """Split on paragraph boundaries to stay under Telegram's 4096-char limit."""
-    out, cur = [], ""
-    for para in text.split("\n\n"):
-        if cur and len(cur) + len(para) + 2 > limit:
-            out.append(cur)
-            cur = para
-        else:
-            cur = f"{cur}\n\n{para}" if cur else para
-    if cur:
-        out.append(cur)
-    return out
-
-
-def tg(method, token, **params):
-    data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.loads(r.read())
-
+# ---------- state ----------
 
 def load_state():
     try:
@@ -332,19 +341,22 @@ def load_state():
         return {"seen": []}
 
 
-def save_state(state, sent):
-    seen = state.get("seen", []) + [s for s in sent if s not in state.get("seen", [])]
-    state["seen"] = seen[-800:]
+def save_state(state):
+    state["seen"] = state.get("seen", [])[-1500:]
     state["last_run"] = int(time.time())
     with open(STATE_FILE, "w", encoding="utf-8") as f:
         json.dump(state, f, ensure_ascii=False, indent=0)
 
 
 def main():
-    args = set(sys.argv[1:])
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    flags = set(a for a in sys.argv[1:] if a.startswith("--"))
+    mode = args[0] if args else "both"
+    dry = "--dry-run" in flags
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
 
-    if "--chat-id" in args:
+    if "--chat-id" in flags:
         if not token:
             sys.exit("Set TELEGRAM_BOT_TOKEN first.")
         for u in tg("getUpdates", token).get("result", []):
@@ -353,20 +365,33 @@ def main():
                 print(chat.get("id"), chat.get("first_name") or chat.get("title") or "")
         return
 
-    state = load_state()
-    text, sent = build(state)
-
-    if "--dry-run" in args:
-        print(text)
-        return
-
-    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
-    if not token or not chat_id:
+    if not dry and (not token or not chat_id):
         sys.exit("Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID.")
-    for part in chunks(text):
-        tg("sendMessage", token, chat_id=chat_id, text=part,
-           parse_mode="HTML", disable_web_page_preview="true")
-    save_state(state, sent)
+
+    if mode in ("prices", "both"):
+        text = prices_text()
+        if dry:
+            print(text, "\n" + "-" * 40)
+        else:
+            tg("sendMessage", token, chat_id=chat_id, text=text, parse_mode="HTML")
+
+    if mode in ("news", "both"):
+        state = load_state()
+        items = prepare(new_items(state))
+        for it in items:
+            if dry:
+                print(f"[photo: {it['image'] or '-'}]\n{post_html(it, CAPTION_LIMIT if it['image'] else 4000)}\n" + "-" * 40)
+                continue
+            try:
+                send_post(it, token, chat_id)
+            except Exception as e:
+                print(f"[warn] send {it['link']}: {e}", file=sys.stderr)
+                continue
+            state.setdefault("seen", []).append(it["link"])
+            time.sleep(1.5)
+        if not dry:
+            save_state(state)
+        print(f"news: {len(items)} item(s)", file=sys.stderr)
 
 
 if __name__ == "__main__":
