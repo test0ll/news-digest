@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write         # to save state.json, so news is not sent twice
+  models: read            # GitHub Models, for plain-language explanations
 
 concurrency:
   group: digest
@@ -36,6 +37,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '0 5,17 * * *' && 'prices' || 'news') }}
         run: python bot.py "$MODE"
 

@@ -73,6 +73,26 @@ TICKERS = [
 
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 
+# Plain-language explanation under each post, written by a model on GitHub Models
+# (free with the workflow's GITHUB_TOKEN). Set EXPLAIN = False to turn it off.
+EXPLAIN = True
+AI_MODEL = os.environ.get("AI_MODEL", "openai/gpt-4.1-mini")
+AI_URL = "https://models.github.ai/inference/chat/completions"
+AI_PROMPT = """Ты объясняешь финансовые новости начинающему инвестору из Молдовы простым русским языком.
+Его ситуация: зарплата в долларах, живёт в леях; откладывает каждый месяц; часть держит
+в депозитах и гособлигациях Молдовы (VMS) в леях, часть регулярно покупает широкие
+индексные ETF (весь мир — VWCE, и S&P 500 — CSPX) через Trading 212; горизонт около 10 лет.
+
+Напиши ответ строго в таком виде, без вступлений, всего не больше 90 слов:
+💡 Простыми словами: 1–2 коротких предложения, что произошло, без терминов (если термин нужен — поясни его в скобках).
+📊 Что это значит: 1–2 предложения, как это может повлиять на ставки депозитов и VMS в леях, на ETF или на курс лея. Если почти никак — так и скажи.
+✅ Что делать: 1 предложение. Обычно план не меняется. Можно советовать только общие действия:
+не паниковать, продолжать регулярные покупки, проверить ставки депозитов при следующем вложении,
+прочитать подробности. Никогда не советуй покупать или продавать конкретные бумаги, не предсказывай
+цены и не советуй угадывать момент для входа.
+
+Если новость не про деньги, ставки, рынки или экономику, ответь одним словом: SKIP."""
+
 
 # ---------- fetching and parsing ----------
 
@@ -268,16 +288,57 @@ def post_html(it, limit):
     return head + (f"\n\n{text}" if text else "") + f"\n\n{foot}"
 
 
+def explain(it):
+    """Ask the model for a plain-language explanation; "" if off, skipped or failed."""
+    key = os.environ.get("GITHUB_TOKEN", "")
+    if not EXPLAIN or not key:
+        return ""
+    news = (f"Заголовок: {it['title']}\nТекст: {it['text']}\n"
+            f"Оригинальный заголовок: {it.get('orig_title', '')}\nИсточник: {it['source']}")
+    body = json.dumps({"model": AI_MODEL, "temperature": 0.3, "max_tokens": 400,
+                       "messages": [{"role": "system", "content": AI_PROMPT},
+                                    {"role": "user", "content": news}]}).encode()
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(AI_URL, data=body, headers={
+                "Authorization": f"Bearer {key}", "Content-Type": "application/json",
+                "Accept": "application/json", "User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                out = json.loads(r.read())["choices"][0]["message"]["content"].strip()
+            return "" if out.upper().startswith("SKIP") else out
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(20)
+                continue
+            print(f"[warn] explain: {e} {e.read()[:200]!r}", file=sys.stderr)
+            return ""
+        except Exception as e:
+            print(f"[warn] explain: {e}", file=sys.stderr)
+            return ""
+    return ""
+
+
 def send_post(it, token, chat_id):
+    msg = None
     if it["image"]:
         try:
-            tg("sendPhoto", token, chat_id=chat_id, photo=it["image"],
-               caption=post_html(it, CAPTION_LIMIT), parse_mode="HTML")
-            return
+            msg = tg("sendPhoto", token, chat_id=chat_id, photo=it["image"],
+                     caption=post_html(it, CAPTION_LIMIT), parse_mode="HTML")
         except Exception as e:  # bad image URL: fall back to text
             print(f"[warn] photo {it['image']}: {e}", file=sys.stderr)
-    tg("sendMessage", token, chat_id=chat_id, text=post_html(it, 4000),
-       parse_mode="HTML", disable_web_page_preview="true")
+    if msg is None:
+        msg = tg("sendMessage", token, chat_id=chat_id, text=post_html(it, 4000),
+                 parse_mode="HTML", disable_web_page_preview="true")
+    note = explain(it)
+    if note:
+        reply_to = ((msg or {}).get("result") or {}).get("message_id")
+        params = {"chat_id": chat_id, "text": note, "disable_web_page_preview": "true"}
+        if reply_to:
+            params["reply_to_message_id"] = reply_to
+        try:
+            tg("sendMessage", token, **params)
+        except Exception as e:
+            print(f"[warn] explanation: {e}", file=sys.stderr)
 
 
 # ---------- modes ----------
@@ -295,6 +356,7 @@ def prepare(items):
     for it in items:
         page_details(it)
         it["text"] = shorten(it["text"])
+        it["orig_title"] = it["title"]
     idx = [(i, k) for i, it in enumerate(items) for k in ("title", "text") if it[k]]
     done = translate_all([items[i][k] for i, k in idx])
     for (i, k), t in zip(idx, done):
