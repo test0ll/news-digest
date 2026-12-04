@@ -30,7 +30,9 @@ TZ = ZoneInfo("Europe/Chisinau")
 UA = "Mozilla/5.0 (compatible; news-digest/1.0)"
 STATE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
 FIRST_RUN_HOURS = 24      # on the very first run, only show items this fresh
-MAX_PER_SECTION = 8
+MAX_PER_SECTION = 6
+TRANSLATE_TO = "ru"       # language for titles and text; "" keeps the original
+TEXT_LIMIT = 600          # max characters of news text per item
 DROP_ALERT_PCT = -2.0     # flag a daily move at or below this
 DRAWDOWN_ALERT_PCT = -10.0  # flag a fall from the 1-year high at or below this
 
@@ -38,7 +40,6 @@ DRAWDOWN_ALERT_PCT = -10.0  # flag a fall from the 1-year high at or below this
 MARKET_FEEDS = [
     ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),   # Economy / markets
     ("CNBC", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),   # Finance
-    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"),
     ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
 ]
 # Market headlines worth keeping: rates, inflation, indexes, ETFs, big macro.
@@ -94,8 +95,62 @@ def read_feed(name, url):
                     date = date.replace(tzinfo=timezone.utc)
             except (TypeError, ValueError):
                 pass
-        out.append({"source": name, "title": title, "link": link, "date": date})
+        out.append({"source": name, "title": title, "link": link, "date": date,
+                    "text": clean(it.findtext("description") or "")})
     return out
+
+
+def clean(s):
+    """HTML fragment -> plain one-line text."""
+    return " ".join(html.unescape(re.sub(r"<[^>]+>", " ", s)).split())
+
+
+def shorten(s, limit=TEXT_LIMIT):
+    if len(s) <= limit:
+        return s
+    cut = s[:limit]
+    end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+    return cut[:end + 1] if end > limit // 2 else cut.rsplit(" ", 1)[0] + "…"
+
+
+def article_text(url):
+    """First paragraphs of a BNM / Minfin press release (Drupal body field)."""
+    try:
+        page = fetch(url).decode("utf-8", "replace")
+    except Exception as e:
+        print(f"[warn] text {url}: {e}", file=sys.stderr)
+        return ""
+    m = re.search(r"field-+name-+body", page)
+    if not m:
+        # Auction results and reports are attached as PDF without page text.
+        return "Цифры — в PDF-документе по ссылке «подробнее»." if re.search(r"\.pdf\"", page) else ""
+    paras = [clean(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page[m.start():m.start() + 40000], re.S)]
+    return " ".join(p for p in paras if len(p) > 40)
+
+
+def translate(text):
+    """Translate with Google's free web endpoint; on any failure keep the original."""
+    if not TRANSLATE_TO or not text:
+        return text
+    try:
+        url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&dt=t"
+               f"&tl={TRANSLATE_TO}&q=" + urllib.parse.quote(text[:1800]))
+        data = json.loads(fetch(url))
+        return "".join(seg[0] for seg in data[0] if seg and seg[0]) or text
+    except Exception as e:
+        print(f"[warn] translate: {e}", file=sys.stderr)
+        return text
+
+
+def enrich(items):
+    """Fill in missing text for Moldovan items, then translate title and text."""
+    for it in items:
+        if not it["text"] and it["source"] in ("BNM", "Минфин") and "/bdi/" not in it["link"]:
+            it["text"] = article_text(it["link"])
+        it["text"] = shorten(it["text"])
+        it["title"] = translate(it["title"])
+        it["text"] = translate(it["text"])
+    return items
 
 
 def collect(feeds, keep, drop=None):
@@ -166,20 +221,23 @@ def prices_section():
     return lines, alerts
 
 
-def news_lines(items):
+def news_blocks(items):
+    """One paragraph per item: bold title, the text, then source and time."""
     out = []
-    for it in items[:MAX_PER_SECTION]:
+    for it in items:
         when = it["date"].astimezone(TZ).strftime("%d.%m %H:%M") if it["date"] else ""
-        out.append(f"• <a href=\"{html.escape(it['link'], quote=True)}\">{html.escape(it['title'])}</a>"
-                   f" <i>{html.escape(it['source'])}{', ' + when if when else ''}</i>")
+        meta = html.escape(it["source"]) + (", " + when if when else "")
+        link = f"<a href=\"{html.escape(it['link'], quote=True)}\">подробнее</a>"
+        body = f"\n{html.escape(it['text'])}" if it["text"] else ""
+        out.append(f"<b>{html.escape(it['title'])}</b>{body}\n<i>{meta}</i> · {link}")
     return out
 
 
 def build(state):
     now = datetime.now(TZ)
     part = "Утренний" if now.hour < 14 else "Вечерний"
-    md = fresh(collect(MD_FEEDS, MD_KEEP, MD_DROP), state)
-    mk = fresh(collect(MARKET_FEEDS, MARKET_KEEP), state)
+    md = enrich(fresh(collect(MD_FEEDS, MD_KEEP, MD_DROP), state)[:MAX_PER_SECTION])
+    mk = enrich(fresh(collect(MARKET_FEEDS, MARKET_KEEP), state)[:MAX_PER_SECTION])
     price_lines, alerts = prices_section()
 
     blocks = [f"<b>{part} дайджест · {now.strftime('%d.%m.%Y')}</b>"]
@@ -187,10 +245,12 @@ def build(state):
         blocks.append("\n".join(alerts) + "\nПлан не меняется: регулярные покупки продолжаются.")
     blocks.append("<b>Цены</b>\n" + "\n".join(price_lines))
     if md:
-        blocks.append("<b>Молдова: BNM и Минфин</b>\n" + "\n".join(news_lines(md)))
-    blocks.append("<b>Рынки</b>\n" + ("\n".join(news_lines(mk)) if mk else "Новых важных новостей нет."))
+        blocks.append("📌 <b>Молдова: BNM и Минфин</b>")
+        blocks.extend(news_blocks(md))
+    blocks.append("🌍 <b>Рынки</b>" + ("" if mk else "\nНовых важных новостей нет."))
+    blocks.extend(news_blocks(mk))
 
-    sent = [i["link"] for i in md[:MAX_PER_SECTION] + mk[:MAX_PER_SECTION]]
+    sent = [i["link"] for i in md + mk]
     return "\n\n".join(blocks), sent
 
 
