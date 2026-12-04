@@ -239,10 +239,22 @@ def translate_all(texts):
 # ---------- telegram ----------
 
 def tg(method, token, **params):
+    """Call the Bot API, retrying network hiccups; Telegram's own errors raise at once."""
     data = urllib.parse.urlencode(params).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read())
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(f"https://api.telegram.org/bot{token}/{method}", data=data)
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 3:  # flood control
+                time.sleep(5)
+                continue
+            raise
+        except (urllib.error.URLError, OSError):
+            if attempt == 3:
+                raise
+            time.sleep(2 + 3 * attempt)
 
 
 def post_html(it, limit):
@@ -373,7 +385,10 @@ def main():
         if dry:
             print(text, "\n" + "-" * 40)
         else:
-            tg("sendMessage", token, chat_id=chat_id, text=text, parse_mode="HTML")
+            try:
+                tg("sendMessage", token, chat_id=chat_id, text=text, parse_mode="HTML")
+            except Exception as e:  # don't let prices block the news
+                print(f"[warn] prices: {e}", file=sys.stderr)
 
     if mode in ("news", "both"):
         state = load_state()
