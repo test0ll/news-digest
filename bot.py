@@ -390,6 +390,15 @@ def main():
             except Exception as e:  # don't let prices block the news
                 print(f"[warn] prices: {e}", file=sys.stderr)
 
+    if mode == "test":  # send the newest item even if it was sent before
+        items = collect(MARKET_FEEDS, MARKET_KEEP)
+        items.sort(key=lambda i: i["date"] or datetime.now(timezone.utc))
+        for it in prepare(items[-1:]):
+            if dry:
+                print(f"[photo: {it['image'] or '-'}]\n{post_html(it, CAPTION_LIMIT)}")
+            else:
+                send_post(it, token, chat_id)
+
     if mode in ("news", "both"):
         state = load_state()
         items = prepare(new_items(state))

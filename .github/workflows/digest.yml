@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "news, prices or both"
+        description: "news, prices, both or test (one latest post)"
         default: "both"
 
 permissions:
