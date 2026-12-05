@@ -73,6 +73,13 @@ TICKERS = [
 
 MEDIA_NS = "{http://search.yahoo.com/mrss/}"
 
+# "loop" mode: check the sources every LOOP_INTERVAL seconds for LOOP_SECONDS
+# (a GitHub job can run up to 6 hours; the workflow then starts the next one).
+# Prices are sent at PRICE_HOURS, Chisinau time.
+LOOP_INTERVAL = 120
+LOOP_SECONDS = int(os.environ.get("LOOP_SECONDS", 5 * 3600 + 30 * 60))
+PRICE_HOURS = (7, 19)
+
 # Plain-language explanation under each post, written by Claude (needs the
 # ANTHROPIC_API_KEY secret). Set EXPLAIN = False to turn it off. The model can be
 # changed without editing code: repository variable AI_MODEL, e.g. claude-haiku-5-5.
@@ -486,21 +493,94 @@ def main():
 
     if mode in ("news", "both"):
         state = load_state()
-        items = prepare(new_items(state))
-        for it in items:
-            if dry:
-                print(f"[photo: {it['image'] or '-'}]\n{post_html(it, CAPTION_LIMIT if it['image'] else 4000)}\n" + "-" * 40)
-                continue
-            try:
-                send_post(it, token, chat_id)
-            except Exception as e:
-                print(f"[warn] send {it['link']}: {e}", file=sys.stderr)
-                continue
-            state.setdefault("seen", []).append(it["link"])
-            time.sleep(1.5)
+        sent = run_news(state, token, chat_id, dry)
         if not dry:
             save_state(state)
-        print(f"news: {len(items)} item(s)", file=sys.stderr)
+        print(f"news: {sent} item(s)", file=sys.stderr)
+
+    if mode == "loop":
+        run_loop(token, chat_id)
+
+
+def run_news(state, token, chat_id, dry=False):
+    """Send every new item once; returns how many were sent (or printed)."""
+    items = prepare(new_items(state))
+    sent = 0
+    for it in items:
+        if dry:
+            print(f"[photo: {it['image'] or '-'}]\n{post_html(it, CAPTION_LIMIT if it['image'] else 4000)}\n" + "-" * 40)
+            sent += 1
+            continue
+        try:
+            send_post(it, token, chat_id)
+        except Exception as e:
+            print(f"[warn] send {it['link']}: {e}", file=sys.stderr)
+            continue
+        state.setdefault("seen", []).append(it["link"])
+        sent += 1
+        time.sleep(1.5)
+    return sent
+
+
+def prices_slot(now=None):
+    """The latest price time (PRICE_HOURS, Chisinau) that has passed, if it was
+    less than 3 hours ago, as a string like 2026-12-05-07; otherwise None."""
+    now = now or datetime.now(TZ)
+    for days in (0, 1):
+        day = (now - timedelta(days=days)).date()
+        for hour in sorted(PRICE_HOURS, reverse=True):
+            at = datetime(day.year, day.month, day.day, hour, tzinfo=TZ)
+            if at <= now:
+                return f"{day}-{hour:02d}" if now - at < timedelta(hours=3) else None
+    return None
+
+
+def push_state():
+    """Commit state.json and push it, so the next run knows what was sent."""
+    import subprocess
+    def git(*a):
+        return subprocess.run(["git", *a], capture_output=True, text=True)
+    git("add", STATE_FILE)
+    if git("diff", "--cached", "--quiet").returncode == 0:
+        return
+    git("commit", "-q", "-m", "Update digest state")
+    for _ in range(3):
+        git("pull", "--rebase", "-q")
+        if git("push", "-q").returncode == 0:
+            return
+        time.sleep(5)
+    print("[warn] could not push state.json", file=sys.stderr)
+
+
+def run_loop(token, chat_id):
+    """Check the sources every LOOP_INTERVAL seconds for LOOP_SECONDS, send
+    prices at PRICE_HOURS, and save state after every change."""
+    stop = time.time() + LOOP_SECONDS
+    while True:
+        state = load_state()
+        changed = False
+        slot = prices_slot()
+        if slot and state.get("prices_slot") != slot:
+            try:
+                tg("sendMessage", token, chat_id=chat_id, text=prices_text(), parse_mode="HTML")
+                print(f"prices sent for {slot}", file=sys.stderr)
+            except Exception as e:
+                print(f"[warn] prices: {e}", file=sys.stderr)
+            state["prices_slot"] = slot  # don't retry every 2 minutes
+            changed = True
+        try:
+            sent = run_news(state, token, chat_id)
+        except Exception as e:
+            print(f"[warn] news check failed: {e}", file=sys.stderr)
+            sent = 0
+        if sent:
+            print(f"{datetime.now(TZ):%H:%M} news: {sent} item(s)", file=sys.stderr)
+        if sent or changed:
+            save_state(state)
+            push_state()
+        if time.time() + LOOP_INTERVAL > stop:
+            break
+        time.sleep(LOOP_INTERVAL)
 
 
 if __name__ == "__main__":

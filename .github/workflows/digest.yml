@@ -1,29 +1,31 @@
 name: News digest
 
+# The bot runs as a chain of long jobs: each job checks the news every
+# 2 minutes for about 5.5 hours (and sends prices at 07:00 and 19:00 Chisinau),
+# then starts the next job itself. The hourly schedule is only a watchdog that
+# restarts the chain if it ever breaks; while a job is running, the queued
+# watchdog run is replaced by the next link of the chain.
 on:
   schedule:
-    # News: every 30 minutes (at :10 and :40). Each new item is sent right away.
-    - cron: "10,40 * * * *"
-    # Prices: 05:00 and 17:00 UTC = 07:00 and 19:00 in Chisinau in winter
-    # (08:00 and 20:00 in summer).
-    - cron: "0 5,17 * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       mode:
-        description: "news, prices, both or test (one latest post)"
-        default: "both"
+        description: "loop (normal work), news, prices, both or test (one latest post)"
+        default: "loop"
 
 permissions:
   contents: write         # to save state.json, so news is not sent twice
+  actions: write          # to start the next job of the chain
 
 concurrency:
-  group: digest
+  group: ${{ (github.event_name == 'schedule' || inputs.mode == 'loop') && 'digest-loop' || 'digest-manual' }}
   cancel-in-progress: false
 
 jobs:
   digest:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
 
@@ -41,15 +43,25 @@ jobs:
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AI_MODEL: ${{ vars.AI_MODEL }}
-          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || (github.event.schedule == '0 5,17 * * *' && 'prices' || 'news') }}
-        run: python bot.py "$MODE"
-
-      - name: Save state
+          MODE: ${{ github.event_name == 'schedule' && 'loop' || inputs.mode }}
         run: |
           git config user.name "news-digest-bot"
           git config user.email "news-digest-bot@users.noreply.github.com"
+          python bot.py "$MODE"
+
+      - name: Save state
+        if: ${{ !cancelled() }}
+        run: |
           git add state.json
           git diff --cached --quiet && exit 0
           git commit -m "Update digest state"
           git pull --rebase -q || true
           git push
+
+      - name: Start the next job
+        # Only after a normal finish: a failing job must not restart itself in a
+        # tight loop (the hourly watchdog retries instead). Cancel a run to stop.
+        if: success() && (github.event_name == 'schedule' || inputs.mode == 'loop')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run digest.yml --repo "${{ github.repository }}" -f mode=loop
