@@ -319,18 +319,21 @@
 "https://www.investing.com/news/stock-market-news/why-is-acacia-research-stock-rallying-today-93CH-5076789",
 "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
 "https://forklog.com/news/issledovateli-google-smodelirovali-kvantovuyu-ataku-na-klyuchi-bitkoina-za-21-sekundu",
-"https://www.rbc.ru/radio/09/12/2026/6b1968fe72cc54644f88f034"
+"https://www.rbc.ru/radio/09/12/2026/6b1968fe72cc54644f88f034",
+"https://www.investing.com/news/stock-market-news/why-is-aspen-aerogels-stock-sliding-today-93CH-5076817",
+"https://www.investing.com/news/stock-market-news/why-is-nu-holdings-stock-surging-today-93CH-5076825",
+"https://www.investing.com/news/stock-market-news/why-is-bloom-energy-stock-rallying-today-93CH-5076826",
+"https://www.investing.com/news/stock-market-news/nvidia-stock-rises-2-amid-speculation-company-will-meet-10q-deadline-5076818",
+"https://www.investing.com/news/stock-market-news/three-people-charged-with-conspiring-to-divert-nvidia-technology-to-china-justice-department-says-5074274",
+"https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5076831",
+"https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5076835",
+"https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-rallying-today-93CH-5076839",
+"https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-sliding-today-93CH-5076841"
 ],
-"last_run": 1796827904,
+"last_run": 1796828204,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Индексы Dow Jones и S&P 500 находятся под наблюдением на предмет «креста смерти», то есть пересечения краткосрочной скользящей средней вниз долгосрочной, в день решения ФРС по ставке.",
-"Минфин Молдовы опубликовал результаты аукциона государственных ценных бумаг от 09.12.2026. Подробные цифры приведены в PDF-документе по ссылке.",
-"Опционы на акции Oracle закладывают исторически крупное движение цены после публикации отчетности на следующей неделе.",
-"Крупнейший акционер Tether Holdings Джанкарло Девазини с декабря прошлого года увеличил состояние с $13,2 млрд до $52,2 млрд. Сейчас он занимает 34-е место в рейтинге Bloomberg Billionaires Index.",
-"Акции J.Jill резко падают в ходе торгов. Причины в новости не раскрыты.",
-"Акции Chewy резко растут в ходе торгов. Причины в новости не раскрыты.",
 "Аналитик описывает ситуацию в полупроводниковом секторе как «жонглирование» перед выходом отчетности Broadcom.",
 "Большинство экономистов в опросе Reuters ожидают, что ЕЦБ повысит ключевую ставку 17 декабря и ещё раз в следующем квартале.",
 "Фондовый рынок Саудовской Аравии закрылся в минусе: индекс Tadawul All Share снизился на 0,54%.",
@@ -364,7 +367,13 @@
 "Исследователи Google описали сценарий квантовой атаки на Bitcoin: по предложенному методу приватные ключи можно восстановить за 21 секунду, но для этого нужен парк из до 37 квантовых машин с возможнос",
 "Генштаб сообщил о взятии Орехова и подготовке плана операции в Запорожье.",
 "Акции A10 Networks снижаются после объявления о размещении акций на $100 млн.",
-"Google выпустила ИИ-агентов Gemini «minis», которые работают в Microsoft 365 и Slack. Компания также будет поддерживать модели OpenAI и Anthropic наряду со своими."
+"Google выпустила ИИ-агентов Gemini «minis», которые работают в Microsoft 365 и Slack. Компания также будет поддерживать модели OpenAI и Anthropic наряду со своими.",
+"Акции Aspen Aerogels снижаются в ходе торгов. Причины в новости не раскрыты.",
+"Акции Nu Holdings резко растут в ходе торгов. Причины в новости не раскрыты.",
+"Акции Nvidia выросли на 2% на фоне предположений, что компания уложится в срок подачи квартального отчёта 10-Q.",
+"США обвиняют китайского гендиректора в сотрудничестве с Megaspeed по перенаправлению технологий Nvidia в Китай в обход экспортного контроля.",
+"Акции Oracle растут в ходе торгов. Причины в новости не раскрыты.",
+"Акции SailPoint снижаются в ходе торгов. Причины в новости не раскрыты."
 ],
 "premarket_slot": "2026-12-09"
 }
