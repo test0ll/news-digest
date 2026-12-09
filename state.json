@@ -478,13 +478,14 @@
 "https://www.investing.com/news/economy-news/here-is-how-the-latest-rate-hike-will-impact-your-money-5077658",
 "https://www.investing.com/news/stock-market-news/why-is-mbx-biosciences-stock-sliding-in-afterhours-trading-today-93CH-5077713",
 "https://www.investing.com/news/economy-news/us-defense-bill-sets-record-spending-drops-israel-and-pentagon-rename-plans-93CH-5077720",
-"https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737",
+"https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739"
 ],
-"last_run": 1796856724,
+"last_run": 1796856862,
 "prices_slot": "2026-12-09-19",
 "feeds_version": 2,
 "recent": [
-"Согласно прогнозам, представители ФРС допускают два повышения ключевой ставки в 2027 году.",
 "Micron Technology и Microsoft вошли в число лидеров по изменению рыночной капитализации по итогам среды.",
 "83 криптокомпании, включая Coinbase, Ripple и a16z, подписали письмо Blockchain Association и обязались опубликовать планы перехода на постквантовую криптографию. Casper нацелен на квантово-устойчивые",
 "Фонд Solana объединил 60 участников, включая Coinbase, Mastercard и Stripe, чтобы перевести сеть на квантово-устойчивую криптографию. Сроки внедрения в основной сети назначены на 2027 год.",
@@ -523,7 +524,8 @@
 "Центральный банк Бразилии сохранил ключевую ставку на уровне 13,75%.",
 "Акции MBX Biosciences снижаются на торгах после закрытия. Причина в новости не указана.",
 "Законопроект об оборонном бюджете США предусматривает рекордные расходы. Из документа исключены положения, связанные с Израилем, и планы переименования Пентагона.",
-"Глава Nvidia Дженсен Хуанг получит зарплату в $1 после возвращения в компанию. Остальные руководители получат крупные премии, если останутся в Nvidia."
+"Глава Nvidia Дженсен Хуанг получит зарплату в $1 после возвращения в компанию. Остальные руководители получат крупные премии, если останутся в Nvidia.",
+"Трамп провёл встречу с советниками по ИИ и руководителями корпораций о взломах с использованием ИИ."
 ],
 "premarket_slot": "2026-12-09"
 }
