@@ -244,9 +244,10 @@
 "https://www.rbc.ru/politics/09/12/2026/6b193cbedc23672f97ebd12f",
 "https://www.investing.com/news/stock-market-news/goldman-flags-2-uk-homebuilder-stocks-as-policy-support-sets-stage-for-recovery-5075964",
 "https://www.investing.com/news/stock-market-news/tenaris-stock-rises-after-completing-artrom-steel-tubes-acquisition-93CH-5076048",
-"https://www.rbc.ru/quote/09/12/2026/6b193acede6ec21e912d9160"
+"https://www.rbc.ru/quote/09/12/2026/6b193acede6ec21e912d9160",
+"https://forklog.com/ethereum-foundation-obyavila-o-perehode-v-rezhim-mobilizatsii-iz-za-kvantovoj-ugrozy"
 ],
-"last_run": 1796816964,
+"last_run": 1796817225,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
@@ -262,6 +263,7 @@
 "Citi призывает руководство Volkswagen улучшить коммуникацию после нового предупреждения о прибыли.",
 "Goldman Sachs выделил две акции британских застройщиков жилья. По его оценке, поддержка со стороны властей создаёт условия для восстановления отрасли.",
 "Акции Tenaris растут после завершения приобретения Artrom Steel Tubes.",
-"Аналитики в опросе ЦБ повысили прогноз средней ключевой ставки на 2027–2028 годы. На 2027 год они ждут сохранения ставки на уровне 13,5% вместо прежних 12,8%, на 2028 год — 11%."
+"Аналитики в опросе ЦБ повысили прогноз средней ключевой ставки на 2027–2028 годы. На 2027 год они ждут сохранения ставки на уровне 13,5% вместо прежних 12,8%, на 2028 год — 11%.",
+"Ethereum Foundation перевела команду в режим «мобилизации» из-за квантовой угрозы. Приоритетом стала постквантовая защита (PQAI). Хардфорк Hegota с защитой на уровне исполнения запланирован на первый "
 ]
 }
