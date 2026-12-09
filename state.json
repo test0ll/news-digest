@@ -226,9 +226,32 @@
 "https://www.kommersant.ru/doc/9164844",
 "https://www.kommersant.ru/doc/9164729",
 "https://www.kommersant.ru/doc/9164712",
-"https://www.kommersant.ru/doc/9163745"
+"https://www.kommersant.ru/doc/9163745",
+"https://www.investing.com/news/stock-market-news/why-is-gloo-stock-surging-today-93CH-5075953",
+"https://www.investing.com/news/economy-news/us-stock-futures-edge-down-after-recovery-fed-in-focus-5075954",
+"https://www.investing.com/news/stock-market-news/why-is-enagas-stock-rallying-today-93CH-5075968",
+"https://www.investing.com/news/economy-news/fed-gets-closer-to-critical-debate-over-future-of-balance-sheet-5075974",
+"https://www.investing.com/news/economy-news/trump-admin-seeks-ai-cybersecurity-experts-to-guard-federal-systems--report-5075989",
+"https://www.investing.com/news/economy-news/trump-administration-seeks-ai-cybersecurity-engineers-to-protect-federal-systemsaxios-reports-5075999",
+"https://www.investing.com/news/economy-news/fed-poised-to-unveil-rate-hike-updated-policymaker-projections-5075966",
+"https://www.investing.com/news/stock-market-news/european-shares-tread-water-ahead-of-fed-dotplot-and-ecbs-comments-5075560",
+"https://www.investing.com/news/stock-market-news/analysiscorporate-resistance-tests-secs-vision-for-blockchainbased-stock-trading-5076000",
+"https://www.investing.com/news/stock-market-news/exclusivetrump-media-targets-news-outlets-retail-brokerages-ai-agents-in-growth-push-ceo-says-5075967",
+"https://www.investing.com/news/economy-news/return-of-the-black-box-feds-next-dot-plot-could-be-its-last-5076002",
+"https://www.investing.com/news/stock-market-news/londons-ftse-100-edges-up-near-record-territory-ahead-of-fed-5075546"
 ],
-"last_run": 1796814970,
+"last_run": 1796815284,
 "prices_slot": "2026-12-09-07",
-"feeds_version": 2
+"feeds_version": 2,
+"recent": [
+"Акции компании Gloo резко растут в ходе торгов.",
+"Фьючерсы на американские акции немного снижаются после восстановления. Внимание рынка приковано к ФРС.",
+"ФРС приближается к ключевой дискуссии о будущем своего баланса. Подробности в заголовке не раскрыты.",
+"ФРС готовится объявить о повышении ключевой ставки и опубликовать обновлённые прогнозы членов комитета по монетарной политике.",
+"Европейские акции торгуются почти без изменений в ожидании «dot plot» ФРС и комментариев ЕЦБ.",
+"Сопротивление компаний проверяет на прочность видение SEC о торговле акциями на основе блокчейна.",
+"Trump Media планирует расширяться в сторону новостных изданий, розничных брокерских услуг и ИИ-агентов, сообщил гендиректор компании.",
+"Следующий «dot plot» ФРС может стать последним: регулятор рассматривает отказ от публикации прогнозов членов FOMC и возврат к «чёрному ящику».",
+"Индекс FTSE 100 незначительно растёт и находится вблизи рекордных значений перед решением ФРС."
+]
 }
