@@ -310,13 +310,18 @@
 "https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719",
 "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.rbc.ru/politics/03/08/2025/62074b119a7947b0e49b36f7",
-"https://www.rbc.ru/rbcfreenews/6b19542f6db941d823601044"
+"https://www.rbc.ru/rbcfreenews/6b19542f6db941d823601044",
+"https://www.investing.com/news/stock-market-news/a10-networks-stock-drops-after-100m-share-offering-announcement-5076749",
+"https://www.investing.com/news/stock-market-news/why-is-evolution-petroleum-stock-climbing-today-93CH-5076757",
+"https://www.investing.com/news/stock-market-news/why-is-innovage-stock-surging-today-93CH-5076760",
+"https://www.investing.com/news/stock-market-news/why-is-marriott-vacations-worldwide-stock-climbing-today-93CH-5076761",
+"https://www.investing.com/news/stock-market-news/why-is-rivian-stock-climbing-today-93CH-5076782",
+"https://www.investing.com/news/stock-market-news/why-is-acacia-research-stock-rallying-today-93CH-5076789"
 ],
-"last_run": 1796826714,
+"last_run": 1796827113,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Фьючерсы на индекс TSX снижаются перед решениями Банка Канады и ФРС по ключевой ставке.",
 "Акции французской биотехнологической компании Inventiva обвалились на 86% после неудачного результата испытаний препарата от заболевания печени.",
 "Индексы Dow Jones и S&P 500 находятся под наблюдением на предмет «креста смерти», то есть пересечения краткосрочной скользящей средней вниз долгосрочной, в день решения ФРС по ставке.",
 "Минфин Молдовы опубликовал результаты аукциона государственных ценных бумаг от 09.12.2026. Подробные цифры приведены в PDF-документе по ссылке.",
@@ -355,7 +360,8 @@
 "Акции Circle Internet растут в ходе торгов. Причины в новости не раскрыты.",
 "Акции Marriott Vacations Worldwide растут после повышения прогноза на 2026 год и сильного прогноза на 2027 год.",
 "Исследователи Google описали сценарий квантовой атаки на Bitcoin: по предложенному методу приватные ключи можно восстановить за 21 секунду, но для этого нужен парк из до 37 квантовых машин с возможнос",
-"Генштаб сообщил о взятии Орехова и подготовке плана операции в Запорожье."
+"Генштаб сообщил о взятии Орехова и подготовке плана операции в Запорожье.",
+"Акции A10 Networks снижаются после объявления о размещении акций на $100 млн."
 ],
 "premarket_slot": "2026-12-09"
 }
