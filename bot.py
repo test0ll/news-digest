@@ -154,6 +154,7 @@ FLASH_PROMPT = """Ты редактор финансового Telegram-кана
 - tags: 2–4 хэштега строчными. Тема: #экономика #дкп #инфляция #нефть #газ #золото #валюта #крипто
   #отчетность #торговля #геополитика #санкции #ipo #сделка. Страна или регион: #сша #китай #европа
   #россия #украина. Для компании или монеты добавь тикер латиницей заглавными: #AAPL #NVDA #BTC #ETH.
+- Внутри строк JSON для кавычек используй «ёлочки», не прямые двойные кавычки.
 - text: суть в 1–2 коротких предложениях, не больше 280 знаков, сухо, без воды и без оценок. Цифры,
   проценты и имена сохраняй точно. Если в новости громкое заявление официального лица, напиши его
   ЗАГЛАВНЫМИ БУКВАМИ и в конце «— Фамилия». Не добавляй фактов, которых нет в новости. Источник не пиши.
@@ -425,16 +426,22 @@ def flash(it, recent):
     """Ask Claude for a short post. Returns a dict, {"skip": True}, or None on failure."""
     news = (f"Источник: {it['source']}\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n\n"
             "Уже отправлено:\n" + ("\n".join(f"- {r}" for r in recent[-RECENT_KEEP:]) or "(пусто)"))
-    out = ask_claude(FLASH_MODEL, FLASH_PROMPT, news, max_tokens=1000)
-    if out is None:
-        return None
-    m = re.search(r"\{.*\}", out, re.S)
-    try:
-        d = json.loads(m.group(0)) if m else None
-    except ValueError:
-        d = None
+    d = None
+    for attempt in range(2):
+        out = ask_claude(FLASH_MODEL, FLASH_PROMPT, news, max_tokens=1000)
+        if out is None:
+            return None
+        m = re.search(r"\{.*\}", out, re.S)
+        try:
+            d = json.loads(m.group(0)) if m else None
+        except ValueError:
+            d = None
+        if isinstance(d, dict):
+            break
+        print(f"[warn] flash: not JSON: {out[:400]!r}", file=sys.stderr)
+        news += ("\n\nПрошлый ответ не был корректным JSON. Верни только JSON-объект; внутри строк "
+                 "используй кавычки «ёлочки», а не прямые двойные кавычки.")
     if not isinstance(d, dict):
-        print(f"[warn] flash: not JSON: {out[:200]!r}", file=sys.stderr)
         return None
     if d.get("skip"):
         return {"skip": True}
@@ -446,7 +453,8 @@ def flash(it, recent):
 def flash_html(it, d):
     tags = " ".join(t if t.startswith("#") else "#" + t
                     for t in (str(x).strip().replace(" ", "_") for x in d.get("tags") or []) if t)
-    head = f"{d.get('mark') or ''}{d.get('flags') or ''}{tags}".strip()
+    flags = "".join(str(d.get("flags") or "").split())
+    head = f"{d.get('mark') or ''}{flags}{tags}".strip()
     src = f"— <a href=\"{html.escape(it['link'], quote=True)}\">{html.escape(it['source'])}</a>"
     out = (html.escape(head) + "\n" if head else "") + html.escape(str(d["text"]).strip()) + "\n" + src
     note = str(d.get("note") or "").strip()
