@@ -328,13 +328,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-climbing-today-93CH-5076831",
 "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5076835",
 "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-rallying-today-93CH-5076839",
-"https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-sliding-today-93CH-5076841"
+"https://www.investing.com/news/stock-market-news/why-is-sailpoint-stock-sliding-today-93CH-5076841",
+"https://www.rbc.ru/quote/09/12/2026/6b190782324eb58b5e18a917"
 ],
-"last_run": 1796828204,
+"last_run": 1796828472,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Аналитик описывает ситуацию в полупроводниковом секторе как «жонглирование» перед выходом отчетности Broadcom.",
 "Большинство экономистов в опросе Reuters ожидают, что ЕЦБ повысит ключевую ставку 17 декабря и ещё раз в следующем квартале.",
 "Фондовый рынок Саудовской Аравии закрылся в минусе: индекс Tadawul All Share снизился на 0,54%.",
 "Акции Dianthus Therapeutics выросли на 21% после положительных данных испытаний при MMN.",
@@ -373,7 +373,8 @@
 "Акции Nvidia выросли на 2% на фоне предположений, что компания уложится в срок подачи квартального отчёта 10-Q.",
 "США обвиняют китайского гендиректора в сотрудничестве с Megaspeed по перенаправлению технологий Nvidia в Китай в обход экспортного контроля.",
 "Акции Oracle растут в ходе торгов. Причины в новости не раскрыты.",
-"Акции SailPoint снижаются в ходе торгов. Причины в новости не раскрыты."
+"Акции SailPoint снижаются в ходе торгов. Причины в новости не раскрыты.",
+"ЦБ резко снизил официальные курсы доллара и евро более чем на ₽1. Официальные курсы используются, в том числе, для расчетов по контрактам на срочном рынке Московской биржи."
 ],
 "premarket_slot": "2026-12-09"
 }
