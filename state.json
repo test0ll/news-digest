@@ -338,17 +338,18 @@
 "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-022-5076885",
 "https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-rallying-today-93CH-5076888",
 "https://www.investing.com/news/stock-market-news/why-is-mara-holdings-stock-surging-today-93CH-5076890",
-"https://www.investing.com/news/stock-market-news/why-is-intel-stock-climbing-today-93CH-5076892"
+"https://www.investing.com/news/stock-market-news/why-is-intel-stock-climbing-today-93CH-5076892",
+"https://www.investing.com/news/stock-market-news/why-is-super-micro-computer-stock-rallying-today-93CH-5076899",
+"https://www.investing.com/news/stock-market-news/scorpio-tankers-options-imply-18-move-on-earnings-93CH-5076900",
+"https://www.investing.com/news/stock-market-news/jabil-options-signal-83-move-ahead-of-dec-16-earnings-93CH-5076901",
+"https://www.investing.com/news/stock-market-news/lennar-options-signal-64-move-ahead-of-dec-16-earnings-93CH-5076902",
+"https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-138-5076907",
+"https://www.rbc.ru/quote/09/12/2026/6b19722ab50b3a86fb8c11bc"
 ],
-"last_run": 1796829436,
+"last_run": 1796830653,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Фунт стерлингов готовится к четвёртому дню роста подряд перед решением ФРС по ставке.",
-"Акции Photronics резко падают в ходе торгов. Причины в новости не раскрыты.",
-"Акции Madrigal растут после того, как французская биотехнологическая компания отложила публикацию результатов испытаний препарата от MASH фазы 3.",
-"Европейские страны обсуждают меры безопасности Украины после окончания конфликта, включая возможное размещение войск и «воздушную поддержку».",
-"Группа разработчиков Bitcoin предложила план обновления сети с постквантовой и пост-ИИ защитой. Технически это достижимо, но собрать консенсус на софтфорк вовремя будет сложно.",
 "ASML предупреждает о законопроекте США, который может ограничить продажи компании в Китае.",
 "Акции Coinbase растут в ходе торгов. Причины в новости не раскрыты.",
 "Citi пересмотрел рейтинги медтех-компаний: два апгрейда, два даунгрейда и два главных выбора на 2027 год.",
@@ -383,7 +384,12 @@
 "Банк Канады повысил процентные ставки. Устойчивость экономики вновь оживила опасения по поводу инфляции.",
 "Акции Advanced Micro Devices растут в ходе торгов. Причины в новости не раскрыты.",
 "Акции MARA Holdings растут в ходе торгов. Причины в новости не раскрыты.",
-"Акции Intel растут в ходе торгов. Причины в новости не раскрыты."
+"Акции Intel растут в ходе торгов. Причины в новости не раскрыты.",
+"Акции Super Micro Computer растут в ходе торгов. Причины в новости не раскрыты.",
+"Опционный рынок закладывает движение акций Jabil около 8,3% до публикации отчётности 16 декабря.",
+"Опционный рынок закладывает движение акций Lennar около 6,4% до публикации отчётности 16 декабря.",
+"Фондовый рынок Турции закрылся ростом: индекс BIST 100 прибавил 1,38%.",
+"Мосбиржа провела дискретный аукцион по акциям ЛСР из-за роста бумаг на 36%. За два дня акции девелопера подорожали почти на 50%."
 ],
 "premarket_slot": "2026-12-09"
 }
