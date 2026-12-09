@@ -800,6 +800,7 @@ def run_loop(token, chat_id):
                 print(f"[warn] premarket: {e}", file=sys.stderr)
             state["premarket_slot"] = pm
             changed = True
+        before = (len(state.get("seen", [])), state.get("feeds_version"))
         try:
             sent = run_news(state, token, chat_id)
         except Exception as e:
@@ -807,6 +808,8 @@ def run_loop(token, chat_id):
             sent = 0
         if sent:
             print(f"{datetime.now(TZ):%H:%M} news: {sent} item(s)", file=sys.stderr)
+        if (len(state.get("seen", [])), state.get("feeds_version")) != before:
+            changed = True  # skipped news or new sources: remember them too
         if sent or changed:
             save_state(state)
             push_state()
