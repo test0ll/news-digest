@@ -316,13 +316,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-innovage-stock-surging-today-93CH-5076760",
 "https://www.investing.com/news/stock-market-news/why-is-marriott-vacations-worldwide-stock-climbing-today-93CH-5076761",
 "https://www.investing.com/news/stock-market-news/why-is-rivian-stock-climbing-today-93CH-5076782",
-"https://www.investing.com/news/stock-market-news/why-is-acacia-research-stock-rallying-today-93CH-5076789"
+"https://www.investing.com/news/stock-market-news/why-is-acacia-research-stock-rallying-today-93CH-5076789",
+"https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
 ],
-"last_run": 1796827113,
+"last_run": 1796827248,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Акции французской биотехнологической компании Inventiva обвалились на 86% после неудачного результата испытаний препарата от заболевания печени.",
 "Индексы Dow Jones и S&P 500 находятся под наблюдением на предмет «креста смерти», то есть пересечения краткосрочной скользящей средней вниз долгосрочной, в день решения ФРС по ставке.",
 "Минфин Молдовы опубликовал результаты аукциона государственных ценных бумаг от 09.12.2026. Подробные цифры приведены в PDF-документе по ссылке.",
 "Опционы на акции Oracle закладывают исторически крупное движение цены после публикации отчетности на следующей неделе.",
@@ -361,7 +361,8 @@
 "Акции Marriott Vacations Worldwide растут после повышения прогноза на 2026 год и сильного прогноза на 2027 год.",
 "Исследователи Google описали сценарий квантовой атаки на Bitcoin: по предложенному методу приватные ключи можно восстановить за 21 секунду, но для этого нужен парк из до 37 квантовых машин с возможнос",
 "Генштаб сообщил о взятии Орехова и подготовке плана операции в Запорожье.",
-"Акции A10 Networks снижаются после объявления о размещении акций на $100 млн."
+"Акции A10 Networks снижаются после объявления о размещении акций на $100 млн.",
+"Google выпустила ИИ-агентов Gemini «minis», которые работают в Microsoft 365 и Slack. Компания также будет поддерживать модели OpenAI и Anthropic наряду со своими."
 ],
 "premarket_slot": "2026-12-09"
 }
