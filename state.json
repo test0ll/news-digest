@@ -298,13 +298,14 @@
 "https://www.investing.com/news/stock-market-news/acacia-research-stock-rises-on-10m-share-buyback-approval-5076612",
 "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-rallying-today-93CH-5076614",
 "https://www.investing.com/news/stock-market-news/evolution-petroleum-stock-rises-on-10m-buyback-and-new-mexico-farmout-5076619",
-"https://www.investing.com/news/stock-market-news/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party-5076620"
+"https://www.investing.com/news/stock-market-news/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party-5076620",
+"https://www.rbc.ru/quote/09/12/2026/6b194bc9d08add21631a7814",
+"https://www.rbc.ru/rbcfreenews/6b194f496a8e64586489b0cf"
 ],
-"last_run": 1796824820,
+"last_run": 1796825487,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Ethereum Foundation перевела команду в режим «мобилизации» из-за квантовой угрозы. Приоритетом стала постквантовая защита (PQAI). Хардфорк Hegota с защитой на уровне исполнения запланирован на первый ",
 "Акции Ormat Technologies снижаются в ходе торгов. Причины падения в новости не раскрыты.",
 "Boeing готовится разослать уведомления о сокращении персонала на фоне проблем с производством 737.",
 "Apple оспаривает штраф ЕС на 2 млрд долларов по делу Spotify, называя его «ошеломляющим и беспрецедентным».",
@@ -343,7 +344,8 @@
 "Акции Acacia Research растут после одобрения программы выкупа акций на $10 млн.",
 "Акции Strategy растут в ходе торгов. Причины в новости не раскрыты.",
 "Акции Evolution Petroleum растут после объявления программы выкупа акций на $10 млн и сделки farmout в Нью-Мексико.",
-"Эйзенкот заключил сделку с религиозной партией и близок к смещению Нетаньяху с поста премьер-министра Израиля."
+"Эйзенкот заключил сделку с религиозной партией и близок к смещению Нетаньяху с поста премьер-министра Израиля.",
+"Минфин досрочно выполнил программу заимствований на 2026 год. Аукционы по размещению ОФЗ в этом году проводиться не будут."
 ],
 "premarket_slot": "2026-12-09"
 }
