@@ -408,15 +408,18 @@
 "https://www.rbc.ru/rbcfreenews/6b19a5397983315811c10984",
 "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
 "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-"https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss"
+"https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+"https://www.investing.com/news/stock-market-news/costco-ciena-planet-labs-and-more-set-to-report-earnings-thursday-93CH-5077178",
+"https://www.investing.com/news/stock-market-news/cpi-jobless-claims-and-bond-auction-among-key-data-due-thursday-93CH-5077180",
+"https://www.investing.com/news/economy-news/fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show-5077190",
+"https://www.investing.com/news/stock-market-news/micron-tech-microsoft-among-market-cap-stock-movers-on-wednesday-93CH-5077191",
+"https://www.investing.com/news/economy-news/fed-hikes-key-policy-rate-by-25-basis-points-as-expected-5077170",
+"https://www.investing.com/news/economy-news/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-in-2027-5077188"
 ],
-"last_run": 1796843644,
+"last_run": 1796843800,
 "prices_slot": "2026-12-09-19",
 "feeds_version": 2,
 "recent": [
-"Фондовый рынок Греции вырос к закрытию торгов: индекс «Athens General Composite» прибавил 0,81%.",
-"Фондовый рынок Израиля закрылся снижением: индекс TA 35 потерял 0,83%.",
-"Фондовый рынок Норвегии вырос к закрытию торгов: индекс «Oslo OBX» прибавил 0,57%.",
 "Палата представителей США рассмотрит законопроект о новых ограничениях в технологической сфере для Китая на фоне скандала вокруг «Nvidia».",
 "Комиссия по ценным бумагам США (SEC) предложила изменить правила для брокеров-дилеров, работающих с криптоактивами.",
 "ЕС предложил запретить работу криптобиржи KuCoin в России в рамках нового санкционного пакета, следует из документа.",
@@ -453,7 +456,10 @@
 "Президент ЕЦБ Кристин Лагард заявила, что цифровой евро «намного лучше» стейблкоинов и укрепит финансовый суверенитет Европы. Законодатели ЕС продолжают работу над нерешёнными регуляторными вопросами.",
 "ФРС США повысила ключевую ставку на 0,25 процентного пункта, до 4–4,25%. На предыдущем заседании регулятор сохранил ставку без изменений.",
 "Глава Megaspeed заявил, что мужчина, который утверждал, будто действует от имени компании, «никогда не был уполномочен» на это. Компания отрицает связи с обвиняемым в переправке чипов Nvidia в Китай.",
-"Госсекретарь США Марко Рубио заявил, что конфликт на Украине не будет ключевой темой саммита G20. Саммит будет посвящён экономическим вопросам."
+"Госсекретарь США Марко Рубио заявил, что конфликт на Украине не будет ключевой темой саммита G20. Саммит будет посвящён экономическим вопросам.",
+"В четверг отчётность опубликуют Costco, Ciena, Planet Labs и ряд других компаний.",
+"Согласно прогнозам, представители ФРС допускают два повышения ключевой ставки в 2027 году.",
+"Micron Technology и Microsoft вошли в число лидеров по изменению рыночной капитализации по итогам среды."
 ],
 "premarket_slot": "2026-12-09"
 }
