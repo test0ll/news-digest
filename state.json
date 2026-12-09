@@ -358,13 +358,13 @@
 "https://www.investing.com/news/stock-market-news/us-sec-proposes-changes-to-brokerdealer-rules-for-crypto-assets-5074233",
 "https://www.investing.com/news/economy-news/eu-proposes-ban-on-crypto-exchangekucoin-in-russia-sanctions-package-document-shows-5074384",
 "https://www.rbc.ru/rbcfreenews/6b19795b5b0ddad1bc5eb3ce",
-"https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+"https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
+"https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1796833386,
+"last_run": 1796833905,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Фонд Ethereum и Bitmine поддержали Decentralization Research Center на 2027 год. Решение принято на фоне дебатов регуляторов США и Европы о критериях децентрализации в DeFi.",
 "Иран ввёл общенациональный режим остановки работы, чтобы сдержать рост гриппа и сэкономить топливо. Ущерб от войны усугубляет дефицит газа перед пиком зимнего спроса.",
 "Rivian представила систему полуавтономного вождения «point-to-point» без рук водителя для конкуренции с Tesla. Перед событием Autonomy & AI Day компания показала дизайн беспилотного автомобиля для сов",
 "Акции InnovAge растут после одобрения программы выкупа акций на $25 млн.",
@@ -403,7 +403,8 @@
 "Фондовый рынок Норвегии вырос к закрытию торгов: индекс «Oslo OBX» прибавил 0,57%.",
 "Палата представителей США рассмотрит законопроект о новых ограничениях в технологической сфере для Китая на фоне скандала вокруг «Nvidia».",
 "Комиссия по ценным бумагам США (SEC) предложила изменить правила для брокеров-дилеров, работающих с криптоактивами.",
-"ЕС предложил запретить работу криптобиржи KuCoin в России в рамках нового санкционного пакета, следует из документа."
+"ЕС предложил запретить работу криптобиржи KuCoin в России в рамках нового санкционного пакета, следует из документа.",
+"Биткоин вернулся к отметке $50 000 на фоне ожидания решения ФРС по ставке. Цена отскочила на $10 000 от минимума выходных, покупатели пытаются вернуть уровень реализованной цены $51 570."
 ],
 "premarket_slot": "2026-12-09"
 }
