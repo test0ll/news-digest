@@ -263,9 +263,14 @@
 "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
 "https://mf.gov.md/ro/content/comunicat-privind-rezultatele-licita%C8%9Biei-din-09122026",
 "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-"https://www.rbc.ru/finances/09/12/2026/6b191815f8175b6f8ce010b5"
+"https://www.rbc.ru/finances/09/12/2026/6b191815f8175b6f8ce010b5",
+"https://www.investing.com/news/stock-market-news/ai-model-picks-1-etf-and-3-stocks-to-hold-for-the-next-five-years-93CH-5076227",
+"https://www.investing.com/news/stock-market-news/why-is-jjill-stock-plunging-today-93CH-5076228",
+"https://www.investing.com/news/stock-market-news/why-is-chewy-stock-surging-today-93CH-5076232",
+"https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231",
+"https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229"
 ],
-"last_run": 1796819616,
+"last_run": 1796820027,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
@@ -296,6 +301,10 @@
 "Индексы Dow Jones и S&P 500 находятся под наблюдением на предмет «креста смерти», то есть пересечения краткосрочной скользящей средней вниз долгосрочной, в день решения ФРС по ставке.",
 "Минфин Молдовы опубликовал результаты аукциона государственных ценных бумаг от 09.12.2026. Подробные цифры приведены в PDF-документе по ссылке.",
 "Опционы на акции Oracle закладывают исторически крупное движение цены после публикации отчетности на следующей неделе.",
-"Крупнейший акционер Tether Holdings Джанкарло Девазини с декабря прошлого года увеличил состояние с $13,2 млрд до $52,2 млрд. Сейчас он занимает 34-е место в рейтинге Bloomberg Billionaires Index."
+"Крупнейший акционер Tether Holdings Джанкарло Девазини с декабря прошлого года увеличил состояние с $13,2 млрд до $52,2 млрд. Сейчас он занимает 34-е место в рейтинге Bloomberg Billionaires Index.",
+"Акции J.Jill резко падают в ходе торгов. Причины в новости не раскрыты.",
+"Акции Chewy резко растут в ходе торгов. Причины в новости не раскрыты.",
+"Аналитик описывает ситуацию в полупроводниковом секторе как «жонглирование» перед выходом отчетности Broadcom.",
+"Большинство экономистов в опросе Reuters ожидают, что ЕЦБ повысит ключевую ставку 17 декабря и ещё раз в следующем квартале."
 ]
 }
