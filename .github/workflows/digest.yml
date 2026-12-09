@@ -11,7 +11,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "loop (normal work), news, prices, both or test (one latest post)"
+        description: "loop (normal work), preview (posts to the log only), premarket, news, prices, both or test"
         default: "loop"
 
 permissions:
@@ -43,6 +43,7 @@ jobs:
           MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           AI_MODEL: ${{ vars.AI_MODEL }}
+          FLASH_MODEL: ${{ vars.FLASH_MODEL }}
           MODE: ${{ github.event_name == 'schedule' && 'loop' || inputs.mode }}
         run: |
           git config user.name "news-digest-bot"
