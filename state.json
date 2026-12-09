@@ -307,13 +307,13 @@
 "https://www.investing.com/news/stock-market-news/innovage-stock-rises-after-25m-share-repurchase-program-approval-5076624",
 "https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5076712",
 "https://www.investing.com/news/stock-market-news/marriott-vacations-stock-gains-on-raised-2026-guidance-and-strong-2027-forecast-5076714",
-"https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719"
+"https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719",
+"https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1796825908,
+"last_run": 1796826044,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Акции MBX Biosciences выросли на 30% после положительных данных испытаний препарата от ожирения.",
 "OTP рассчитывает ежегодно получать до 100 млрд форинтов ($294 млн) дивидендов от российского бизнеса. За девять месяцев 2026 года этот бизнес принёс банку 158 млрд форинтов ($466 млн) чистой прибыли.",
 "Фьючерсы на индекс TSX снижаются перед решениями Банка Канады и ФРС по ключевой ставке.",
 "Акции французской биотехнологической компании Inventiva обвалились на 86% после неудачного результата испытаний препарата от заболевания печени.",
@@ -352,7 +352,8 @@
 "Rivian представила систему полуавтономного вождения «point-to-point» без рук водителя для конкуренции с Tesla. Перед событием Autonomy & AI Day компания показала дизайн беспилотного автомобиля для сов",
 "Акции InnovAge растут после одобрения программы выкупа акций на $25 млн.",
 "Акции Circle Internet растут в ходе торгов. Причины в новости не раскрыты.",
-"Акции Marriott Vacations Worldwide растут после повышения прогноза на 2026 год и сильного прогноза на 2027 год."
+"Акции Marriott Vacations Worldwide растут после повышения прогноза на 2026 год и сильного прогноза на 2027 год.",
+"Исследователи Google описали сценарий квантовой атаки на Bitcoin: по предложенному методу приватные ключи можно восстановить за 21 секунду, но для этого нужен парк из до 37 квантовых машин с возможнос"
 ],
 "premarket_slot": "2026-12-09"
 }
