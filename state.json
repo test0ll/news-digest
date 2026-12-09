@@ -303,15 +303,16 @@
 "https://www.rbc.ru/rbcfreenews/6b194f496a8e64586489b0cf",
 "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-"https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html"
+"https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+"https://www.investing.com/news/stock-market-news/innovage-stock-rises-after-25m-share-repurchase-program-approval-5076624",
+"https://www.investing.com/news/stock-market-news/why-is-circle-internet-stock-rallying-today-93CH-5076712",
+"https://www.investing.com/news/stock-market-news/marriott-vacations-stock-gains-on-raised-2026-guidance-and-strong-2027-forecast-5076714",
+"https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719"
 ],
-"last_run": 1796825762,
+"last_run": 1796825908,
 "prices_slot": "2026-12-09-07",
 "feeds_version": 2,
 "recent": [
-"Ставки по ипотеке в США на прошлой неделе снова выросли, при этом спрос остался стабильным. Спрос на рефинансирование за неделю подрос, но всё ещё находится около исторически низкого уровня.",
-"Американская Onmine ввела в эксплуатацию четыре площадки для майнинга биткоина в Техасе общей мощностью около 44 МВт. Следующий этап — расширение проекта Adrian: еще 40 МВт планируют выделить под вычи",
-"Глава FATF Джайлс Томсон заявил, что взлом Binance вывел криптовалюты в число приоритетов. Ведомство запустило «короткий и жёсткий» обзор стран, которые ещё не внедрили его стандарт по криптоактивам.",
 "Акции MBX Biosciences выросли на 30% после положительных данных испытаний препарата от ожирения.",
 "OTP рассчитывает ежегодно получать до 100 млрд форинтов ($294 млн) дивидендов от российского бизнеса. За девять месяцев 2026 года этот бизнес принёс банку 158 млрд форинтов ($466 млн) чистой прибыли.",
 "Фьючерсы на индекс TSX снижаются перед решениями Банка Канады и ФРС по ключевой ставке.",
@@ -348,7 +349,10 @@
 "Минфин досрочно выполнил программу заимствований на 2026 год. Аукционы по размещению ОФЗ в этом году проводиться не будут.",
 "Фонд Ethereum и Bitmine поддержали Decentralization Research Center на 2027 год. Решение принято на фоне дебатов регуляторов США и Европы о критериях децентрализации в DeFi.",
 "Иран ввёл общенациональный режим остановки работы, чтобы сдержать рост гриппа и сэкономить топливо. Ущерб от войны усугубляет дефицит газа перед пиком зимнего спроса.",
-"Rivian представила систему полуавтономного вождения «point-to-point» без рук водителя для конкуренции с Tesla. Перед событием Autonomy & AI Day компания показала дизайн беспилотного автомобиля для сов"
+"Rivian представила систему полуавтономного вождения «point-to-point» без рук водителя для конкуренции с Tesla. Перед событием Autonomy & AI Day компания показала дизайн беспилотного автомобиля для сов",
+"Акции InnovAge растут после одобрения программы выкупа акций на $25 млн.",
+"Акции Circle Internet растут в ходе торгов. Причины в новости не раскрыты.",
+"Акции Marriott Vacations Worldwide растут после повышения прогноза на 2026 год и сильного прогноза на 2027 год."
 ],
 "premarket_slot": "2026-12-09"
 }
