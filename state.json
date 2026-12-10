@@ -940,13 +940,15 @@
 "https://www.investing.com/news/stock-market-news/why-is-rh-stock-tumbling-today-93CH-5080522",
 "https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572",
 "https://www.investing.com/news/stock-market-news/starling-oncology-stock-rises-on-nexus-platform-adherence-data-5080573",
-"https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike"
+"https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
+"https://www.investing.com/news/stock-market-news/why-is-gamestop-stock-plunging-today-93CH-5080610",
+"https://www.investing.com/news/stock-market-news/why-is-mitek-systems-stock-surging-today-93CH-5080612",
+"https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613"
 ],
-"last_run": 1796941309,
+"last_run": 1796942248,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Nvidia подала документ, который снизил опасения инвесторов из-за возможного пересмотра отчётности, но часть тревог сохраняется.",
 "Электрическая стратегия Harley-Davidson дошла до суда по банкротству. Какие активы стоит сохранить, в новости не раскрыто.",
 "Конгресс США пытается протолкнуть ограничения на экспорт чипов до конца года, но законопроект застрял в общей очереди решений перед праздниками.",
 "Музыкальные издатели в иске на $3 млрд заявляют, что гендиректор Anthropic Дарио Амодеи лично одобрил загрузку пиратских материалов с защищёнными авторскими правами. Ущерб по торрент-претензиям — боле",
@@ -985,7 +987,8 @@
 "Акции США пережили худший день более чем за месяц. MarketWatch пишет, что ужесточающая риторика ФРС начинает перекрывать долговой ресурс ИИ-компаний, а трещины видны и в более рискованных кредитах. Не",
 "Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
 "Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана.",
-"Акции Starling Oncology растут после данных о приверженности («adherence») к платформе Nexus. Цифры и детали в новости не указаны."
+"Акции Starling Oncology растут после данных о приверженности («adherence») к платформе Nexus. Цифры и детали в новости не указаны.",
+"Акции Mitek Systems (MITK) резко растут на торгах в США. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-10"
 }
