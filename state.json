@@ -728,13 +728,13 @@
 "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.investing.com/news/stock-market-news/why-is-coty-stock-sliding-today-93CH-5078902",
 "https://point.md/ru/novosti/proisshestviya/v-kishineve-sidelka-ograbila-podopechnuiu-vynesla-veshchi-na-pochti-110-000-leev/",
-"https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html"
+"https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+"https://www.investing.com/news/stock-market-news/the-private-company-at-the-center-of-trumps-strategic-minerals-plan-5078841"
 ],
-"last_run": 1796903490,
+"last_run": 1796903893,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Акции австрийской AT&S выросли на 4,1% после сделки на $400 млн с одним из американских гиперскейлеров.",
 "Акции bioMérieux растут на торгах. Причина в новости не указана.",
 "Акции Ubisoft выросли почти на 17% на торгах. Причина в новости не указана.",
 "Meta проиграла судебный спор с антимонопольными регуляторами ЕС по вопросам использования данных.",
@@ -773,7 +773,8 @@
 "Акции SoFi Technologies растут на торгах. Причина в новости не указана.",
 "Китай пообещал более сбалансированную торговлю перед встречей Трампа и Си Цзиньпина. Подробности обещаний в новости не указаны.",
 "Акции Target снижаются на торгах. Причина в новости не указана.",
-"Биткоин опустился ниже $50 000 на фоне «ястребиного» заседания ФРС, которое давит на фьючерсы на акции. Под угрозой рекордная серия из 10 недельных снижений подряд, если цена закроется ниже $46 400."
+"Биткоин опустился ниже $50 000 на фоне «ястребиного» заседания ФРС, которое давит на фьючерсы на акции. Под угрозой рекордная серия из 10 недельных снижений подряд, если цена закроется ниже $46 400.",
+"Частная компания оказалась в центре стратегического плана Трампа по важным минералам. Название компании и условия в новости не раскрыты."
 ],
 "premarket_slot": "2026-12-09"
 }
