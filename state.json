@@ -792,13 +792,18 @@
 "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
 "https://forklog.com/coinbase-paypal-i-eshhe-81-kompaniya-poobeshhali-raskryt-plany-zashhity-ot-kvantovyh-ugroz",
 "https://cryptoslate.com/fidelity-led-three-days-of-bitcoin-etf-inflows-totaling-809-million/",
-"https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000"
+"https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
+"https://www.investing.com/news/stock-market-news/why-is-prokidney-stock-sliding-today-93CH-5079661",
+"https://www.investing.com/news/stock-market-news/humana-rises-as-earnings-outlook-beats-expectations-targets-42-in-2028-5079663",
+"https://www.investing.com/news/stock-market-news/bernstein-cuts-adobe-to-market-perform-after-weak-fy27-guidance-5079664",
+"https://www.investing.com/news/stock-market-news/why-is-humana-stock-climbing-today-93CH-5079676",
+"https://www.investing.com/news/stock-market-news/what-is-inside-the-etf-that-the-fbi-director-bet-big-on-93CH-5079688",
+"https://www.investing.com/news/stock-market-news/this-is-mizuhos-top-lodging-stock-pick-after-management-meet-5079704"
 ],
-"last_run": 1796913163,
+"last_run": 1796913311,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"ФРС завершает пересмотр требований к банковскому капиталу. Крупные банки Уолл-стрит, по ожиданиям, получат послабления.",
 "Законодатели США проведут закрытый брифинг с участием гендиректора Nvidia. Тема и детали в новости не указаны.",
 "Неизвестный хакер 6 декабря взломал раздел для участников Intersect, организации, которая координирует управление и развитие Cardano. Он скопировал контакты, адреса кошельков, налоговые номера и копии",
 "Аналитика CryptoSlate: при подготовке к возможному квантовому кризису вопрос, кто понесёт убытки от кражи криптоактивов, может зависеть от места хранения и условий страхования кастодиальных счетов.",
@@ -837,7 +842,8 @@
 "Трамп заявил, что председатель ФРС Уорш «НЕ ХОЧЕТ БРАТЬ НА СЕБЯ СОВЕТ» — в новости не раскрыто, что именно имеется в виду. — Трамп",
 "Coinbase, PayPal, Kraken, Ripple и ещё 79 компаний подписали письмо Blockchain Association о квантовой безопасности. Участники обязались опубликовать дорожные карты перехода на постквантовые стандарты",
 "Фонд Fidelity возглавил трёхдневный приток в биткоин-ETF в США: чистый приток составил $809 млн, из них около 95% пришлось на Fidelity. BlackRock за этот период показала положительный баланс, но за де",
-"Биткоин опустился до $47 462 в четверг, потеряв уровень выше $50 000, который удерживал в среду. Давление на рисковые активы оказала пауза в строительстве ИИ-дата-центров. Инфляция в США в ноябре совп"
+"Биткоин опустился до $47 462 в четверг, потеряв уровень выше $50 000, который удерживал в среду. Давление на рисковые активы оказала пауза в строительстве ИИ-дата-центров. Инфляция в США в ноябре совп",
+"Акции Humana растут: прогноз по прибыли выше ожиданий рынка. Компания обозначила ориентир «$42» на 2028 год. Подробности в новости не раскрыты."
 ],
 "premarket_slot": "2026-12-10"
 }
