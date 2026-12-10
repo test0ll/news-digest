@@ -854,13 +854,15 @@
 "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
 "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
 "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-"https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit"
+"https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit",
+"https://bitcoinmagazine.com/videos/aj-scaramucci-bitcoin-the-singularity-supercycle",
+"https://newsmaker.md/ru/troe-jitelei-moldovy-poteryali-800-tys-leev-iz-za-moshennikov-policziya-presekla-54-popytki-obmana-za-sutki",
+"https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244"
 ],
-"last_run": 1796922722,
+"last_run": 1796923013,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Coinbase нацелилась до 19 января сделать квантоустойчивыми все хранимые ею биткоины. К концу февраля защищённой будет 85% всех активов. Компания предупредила, что крупные переводы с известных кошелько",
 "Трамп заявил, что председатель ФРС Уорш «НЕ ХОЧЕТ БРАТЬ НА СЕБЯ СОВЕТ» — в новости не раскрыто, что именно имеется в виду. — Трамп",
 "Coinbase, PayPal, Kraken, Ripple и ещё 79 компаний подписали письмо Blockchain Association о квантовой безопасности. Участники обязались опубликовать дорожные карты перехода на постквантовые стандарты",
 "Фонд Fidelity возглавил трёхдневный приток в биткоин-ETF в США: чистый приток составил $809 млн, из них около 95% пришлось на Fidelity. BlackRock за этот период показала положительный баланс, но за де",
@@ -899,7 +901,8 @@
 "Nvidia подала документ, который снизил опасения инвесторов из-за возможного пересмотра отчётности, но часть тревог сохраняется.",
 "Электрическая стратегия Harley-Davidson дошла до суда по банкротству. Какие активы стоит сохранить, в новости не раскрыто.",
 "Конгресс США пытается протолкнуть ограничения на экспорт чипов до конца года, но законопроект застрял в общей очереди решений перед праздниками.",
-"Музыкальные издатели в иске на $3 млрд заявляют, что гендиректор Anthropic Дарио Амодеи лично одобрил загрузку пиратских материалов с защищёнными авторскими правами. Ущерб по торрент-претензиям — боле"
+"Музыкальные издатели в иске на $3 млрд заявляют, что гендиректор Anthropic Дарио Амодеи лично одобрил загрузку пиратских материалов с защищёнными авторскими правами. Ущерб по торрент-претензиям — боле",
+"Разработчик Bitcoin Core Мэтт Корало может продать биткоины, которыми владеет с 2011 года, если к марту на более стойкую криптографию перейдёт слишком мало монет. Размер продажи и сроки в новости не р"
 ],
 "premarket_slot": "2026-12-10"
 }
