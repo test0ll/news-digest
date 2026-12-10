@@ -945,14 +945,14 @@
 "https://www.investing.com/news/stock-market-news/why-is-mitek-systems-stock-surging-today-93CH-5080612",
 "https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-sliding-today-93CH-5080613",
 "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-"https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832"
+"https://www.investing.com/news/stock-market-news/ftse-100-slips-as-financials-energy-stocks-drag-5078832",
+"https://www.investing.com/news/stock-market-news/argan-stock-rises-after-buyback-boost-and-dividend-declaration-5080677",
+"https://www.investing.com/news/stock-market-news/live-nation-rival-aeg-explores-ipo-at-potential-20-bln-valuation-wsj-93CH-5080687"
 ],
-"last_run": 1796943441,
+"last_run": 1796944776,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Электрическая стратегия Harley-Davidson дошла до суда по банкротству. Какие активы стоит сохранить, в новости не раскрыто.",
-"Конгресс США пытается протолкнуть ограничения на экспорт чипов до конца года, но законопроект застрял в общей очереди решений перед праздниками.",
 "Музыкальные издатели в иске на $3 млрд заявляют, что гендиректор Anthropic Дарио Амодеи лично одобрил загрузку пиратских материалов с защищёнными авторскими правами. Ущерб по торрент-претензиям — боле",
 "Разработчик Bitcoin Core Мэтт Корало может продать биткоины, которыми владеет с 2011 года, если к марту на более стойкую криптографию перейдёт слишком мало монет. Размер продажи и сроки в новости не р",
 "Гендиректор Nvidia Дженсен Хуанг в третий раз за 10 дней явится в Конгресс США. Члены комитета Палаты представителей по разведке намерены расспросить его о связях с предполагаемым китайским шпионом.",
@@ -990,7 +990,9 @@
 "Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
 "Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана.",
 "Акции Starling Oncology растут после данных о приверженности («adherence») к платформе Nexus. Цифры и детали в новости не указаны.",
-"Акции Mitek Systems (MITK) резко растут на торгах в США. Причина в новости не указана."
+"Акции Mitek Systems (MITK) резко растут на торгах в США. Причина в новости не указана.",
+"Акции Argan (AGX) растут после объявления программы выкупа собственных акций и дивиденда. Размер выкупа и дивиденда в новости не указан.",
+"Компания AEG, конкурент Live Nation в организации концертов, изучает возможность IPO при потенциальной оценке около $20 млрд, сообщает WSJ."
 ],
 "premarket_slot": "2026-12-10"
 }
