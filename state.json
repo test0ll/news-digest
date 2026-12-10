@@ -719,16 +719,19 @@
 "https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
 "https://forklog.com/haker-vzlomal-portal-cardano-organizatsii-intersect",
 "https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
-"https://ipn.md/ru/ekskursiya-po-kishinyovu-s-dedom-morozom-turisticheskie-trollejbusy-nachnut-kursirovat-s-12-dekabrya/"
+"https://ipn.md/ru/ekskursiya-po-kishinyovu-s-dedom-morozom-turisticheskie-trollejbusy-nachnut-kursirovat-s-12-dekabrya/",
+"https://www.investing.com/news/economy-news/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank-5078852",
+"https://www.investing.com/news/stock-market-news/why-is-sofi-technologies-stock-climbing-today-93CH-5078863",
+"https://www.investing.com/news/stock-market-news/citi-just-promoted-this-chip-stock-to-top-compute-pick-in-2027-5078875",
+"https://www.investing.com/news/economy-news/chinese-leaders-pledge-to-maintain-proper-levels-of-fiscal-deficit-and-spending-in-agendasetting-meeting-5078708",
+"https://www.investing.com/news/stock-market-news/why-is-target-stock-sliding-today-93CH-5078901",
+"https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/stock-market-news/why-is-coty-stock-sliding-today-93CH-5078902"
 ],
-"last_run": 1796902528,
+"last_run": 1796902832,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"ЕВРОПЕЙСКИЕ СТРАНЫ ПЫТАЮТСЯ ВЛОМИТЬСЯ В ПЕРЕГОВОРНЫЙ ЗАЛ ПО УКРАИНЕ, «СНОСЯ ДВЕРИ» — Рябков.",
-"Норвежский регулятор рассматривает возможность приостановить слияние сетевых подразделений Telia и Lyse.",
-"Акции M6 растут: TF1 и Bouygues договорились купить долю RTL в M6 за 1,9 млрд евро.",
-"Акции SCHOTT Pharma растут на торгах. Причина в новости не указана.",
 "Акции австрийской AT&S выросли на 4,1% после сделки на $400 млн с одним из американских гиперскейлеров.",
 "Акции bioMérieux растут на торгах. Причина в новости не указана.",
 "Акции Ubisoft выросли почти на 17% на торгах. Причина в новости не указана.",
@@ -764,7 +767,11 @@
 "ФРС завершает пересмотр требований к банковскому капиталу. Крупные банки Уолл-стрит, по ожиданиям, получат послабления.",
 "Законодатели США проведут закрытый брифинг с участием гендиректора Nvidia. Тема и детали в новости не указаны.",
 "Неизвестный хакер 6 декабря взломал раздел для участников Intersect, организации, которая координирует управление и развитие Cardano. Он скопировал контакты, адреса кошельков, налоговые номера и копии",
-"Аналитика CryptoSlate: при подготовке к возможному квантовому кризису вопрос, кто понесёт убытки от кражи криптоактивов, может зависеть от места хранения и условий страхования кастодиальных счетов."
+"Аналитика CryptoSlate: при подготовке к возможному квантовому кризису вопрос, кто понесёт убытки от кражи криптоактивов, может зависеть от места хранения и условий страхования кастодиальных счетов.",
+"Акции SoFi Technologies растут на торгах. Причина в новости не указана.",
+"Китай пообещал более сбалансированную торговлю перед встречей Трампа и Си Цзиньпина. Подробности обещаний в новости не указаны.",
+"Акции Target снижаются на торгах. Причина в новости не указана.",
+"Биткоин опустился ниже $50 000 на фоне «ястребиного» заседания ФРС, которое давит на фьючерсы на акции. Под угрозой рекордная серия из 10 недельных снижений подряд, если цена закроется ниже $46 400."
 ],
 "premarket_slot": "2026-12-09"
 }
