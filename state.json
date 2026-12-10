@@ -865,14 +865,17 @@
 "https://www.investing.com/news/stock-market-news/spain-stocks-lower-at-close-of-trade-ibex-35-down-115-5080018",
 "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-103-5080021",
 "https://www.investing.com/news/economy-news/bank-of-canadas-new-forecasting-model-contributes-to-more-aggressive-rate-hikes-5080013",
-"https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+"https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
+"https://www.investing.com/news/stock-market-news/why-is-cummins-stock-sliding-today-93CH-5080041",
+"https://www.investing.com/news/stock-market-news/why-is-badger-meter-stock-sliding-today-93CH-5080042",
+"https://www.investing.com/news/stock-market-news/nvidias-10q-the-bad-the-ugly-and-what-the-market-may-be-getting-wrong-5080045",
+"https://www.investing.com/news/economy-news/eu-proposes-ban-on-crypto-exchangekucoin-in-russia-sanctions-package-document-shows-5080054",
+"https://www.investing.com/news/stock-market-news/why-is-symbotic-stock-sliding-today-93CH-5080058"
 ],
-"last_run": 1796923427,
+"last_run": 1796924385,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Coinbase, PayPal, Kraken, Ripple и ещё 79 компаний подписали письмо Blockchain Association о квантовой безопасности. Участники обязались опубликовать дорожные карты перехода на постквантовые стандарты",
-"Фонд Fidelity возглавил трёхдневный приток в биткоин-ETF в США: чистый приток составил $809 млн, из них около 95% пришлось на Fidelity. BlackRock за этот период показала положительный баланс, но за де",
 "Биткоин опустился до $47 462 в четверг, потеряв уровень выше $50 000, который удерживал в среду. Давление на рисковые активы оказала пауза в строительстве ИИ-дата-центров. Инфляция в США в ноябре совп",
 "Акции Humana растут: прогноз по прибыли выше ожиданий рынка. Компания обозначила ориентир «$42» на 2028 год. Подробности в новости не раскрыты.",
 "Ровно 17 лет назад Сатоши Накамото ответил на форуме BitcoinTalk, что потерянные биткоины невозможно восстановить. Из-за квантовой угрозы спор о судьбе этих активов снова ожил в сообществе.",
@@ -910,7 +913,9 @@
 "Конгресс США пытается протолкнуть ограничения на экспорт чипов до конца года, но законопроект застрял в общей очереди решений перед праздниками.",
 "Музыкальные издатели в иске на $3 млрд заявляют, что гендиректор Anthropic Дарио Амодеи лично одобрил загрузку пиратских материалов с защищёнными авторскими правами. Ущерб по торрент-претензиям — боле",
 "Разработчик Bitcoin Core Мэтт Корало может продать биткоины, которыми владеет с 2011 года, если к марту на более стойкую криптографию перейдёт слишком мало монет. Размер продажи и сроки в новости не р",
-"Гендиректор Nvidia Дженсен Хуанг в третий раз за 10 дней явится в Конгресс США. Члены комитета Палаты представителей по разведке намерены расспросить его о связях с предполагаемым китайским шпионом."
+"Гендиректор Nvidia Дженсен Хуанг в третий раз за 10 дней явится в Конгресс США. Члены комитета Палаты представителей по разведке намерены расспросить его о связях с предполагаемым китайским шпионом.",
+"ЕС предлагает запретить работу криптобиржи KuCoin в России в рамках нового пакета санкций, следует из документа.",
+"Акции Symbotic (SYM) снижаются на торгах в США. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-10"
 }
