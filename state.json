@@ -934,14 +934,15 @@
 "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-234-5080441",
 "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-228-5080448",
 "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-313-5080454",
-"https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/intermex-stock-jumps-after-court-blocks-western-union-merger-exit-5080483",
+"https://www.investing.com/news/stock-market-news/why-is-international-money-express-stock-rallying-today-93CH-5080518",
+"https://www.investing.com/news/stock-market-news/why-is-rh-stock-tumbling-today-93CH-5080522"
 ],
-"last_run": 1796939019,
+"last_run": 1796939835,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Токийская компания Remixpoint одобрила покупку биткоинов на сумму до ¥500 млн за счёт избыточных средств. Решение принято через три дня после завершения покупки 127,5 BTC на ¥1 млрд.",
-"Банк HSBC повысил рекомендации по акциям AstraZeneca, Pfizer, GSK и Novartis до «Покупать». Целевые цены и обоснование в новости не раскрыты.",
 "Акции Badger Meter снижаются после того, как Jefferies понизил рекомендацию по бумаге из-за её оценки.",
 "Nvidia подала документ, который снизил опасения инвесторов из-за возможного пересмотра отчётности, но часть тревог сохраняется.",
 "Электрическая стратегия Harley-Davidson дошла до суда по банкротству. Какие активы стоит сохранить, в новости не раскрыто.",
@@ -979,7 +980,9 @@
 "Регуляторы США продвигают правила для стейблкоинов, хранения криптоактивов и инвестиций криптовалют в пенсионные планы до того, как демократы получат контроль. Отрасль ждёт неопределённость регулирова",
 "Трамп раскритиковал председателя ФРС Уорша за нежелание снижать ставки.",
 "Индекс Dow Jones Industrial Average по итогам торгов в США снизился на 3,13%. Акции в целом закрылись в минус.",
-"Акции США пережили худший день более чем за месяц. MarketWatch пишет, что ужесточающая риторика ФРС начинает перекрывать долговой ресурс ИИ-компаний, а трещины видны и в более рискованных кредитах. Не"
+"Акции США пережили худший день более чем за месяц. MarketWatch пишет, что ужесточающая риторика ФРС начинает перекрывать долговой ресурс ИИ-компаний, а трещины видны и в более рискованных кредитах. Не",
+"Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
+"Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-10"
 }
