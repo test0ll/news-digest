@@ -883,13 +883,13 @@
 "https://www.investing.com/news/stock-market-news/feds-capital-overhaul-smaller-banks-may-get-more-relief-than-wall-street-giants-5080118",
 "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
 "https://cryptoslate.com/us-inflation-matches-forecasts-as-cheaper-gasoline-pulls-monthly-prices-lower/",
-"https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+"https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252",
+"https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories"
 ],
-"last_run": 1796928131,
+"last_run": 1796928275,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Акции Meta Platforms растут на торгах в США. Причина в новости не указана.",
 "Акции Tesla растут на торгах в США. Причина в новости не указана.",
 "Акции Caterpillar падают на торгах в США. Причина в новости не указана.",
 "Главный стратег Bitwise Мэтт Хоуган видит путь к новым максимумам крипторынка после успешных обновлений безопасности. Трейдеры платформы Derive сократили ставки на рождественский обвал биткоина.",
@@ -928,7 +928,8 @@
 "Affirm получила одобрение FDIC на создание собственного банка. Это может дать компании более дешёвый источник фондирования на фоне роста ставок ФРС.",
 "ФРС пересматривает правила капитала банков: по заголовку, небольшие банки могут получить больше послаблений, чем крупнейшие банки Уолл-стрит.",
 "Сенатор Синтия Ламмис, которую называют «сенатором биткоина» и которая уходит с поста, хочет запретить одному управляющему активами решать, какие монеты получат держатели ETF, если квантовый риск прив",
-"Разработчики Ethereum отложат некритичные обновления в форке H*, чтобы быстрее выпустить Orbit, постквантовый дизайн консенсуса, сообщил Виталик Бутерин."
+"Разработчики Ethereum отложат некритичные обновления в форке H*, чтобы быстрее выпустить Orbit, постквантовый дизайн консенсуса, сообщил Виталик Бутерин.",
+"Акции Caterpillar снижаются и тянут вниз индекс Dow. Бумага упала на 50% от июньского максимума. По мнению MarketWatch, давление ИИ уже затрагивает не только технологический сектор."
 ],
 "premarket_slot": "2026-12-10"
 }
