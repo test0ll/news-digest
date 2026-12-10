@@ -711,16 +711,17 @@
 "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201",
 "https://forklog.com/news/hoskinson-uvidel-v-devide-shvartse-iz-ripple-cherty-satoshi-nakamoto",
 "https://ipn.md/ru/otpechatki-palczev-stanut-obyazatelnymi-dlya-zayavitelej-i-vladelczev-razreshenij-na-oruzhie-zakonoproekt/",
-"https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
+"https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5078747",
+"https://www.investing.com/news/economy-news/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment-5078748",
+"https://www.investing.com/news/economy-news/a-divided-us-congress-lurches-toward-a-weekend-government-shutdown-5078807",
+"https://www.investing.com/news/stock-market-news/wall-street-banks-set-to-win-capital-relief-as-fed-finalizes-overhaul-5078810",
+"https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785"
 ],
-"last_run": 1796901033,
+"last_run": 1796901458,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Акции Serco снижаются на торгах. Причина в новости не указана.",
-"Акции Frasers Group растут на торгах. Причина в новости не указана.",
-"Что известно о Megaspeed — компании, оказавшейся в центре скандала вокруг Nvidia.",
-"Акции Watches of Switzerland растут на торгах. Причина в новости не указана.",
 "Американские военные и чиновники призвали торговцев сырьём и судовладельцев направить через Ормузский пролив больше нефтяных танкеров на фоне войны США и Ирана, которая идёт десятый месяц. Информация ",
 "Руководители «Нафтогаза» заявили о признаках возобновления поддержки Киева со стороны республиканцев в Конгрессе, несмотря на угрозы Трампа прекратить помощь Украине.",
 "ЕВРОПЕЙСКИЕ СТРАНЫ ПЫТАЮТСЯ ВЛОМИТЬСЯ В ПЕРЕГОВОРНЫЙ ЗАЛ ПО УКРАИНЕ, «СНОСЯ ДВЕРИ» — Рябков.",
@@ -756,7 +757,11 @@
 "Upbit переносит биткоин-активы в новые холодные кошельки в рамках превентивной меры против криптографических угроз. По словам биржи, более 99% активов пользователей по стоимости хранятся в холодных ко",
 "Цены на чипы Nvidia на чёрном рынке Китая выросли на фоне ограничений экспорта США. Об этом сообщает Bloomberg.",
 "Securitize объявила о партнёрстве с Finstreet и Hanwha по расширению токенизации инвестиционных продуктов на Ближнем Востоке и в Азии. Партнёры изучат новые каналы распределения таких продуктов.",
-"Nscale откладывает строительство крупного дата-центра в Западной Вирджинии. Под угрозой сделка с Anthropic на $44,6 млрд."
+"Nscale откладывает строительство крупного дата-центра в Западной Вирджинии. Под угрозой сделка с Anthropic на $44,6 млрд.",
+"Фьючерсы на американские индексы снижаются на фоне предупреждения Nvidia и ястребиной позиции ФРС.",
+"Разделённый Конгресс США движется к правительственному шатдауну на выходных.",
+"ФРС завершает пересмотр требований к банковскому капиталу. Крупные банки Уолл-стрит, по ожиданиям, получат послабления.",
+"Законодатели США проведут закрытый брифинг с участием гендиректора Nvidia. Тема и детали в новости не указаны."
 ],
 "premarket_slot": "2026-12-09"
 }
