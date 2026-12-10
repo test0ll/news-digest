@@ -764,13 +764,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-lovesac-stock-cratering-today-93CH-5079394",
 "https://www.investing.com/news/stock-market-news/adobe-valuation-and-growth-analysis-after-guidance-miss-and-analyst-downgrades-93CH-5079421",
 "https://www.investing.com/news/stock-market-news/top-homebuilder-stocks-to-watch-over-the-next-6-to-12-months-93CH-5079435",
-"https://forklog.com/news/ai/crowdstrike-chislo-vzlomov-s-pomoshhyu-ii-vyroslo-pochti-v-100-raz"
+"https://forklog.com/news/ai/crowdstrike-chislo-vzlomov-s-pomoshhyu-ii-vyroslo-pochti-v-100-raz",
+"https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1796910165,
+"last_run": 1796910305,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"С 11 декабря бензин Benzina 95 подорожает на 9 бани и будет стоить 28,14 лея за литр. Дизель стандарт подешевеет на 20 бани, до 29,88 лея за литр. Новые предельные цены установило ANRE для АЗС Молдовы",
 "Материнская компания биржи Kraken Payward вступила в украинскую ассоциацию «Виртуальные активы Украины» (VAU). Компания будет участвовать в диалоге с законодателями и делиться опытом работы на европей",
 "Японская SBI строит сеть распределения XRP. Награды акционерам SBI Global Asset Management составили от 12 до 70 XRP на одного акционера.",
 "Депутат Ион Кику предупреждает: более 170 тыс. бюджетников в 2027 году могут получить повышение, которое не покроет даже инфляцию 2026 года. Он обвиняет PAS в отклонении поправок о более высоких зарпл",
@@ -809,7 +809,8 @@
 "Комиссия CFTC спрашивает, может ли розничный покупатель в США получить биткоин, купленный с плечом, если кредитор сохраняет залог на монеты.",
 "Акции Vera Bradley резко растут на торгах в США. Причина в новости не указана.",
 "Adobe дала прогноз ниже ожиданий аналитиков, а несколько аналитиков понизили рекомендации по акциям. Цифры прогноза в новости не указаны.",
-"CrowdStrike сообщила, что с июля по ноябрь число взломов с использованием ИИ выросло в 91 раз. Злоумышленники применяют открытый ИИ-фреймворк Artex, который позволяет быстро находить уязвимости в защи"
+"CrowdStrike сообщила, что с июля по ноябрь число взломов с использованием ИИ выросло в 91 раз. Злоумышленники применяют открытый ИИ-фреймворк Artex, который позволяет быстро находить уязвимости в защи",
+"Фонд Ethereum назначил первый пересмотр финансирования Ethereum Kernel на второй квартал 2027 года. Kernel определяет, что нужно для работы сети, сколько стоит эта работа и кто из финансирующих должен"
 ],
 "premarket_slot": "2026-12-09"
 }
