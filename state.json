@@ -895,13 +895,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-spdr-sp-500-etf-trust-sliding-today-93CH-5080164",
 "https://www.investing.com/news/stock-market-news/why-is-invesco-qqq-trust-stock-sliding-today-93CH-5080166",
 "https://www.investing.com/news/stock-market-news/amd-yandex-among-market-cap-stock-movers-on-thursday-93CH-5080170",
-"https://www.investing.com/news/stock-market-news/why-is-ishares-russell-2000-etf-sliding-today-93CH-5080171"
+"https://www.investing.com/news/stock-market-news/why-is-ishares-russell-2000-etf-sliding-today-93CH-5080171",
+"https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
 ],
-"last_run": 1796930440,
+"last_run": 1796930726,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Акции Applied Materials (AMAT) снижаются на торгах в США. Причина в новости не указана.",
 "Акции Astronics растут после того, как компания одобрила программу выкупа собственных акций на $100 млн.",
 "Акции NVIDIA снижаются на торгах в США. Причина в новости не указана.",
 "Акции CoreWeave снижаются на торгах в США. Причина в новости не указана.",
@@ -940,7 +940,8 @@
 "Ликвидации длинных позиций по биткоину в четвёртом квартале приблизились к $10 млрд, это второй показатель в истории. Объём вырос более чем втрое по сравнению с предыдущим кварталом, до конца квартала",
 "Компания AmericanFortress планирует в течение недели представить предложение по бесплатной квантовой защите для биткоина. Технология может оставить уязвимыми некоторые из самых старых кошельков сети.",
 "Акции американских банков слабеют на фоне выравнивания кривой доходности, которое вызвали повышения ставок ФРС. Рынок опасается, что инверсия кривой может стать предвестником рецессии.",
-"Фонд SPDR S&P 500 ETF Trust (SPY), повторяющий индекс S&P 500, снижается на торгах в США. Причина в новости не указана."
+"Фонд SPDR S&P 500 ETF Trust (SPY), повторяющий индекс S&P 500, снижается на торгах в США. Причина в новости не указана.",
+"MarketWatch пишет, что война с Ираном обходится каждой американской семье в $2 340. Инфляция ощущается на заправках, в магазинах и в других расходах, а новые повышения ставок ФРС могут ухудшить ситуац"
 ],
 "premarket_slot": "2026-12-10"
 }
