@@ -676,14 +676,17 @@
 "https://www.investing.com/news/stock-market-news/indonesia-stocks-higher-at-close-of-trade-idx-composite-index-up-073-5078568",
 "https://www.investing.com/news/stock-market-news/the-hidden-tech-distributor-behind-americas-pc-upgrade-boom-5076704",
 "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-"https://cryptoslate.com/could-a-520-byte-limit-stop-bitcoin-from-checking-a-quantum-resistant-signature/"
+"https://cryptoslate.com/could-a-520-byte-limit-stop-bitcoin-from-checking-a-quantum-resistant-signature/",
+"https://www.investing.com/news/stock-market-news/cyber-stocks-are-trading-at-800x-pe-yet-check-point-sits-at-21x-earnings-5076657",
+"https://www.investing.com/news/stock-market-news/forget-90x-chip-stocks-western-digital-is-growing-sales-64-at-11x-5076699",
+"https://www.investing.com/news/stock-market-news/why-is-oxford-industries-stock-crashing-today-93CH-5078585",
+"https://www.investing.com/news/stock-market-news/why-is-amc-robotics-stock-climbing-today-93CH-5078586",
+"https://www.investing.com/news/economy-news/ubs-sees-rising-risk-of-earlier-fed-rate-hikes-after-hawkish-projections-5078587"
 ],
-"last_run": 1796895676,
+"last_run": 1796896618,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Тайваньский индекс Taiwan Weighted по итогам торгов вырос на 0,96%.",
-"Выручка TSMC за ноябрь выросла на 63,5% г/г на фоне высокого спроса на чипы для ИИ.",
 "Приток средств в индийские фонды акций упал до минимума за 42 месяца: инвесторы фиксируют прибыль на фоне роста рынка.",
 "Hengda, дочерняя структура China Evergrande, получила требования кредиторов на $180 млрд, следует из документа.",
 "Минцифры прорабатывает меры по защите ключевых объектов связи от атак. Цель — бесперебойность услуг связи «в условиях деструктивного воздействия» и повышение устойчивости сетей.",
@@ -721,7 +724,9 @@
 "Избыточные резервы Tether сократились до уровня выше $6 млрд на фоне падения крипторынка. Об этом со ссылкой на представителя компании сообщает The Information.",
 "Фрилансеры Молдовы в ноябре получили доходы на 59,51 млн лей, единый налог за месяц составит 9,07 млн лей. Налоговая служба отправила 4 742 платёжных уведомления на электронную почту, их также можно п",
 "Акции Broadcom растут на торгах. Причина в новости не указана.",
-"Гонконг одобрил законопроект о налоговых льготах для частных фондов и family office. Прибыль от квалифицированных криптоинвестиций получит существующие налоговые освобождения."
+"Гонконг одобрил законопроект о налоговых льготах для частных фондов и family office. Прибыль от квалифицированных криптоинвестиций получит существующие налоговые освобождения.",
+"Акции Oxford Industries резко падают на торгах. Причина в новости не указана.",
+"UBS считает, что риск более раннего повышения ставок ФРС растёт после жёстких прогнозов регулятора."
 ],
 "premarket_slot": "2026-12-09"
 }
