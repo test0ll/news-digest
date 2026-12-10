@@ -518,14 +518,14 @@
 "https://www.investing.com/news/economy-news/eu-institutions-agree-on-legal-framework-for-digital-euro-5078076",
 "https://www.investing.com/news/stock-market-news/why-is-suzhou-ribo-life-science-stock-surging-today-93CH-5078077",
 "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-raises-base-rate-to-450-following-us-fed-hike-5078089",
-"https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099"
+"https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
+"https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-rising-today-93CH-5078108",
+"https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-rallying-today-93CH-5078109"
 ],
-"last_run": 1796874966,
+"last_run": 1796876270,
 "prices_slot": "2026-12-09-19",
 "feeds_version": 2,
 "recent": [
-"Председатель ФРС Уорш изложил планы по созданию целевых групп и изменения в коммуникации регулятора.",
-"Фондовый рынок Канады вырос к закрытию торгов: индекс S&P/TSX Composite прибавил 0,72%.",
 "Broadcom прогнозирует выручку за первый квартал выше ожиданий аналитиков на фоне спроса на решения для «ИИ».",
 "Фондовый рынок Мексики вырос к закрытию торгов: индекс S&P/BMV IPC прибавил 0,38%.",
 "Фондовый рынок США завершил торги разнонаправленно: индекс Dow Jones Industrial Average снизился на 0,01%.",
@@ -563,7 +563,9 @@
 "Институты ЕС согласовали правовые рамки для цифрового евро.",
 "Акции Suzhou Ribo Life Science резко растут. Причина в новости не указана.",
 "Управление денежного рынка Гонконга повысило базовую ставку до 4,50% вслед за повышением ставки ФРС США.",
-"Азиатские фондовые рынки выросли на фоне восстановления акций технологического сектора. Инвесторы сосредоточены на жёстком прогнозе ФРС."
+"Азиатские фондовые рынки выросли на фоне восстановления акций технологического сектора. Инвесторы сосредоточены на жёстком прогнозе ФРС.",
+"Акции Samsung Electronics растут. Причина в новости не указана.",
+"Акции SK Hynix растут на торгах. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-09"
 }
