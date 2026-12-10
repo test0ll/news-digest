@@ -514,14 +514,14 @@
 "https://www.investing.com/news/stock-market-news/why-is-endeavour-stock-falling-today-93CH-5078059",
 "https://www.investing.com/news/stock-market-news/why-is-nextdc-stock-surging-today-93CH-5078060",
 "https://www.rbc.ru/rbcfreenews/6b1a0fa8baac49e35968286a",
-"https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html"
+"https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
+"https://www.investing.com/news/economy-news/eu-institutions-agree-on-legal-framework-for-digital-euro-5078076",
+"https://www.investing.com/news/stock-market-news/why-is-suzhou-ribo-life-science-stock-surging-today-93CH-5078077"
 ],
-"last_run": 1796873100,
+"last_run": 1796873757,
 "prices_slot": "2026-12-09-19",
 "feeds_version": 2,
 "recent": [
-"Индекс Мосбиржи MOEX Russia к закрытию торгов снизился на 0,05%.",
-"В четверг выйдет отчёт по индексу потребительских цен (CPI) в США. По ожиданиям, общий показатель снизится на 0,1%.",
 "США детализировали предложение о снижении тарифов для нового завода Audi, сообщил сенатор-республиканец.",
 "Фондовый рынок Колумбии вырос к закрытию торгов: индекс COLCAP прибавил 0,92%.",
 "Председатель ФРС Уорш изложил планы по созданию целевых групп и изменения в коммуникации регулятора.",
@@ -559,7 +559,9 @@
 "Акции Southern Cross Electrical Engineering растут. Причины роста в новости не указаны.",
 "Акции Endeavour снижаются. Причина в новости не указана.",
 "Акции NEXTDC растут. Причина в новости не указана.",
-"ТРАМП: Демократы требуют вывести войска и уйти, но этого нельзя сделать, потому что Иран никогда не должен получить ядерное оружие. — Трамп"
+"ТРАМП: Демократы требуют вывести войска и уйти, но этого нельзя сделать, потому что Иран никогда не должен получить ядерное оружие. — Трамп",
+"Институты ЕС согласовали правовые рамки для цифрового евро.",
+"Акции Suzhou Ribo Life Science резко растут. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-09"
 }
