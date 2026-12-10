@@ -927,14 +927,18 @@
 "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
 "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
 "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-020-5080393",
+"https://www.investing.com/news/economy-news/trump-criticizes-fed-chair-warsh-over-rate-cut-reluctance-93CH-5080418",
+"https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-005-5080428",
+"https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-234-5080441",
+"https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-228-5080448",
+"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-313-5080454"
 ],
-"last_run": 1796938451,
+"last_run": 1796938609,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Mediawan ведёт переговоры о возможном слиянии с Lionsgate, создателем «Голодных игр», со ссылкой на источники. Компании пока не подтвердили информацию.",
-"Акции Lionsgate растут на 4% на фоне сообщений о переговорах о слиянии с Mediawan, создателем «Голодных игр». Компании пока не подтвердили информацию, ссылаясь на источники.",
 "Дженсен Хуанг вернулся на пост главы Nvidia через 11 дней после ухода: базовая зарплата составит $1 в год, денежных бонусов не будет. При уходе он лишился прав на акционерные вознаграждения примерно н",
 "Токийская компания Remixpoint одобрила покупку биткоинов на сумму до ¥500 млн за счёт избыточных средств. Решение принято через три дня после завершения покупки 127,5 BTC на ¥1 млрд.",
 "Банк HSBC повысил рекомендации по акциям AstraZeneca, Pfizer, GSK и Novartis до «Покупать». Целевые цены и обоснование в новости не раскрыты.",
@@ -972,7 +976,9 @@
 "Акции CoreWeave и других neocloud-компаний снижаются, на опционном рынке растёт активность трейдеров.",
 "Ethereum рассматривает переработку механизма консенсуса с защитой от квантовых угроз. По предложению, в работе сети будет участвовать меньше валидаторов, а ключевую роль могут сыграть крупные стейкинг",
 "Trump Media, владелец Truth Social, в понедельник проведёт голосование акционеров по слиянию с компанией в сфере термоядерного синтеза. Демократы готовятся подробно изучить сделку.",
-"Регуляторы США продвигают правила для стейблкоинов, хранения криптоактивов и инвестиций криптовалют в пенсионные планы до того, как демократы получат контроль. Отрасль ждёт неопределённость регулирова"
+"Регуляторы США продвигают правила для стейблкоинов, хранения криптоактивов и инвестиций криптовалют в пенсионные планы до того, как демократы получат контроль. Отрасль ждёт неопределённость регулирова",
+"Трамп раскритиковал председателя ФРС Уорша за нежелание снижать ставки.",
+"Индекс Dow Jones Industrial Average по итогам торгов в США снизился на 3,13%. Акции в целом закрылись в минус."
 ],
 "premarket_slot": "2026-12-10"
 }
