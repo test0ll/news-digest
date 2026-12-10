@@ -43,45 +43,60 @@ CAPTION_LIMIT = 1024      # Telegram's limit for a photo caption
 DROP_ALERT_PCT = -2.0     # flag a daily move at or below this
 DRAWDOWN_ALERT_PCT = -10.0  # flag a fall from the 1-year high at or below this
 
+# Only USA, Moldova and crypto. Claude also skips news about other countries.
 MARKET_FEEDS = [
     ("CNBC", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),   # Economy / markets
     ("CNBC", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),   # Finance
     ("CNBC", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),  # Top news
-    ("CNBC", "https://www.cnbc.com/id/100727362/device/rss/rss.html"),  # World
     ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    ("BBC", "https://feeds.bbci.co.uk/news/business/rss.xml"),
     ("Investing.com", "https://www.investing.com/rss/news_25.rss"),    # Stock market
     ("Investing.com", "https://www.investing.com/rss/news_14.rss"),    # Economy
 ]
-# Market headlines worth keeping: rates, inflation, indexes, ETFs, big macro, geopolitics.
+# US market headlines worth keeping: rates, inflation, indexes, ETFs, big companies.
 MARKET_KEEP = re.compile(
-    r"(\bfed\b|fomc|powell|\becb\b|lagarde|central bank|interest rate|rate (cut|hike)|"
+    r"(\bfed\b|fomc|powell|interest rate|rate (cut|hike)|"
     r"\byields?\b|treasur|\bbonds?\b|inflation|\bcpi\b|\bpce\b|jobs report|payrolls?|"
     r"unemployment|\bgdp\b|recession|s&p|nasdaq|\bdow\b|stock market|\bstocks?\b|\betfs?\b|"
-    r"earnings|revenue|profit|guidance|wall street|\boil\b|opec|\bgold\b|tariff|trade (war|deal)|"
-    r"sanction|ukraine|russia|china|beijing|iran|israel|trump|white house|congress|"
-    r"\bdollar\b|\byuan\b|\byen\b|\beuro\b|bitcoin|crypto|ipo|merger|acquisition|takeover|"
+    r"earnings|revenue|profit|guidance|wall street|\boil\b|\bgold\b|tariff|trade (war|deal)|"
+    r"trump|white house|congress|\bdollar\b|bitcoin|crypto|ipo|merger|acquisition|takeover|"
     r"layoffs?|bankrupt|downgrade|upgrade|nvidia|apple|microsoft|tesla|amazon|alphabet|google|meta)", re.I)
 
 CRYPTO_FEEDS = [
     ("Cointelegraph", "https://cointelegraph.com/rss"),
     ("Decrypt", "https://decrypt.co/feed"),
+    ("The Block", "https://www.theblock.co/rss.xml"),
+    ("Bitcoin Magazine", "https://bitcoinmagazine.com/.rss/full/"),
+    ("CryptoSlate", "https://cryptoslate.com/feed/"),
     ("ForkLog", "https://forklog.com/feed"),
 ]
 CRYPTO_KEEP = re.compile(
-    r"(bitcoin|\bbtc\b|ether|\beth\b|solana|\bxrp\b|stablecoin|tether|usdt|usdc|\betfs?\b|"
-    r"\bsec\b|binance|coinbase|blackrock|microstrategy|strategy|regulat|hack|exploit|"
-    r"биткоин|эфир|стейблкоин|биржа|ETF|SEC|регулир|взлом|ЦБ|Минфин)", re.I)
+    r"(bitcoin|\bbtc\b|ether|\beth\b|solana|\bsol\b|\bxrp\b|ripple|stablecoin|tether|usdt|usdc|"
+    r"\betfs?\b|\bsec\b|cftc|binance|coinbase|kraken|blackrock|strategy|saylor|regulat|law|bill|"
+    r"hack|exploit|price|rally|crash|surge|plunge|record|whale|inflow|outflow|treasury|reserve|"
+    r"биткоин|эфир|стейблкоин|биржа|ETF|SEC|регулир|взлом|курс|рост|паден)", re.I)
 
-RU_FEEDS = [
-    ("РБК", "https://rssexport.rbc.ru/rbcnews/news/30/full.rss"),
-    ("Коммерсантъ", "https://www.kommersant.ru/RSS/section-economics.xml"),
+# Moldova: economy and money news, including bank deposit offers.
+MD_NEWS_FEEDS = [
+    ("Bani.md", "https://bani.md/rss"),
+    ("NewsMaker", "https://newsmaker.md/rss/"),
+    ("Point.md", "https://point.md/ru/rss/novosti"),
+    ("IPN", "https://www.ipn.md/ru/rss"),
 ]
-RU_KEEP = re.compile(
-    r"(ЦБ|Центробанк|Банк России|ключев|ставк|инфляц|рубл|доллар|евро|юан|курс|нефт|газ|ОПЕК|"
-    r"ВВП|бюджет|налог|санкц|биржи|бирж|акци|облигац|ОФЗ|Мосбирж|IPO|дивиденд|отчетност|"
-    r"Минфин|Минэконом|экономик|банк|ФРС|Трамп|Путин|Песков|Ушаков|Кушнер|Уиткофф|"
-    r"Украин|переговор|НАТО|Китай|Европ|ЕС\b|пошлин|биткоин|крипт|золот)", re.I)
+MD_NEWS_KEEP = re.compile(
+    r"(depozit|dobând|banc[aăi]|credit|leu|lei|curs|infla[țt]i|BNM|salari|pensi|tarif|pre[țt]|"
+    r"economi|buget|impozit|tax[aă]|investi|bursa|obliga[țt]iun|VMS|"
+    r"депозит|вклад|банк|кредит|ставк|лей|леев|курс|инфляц|НБМ|Нацбанк|зарплат|пенси|тариф|цен[аы]|"
+    r"экономик|бюджет|налог|инвест|облигац|гособлигац|ипотек|maib|Moldindconbank|Victoriabank|"
+    r"OTP|Eximbank|FinComBank|Energbank|ProCredit|Comerțbank|EuroCreditBank)", re.I)
+
+# Bank deposits and savings offers in the USA (CD and high-yield savings rates).
+US_DEPOSIT_FEEDS = [
+    ("NerdWallet", "https://www.nerdwallet.com/blog/feed/"),
+    ("CNBC", "https://www.cnbc.com/id/21324812/device/rss/rss.html"),  # Personal finance
+]
+US_DEPOSIT_KEEP = re.compile(
+    r"(\bCDs?\b|certificate of deposit|savings|high-yield|\bAPY\b|money market|deposit|"
+    r"bank bonus|interest rate|treasur|I bonds?)", re.I)
 
 MD_FEEDS = [
     ("BNM", "https://www.bnm.md/ro/rss.xml"),
@@ -136,31 +151,56 @@ FLASH_PROMPT = """Ты редактор финансового Telegram-кана
 Из новости сделай короткий пост-молнию на русском языке.
 
 Ответь только JSON-объектом, без пояснений и без ```:
-{"skip": false, "mark": "⚠️", "flags": "🇺🇸", "tags": ["#фрс", "#дкп", "#сша"], "text": "…", "important": false, "affects": "", "good": "", "bad": ""}
+{"skip": false, "mark": "⚠️", "flags": "🇺🇸", "tags": ["#фрс", "#дкп", "#сша"], "text": "…",
+ "important": false, "affects": "", "good": "", "bad": "",
+ "question": "Стоит ли мне покупать?", "verdict": "…", "consider": ["…", "…"], "caveat": ""}
 
-Правила:
-- skip = true, если новость не влияет на рынки, экономику, компании, валюты, сырьё, крипту или крупную
-  геополитику; если это реклама, мнение без новых фактов, советы, лайфстайл, спорт, происшествия;
-  или если та же новость уже есть в списке «Уже отправлено» (даже из другого источника).
-  При skip = true остальные поля можно не заполнять.
-- mark: значок важности или пустая строка. ❗️ срочное и очень важное (решение ЦБ по ставке, резкое
-  заявление лидера страны, обвал или взлёт рынка); ⚠️ важное или тревожное; 💥 позитив, сильный рост;
-  ❌ негатив, падение, отказ; ✴️ любая новость про крипту. Можно сочетать: ⚠️✴️, 💥✴️.
-- flags: 0–2 флага стран или регионов, о которых новость: 🇺🇸 🇪🇺 🇨🇳 🇷🇺 🇺🇦 🇩🇪 🇬🇧 🇯🇵 🇲🇩 и т. п.
-- tags: 2–4 хэштега строчными. Тема: #экономика #дкп #инфляция #нефть #газ #золото #валюта #крипто
-  #отчетность #торговля #геополитика #санкции #ipo #сделка. Страна или регион: #сша #китай #европа
-  #россия #украина. Для компании или монеты добавь тикер латиницей заглавными: #AAPL #NVDA #BTC #ETH.
+Охват канала: только США, Молдова и криптовалюты.
+- skip = true, если новость в основном про другие страны (Европа, Китай, Россия, Украина и т. д.) и не
+  касается напрямую рынков США, Молдовы или крипты. Пошлины США против Китая — это новость про США.
+- skip = true, если новость не влияет на рынки, экономику, компании, банки, валюты, сырьё или крипту;
+  если это реклама без конкретного предложения, мнение без новых фактов, лайфстайл, спорт, политика
+  без экономических последствий, происшествия; или если та же новость уже есть в списке
+  «Уже отправлено» (даже из другого источника). При skip = true остальные поля можно не заполнять.
+- Предложения банков США и Молдовы по вкладам и накопительным счетам (новый депозит, акция, ставка,
+  например «вклад на 6 месяцев под 10%») — важная тема, не пропускай их. В text укажи банк, срок,
+  ставку, валюту и главные условия, если они есть в новости. mark для них: 🏦, теги: #депозиты и страна.
 - Внутри строк JSON для кавычек используй «ёлочки», не прямые двойные кавычки.
+
+Поля:
+- mark: значок важности или пустая строка. ❗️ срочное и очень важное (решение ФРС или НБМ по ставке,
+  резкое заявление президента, обвал или взлёт рынка); ⚠️ важное или тревожное; 💥 позитив, сильный рост;
+  ❌ негатив, падение, отказ; ✴️ любая новость про крипту; 🏦 вклады. Можно сочетать: ⚠️✴️, 💥✴️.
+- flags: 🇺🇸, 🇲🇩 или пусто (для крипты без страны).
+- tags: 2–4 хэштега строчными. Тема: #экономика #дкп #инфляция #нефть #золото #валюта #крипто
+  #отчетность #торговля #ipo #сделка #банки #депозиты. Страна: #сша #молдова. Для компании или монеты
+  добавь тикер латиницей заглавными: #AAPL #NVDA #BTC #ETH.
 - text: суть в 1–2 коротких предложениях, не больше 280 знаков, сухо, без воды и без оценок. Цифры,
   проценты и имена сохраняй точно. Если в новости громкое заявление официального лица, напиши его
   ЗАГЛАВНЫМИ БУКВАМИ и в конце «— Фамилия». Не добавляй фактов, которых нет в новости. Источник не пиши.
 - important = true для новостей, которые заметно влияют на рынки, отрасль, крупные компании, ставки,
   валюты, сырьё или крипту (обычно с ❗️ ⚠️ 💥 ❌). Для мелких новостей false.
 - Только если important = true, иначе "" (разбор, каждое поле 1 короткое предложение, простыми словами):
-  affects: на что это может повлиять — рынки, отрасли, компании, валюты, сырьё, страны;
+  affects: на что это может повлиять — рынки, отрасли, компании, валюты, сырьё;
   good: какие хорошие последствия это может повлечь и для кого;
   bad: какие плохие последствия или риски это может повлечь и для кого.
-  Не советуй покупать, продавать или вкладывать во что-либо и не предсказывай конкретные цены."""
+
+Блок «Стоит ли мне покупать?» заполняй для каждой новости.
+Ты НЕ знаешь срок инвестирования читателя, его готовность к риску и его текущий портфель. Поэтому
+никогда не пиши ему «покупай», «продавай», «вкладывай», «открывай» или «не стоит» — персонального ответа нет.
+- question: «Стоит ли мне покупать?»; для вкладов — «Стоит ли открывать вклад?»; если купить по
+  новости нечего (например, отчёт статистики) — «Что это значит для покупок?».
+- verdict: общая оценка новости в 1 предложение: для каких активов она скорее хорошая, плохая или
+  нейтральная и насколько это уже может быть учтено в цене. Только как оценка, не как совет.
+- consider: 2–4 коротких пункта, что нужно учесть, чтобы решить самому, именно для этой новости
+  (например: на какой срок деньги, сколько можно потерять без вреда, какая доля этого актива уже в
+  портфеле, комиссии, налог, гарантия вкладов, валютный риск лей/доллар, волатильность крипты).
+- Не обещай доходность и не пиши «вырастет» или «упадёт» как факт. Предположения помечай словами
+  «может», «вероятно», «если». Ставка по вкладу — не обещание: она бывает только для новых денег,
+  с условиями, и может измениться.
+- caveat: 1 предложение, если данные ненадёжны: новость старше 3 часов или дата неизвестна; это слухи
+  или анонимный источник; новость противоречит посту из списка «Уже отправлено» (скажи, какому);
+  в новости нет ключевых цифр или условий. Иначе ""."""
 
 # Premarket: biggest moves of US stocks before the open, sent once a weekday at
 # PREMARKET_AT New York time (the regular session opens at 9:30).
@@ -422,11 +462,13 @@ def explain(it):
 
 def flash(it, recent):
     """Ask Claude for a short post. Returns a dict, {"skip": True}, or None on failure."""
-    news = (f"Источник: {it['source']}\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n\n"
+    when = it["date"].astimezone(TZ).strftime("%d.%m.%Y %H:%M") if it["date"] else "неизвестно"
+    news = (f"Сейчас: {datetime.now(TZ):%d.%m.%Y %H:%M} (Кишинёв). Опубликовано: {when}.\n"
+            f"Источник: {it['source']}\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n\n"
             "Уже отправлено:\n" + ("\n".join(f"- {r}" for r in recent[-RECENT_KEEP:]) or "(пусто)"))
     d = None
     for attempt in range(2):
-        out = ask_claude(FLASH_MODEL, FLASH_PROMPT, news, max_tokens=1000)
+        out = ask_claude(FLASH_MODEL, FLASH_PROMPT, news, max_tokens=2000)
         if out is None:
             return None
         m = re.search(r"\{.*\}", out, re.S)
@@ -460,6 +502,19 @@ def flash_html(it, d):
     rows = [(label, v) for label, v in rows if v]
     if d.get("important") and rows:
         out += "\n\n🔍 <b>Разбор</b>\n" + "\n".join(f"{label}: {html.escape(v)}" for label, v in rows)
+    verdict = str(d.get("verdict") or "").strip()
+    consider = [str(x).strip() for x in (d.get("consider") or []) if str(x).strip()][:4]
+    if verdict or consider:
+        q = str(d.get("question") or "").strip() or "Стоит ли мне покупать?"
+        out += (f"\n\n🤔 <b>{html.escape(q)}</b>\n<i>Лично для вас ответа нет: боту неизвестны ваш срок "
+                "инвестирования, готовность к риску и текущий портфель.</i>")
+        if verdict:
+            out += f"\nОбщая оценка: {html.escape(verdict)}"
+        if consider:
+            out += "\nЧто учесть:\n" + "\n".join(f"• {html.escape(x)}" for x in consider)
+    caveat = str(d.get("caveat") or "").strip()
+    if caveat:
+        out += f"\n\n⚠️ <i>{html.escape(caveat)}</i>"
     return out
 
 
@@ -488,12 +543,13 @@ def send_post(it, token, chat_id):
 
 # ---------- modes ----------
 
-FEEDS_VERSION = 2  # bump when sources change: news already out is then not sent again
+FEEDS_VERSION = 3  # bump when sources change: news already out is then not sent again
 
 
 def all_items():
-    items = (collect(MD_FEEDS, MD_KEEP, MD_DROP) + collect(MARKET_FEEDS, MARKET_KEEP)
-             + collect(CRYPTO_FEEDS, CRYPTO_KEEP) + collect(RU_FEEDS, RU_KEEP))
+    items = (collect(MD_FEEDS, MD_KEEP, MD_DROP) + collect(MD_NEWS_FEEDS, MD_NEWS_KEEP)
+             + collect(MARKET_FEEDS, MARKET_KEEP) + collect(US_DEPOSIT_FEEDS, US_DEPOSIT_KEEP)
+             + collect(CRYPTO_FEEDS, CRYPTO_KEEP))
     out, links = [], set()
     for it in items:
         if it["link"] not in links:
