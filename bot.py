@@ -743,7 +743,7 @@ def main():
         state = load_state()
         state["seen"] = []
         global MAX_POSTS_PER_RUN
-        MAX_POSTS_PER_RUN = 10
+        MAX_POSTS_PER_RUN = 30
         run_news(state, token, chat_id, dry=True)
 
     if mode == "loop":
