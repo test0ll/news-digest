@@ -826,13 +826,14 @@
 "https://www.investing.com/news/stock-market-news/nike-options-signal-81-stock-move-around-dec-17-earnings-93CH-5079870",
 "https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
 "https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
-"https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880"
+"https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
+"https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
+"https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html"
 ],
-"last_run": 1796917186,
+"last_run": 1796917594,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"CrowdStrike сообщила, что с июля по ноябрь число взломов с использованием ИИ выросло в 91 раз. Злоумышленники применяют открытый ИИ-фреймворк Artex, который позволяет быстро находить уязвимости в защи",
 "Фонд Ethereum назначил первый пересмотр финансирования Ethereum Kernel на второй квартал 2027 года. Kernel определяет, что нужно для работы сети, сколько стоит эта работа и кто из финансирующих должен",
 "Акции Voyager Therapeutics падают на 21% на торгах. Причина в новости не указана.",
 "Акции AC Immune растут на торгах после сделки с Kiniksa о лицензировании на $818 млн.",
@@ -871,7 +872,8 @@
 "Опционный рынок закладывает возможное движение акций General Mills около 4% к отчёту, который выйдет 17 декабря.",
 "Опционный рынок закладывает возможное движение акций Nike около 8,1% к отчёту, который выйдет 17 декабря.",
 "Опционный рынок закладывает возможное движение акций CarMax около 11% к отчёту, который выйдет 17 декабря.",
-"Опционный рынок закладывает возможное движение акций Accenture около 8,1% к отчёту, который выйдет 17 декабря."
+"Опционный рынок закладывает возможное движение акций Accenture около 8,1% к отчёту, который выйдет 17 декабря.",
+"IBM на инвестиционном мероприятии «Quantum Day» заявила, что рынок квантовых вычислений может принести компании до $30 млрд выручки в год в течение десяти лет."
 ],
 "premarket_slot": "2026-12-10"
 }
