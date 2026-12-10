@@ -549,13 +549,14 @@
 "https://www.investing.com/news/stock-market-news/tsmcs-november-revenue-jumps-635-yy-on-ai-demand-5078208",
 "https://www.investing.com/news/economy-news/analysisinvestors-brace-for-growth-risks-as-fed-signals-more-rate-hikes-5078209",
 "https://www.investing.com/news/stock-market-news/india-equity-fund-investments-hit-42month-low-as-investors-cash-in-on-stock-gains-5078207",
-"https://www.rbc.ru/rbcfreenews/6b1a467fbaac49e35968296c"
+"https://www.rbc.ru/rbcfreenews/6b1a467fbaac49e35968296c",
+"https://www.investing.com/news/stock-market-news/china-evergrande-unit-hengda-receives-180-billion-creditor-claims-document-shows-5078221",
+"https://www.investing.com/news/stock-market-news/eu-reaches-deal-on-digital-euro-with-3000-holding-cap-93CH-5078223"
 ],
-"last_run": 1796884318,
+"last_run": 1796884624,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 2,
 "recent": [
-"Трамп провёл встречу с советниками по ИИ и руководителями корпораций о взломах с использованием ИИ.",
 "Глава фракции «Национального объединения» в Национальном собрании Франции Марин Ле Пен заявила, что вступление Украины в ЕС угрожает французскому сельскому хозяйству и может привести к его гибели.",
 "Председатель ФРС Кевин Уорш защитил очередное повышение ставки, несмотря на колебания фондового рынка и требования Трампа снизить ставки.",
 "Консенсус-прогноз роста ВВП России: на 2026 год повышен с 0,6% до 0,7%, на 2027 год снижен с 1,2% до 1,1%, на 2028 год снижен с 1,6% до 1,5%. Данные макроопроса аналитиков ЦБ 4–8 декабря.",
@@ -594,7 +595,8 @@
 "Акции «неоклаудов» снижаются после закрытия торгов. Nscale отложила проект на $45 млрд с Anthropic.",
 "Тайваньский индекс Taiwan Weighted по итогам торгов вырос на 0,96%.",
 "Выручка TSMC за ноябрь выросла на 63,5% г/г на фоне высокого спроса на чипы для ИИ.",
-"Приток средств в индийские фонды акций упал до минимума за 42 месяца: инвесторы фиксируют прибыль на фоне роста рынка."
+"Приток средств в индийские фонды акций упал до минимума за 42 месяца: инвесторы фиксируют прибыль на фоне роста рынка.",
+"Hengda, дочерняя структура China Evergrande, получила требования кредиторов на $180 млрд, следует из документа."
 ],
 "premarket_slot": "2026-12-09"
 }
