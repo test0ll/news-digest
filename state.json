@@ -806,13 +806,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-oracle-stock-climbing-today-93CH-5079786",
 "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5079789",
 "https://www.investing.com/news/stock-market-news/why-is-tesla-stock-climbing-today-93CH-5079790",
-"https://www.investing.com/news/stock-market-news/why-is-caterpillar-stock-sliding-today-93CH-5079793"
+"https://www.investing.com/news/stock-market-news/why-is-caterpillar-stock-sliding-today-93CH-5079793",
+"https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364"
 ],
-"last_run": 1796914763,
+"last_run": 1796914911,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Nvidia с опозданием опубликовала квартальную отчётность, и акции компании выросли. Гендиректор Дженсен Хуанг снова едет на Капитолийский холм.",
 "В США готовят двухпартийный законопроект, который обяжет платформы вроде GitHub и Hugging Face устанавливать личность пользователей, получающих доступ к некоторым ИИ-инструментам, созданным странами-п",
 "Частная компания Rogo получила оценку в $3,75 млрд на фоне сильного спроса со стороны банков Уолл-стрит.",
 "Сегодняшний отчёт по инфляции (CPI) может стать первой проверкой: ФРС придётся выбирать между ещё одним повышением ставки и тремя. Также в центре внимания: Дженсен Хуанг получит зарплату $1 в Nvidia, ",
@@ -851,7 +851,8 @@
 "Акции Oracle растут на торгах в США. Причина в новости не указана.",
 "Акции Meta Platforms растут на торгах в США. Причина в новости не указана.",
 "Акции Tesla растут на торгах в США. Причина в новости не указана.",
-"Акции Caterpillar падают на торгах в США. Причина в новости не указана."
+"Акции Caterpillar падают на торгах в США. Причина в новости не указана.",
+"Главный стратег Bitwise Мэтт Хоуган видит путь к новым максимумам крипторынка после успешных обновлений безопасности. Трейдеры платформы Derive сократили ставки на рождественский обвал биткоина."
 ],
 "premarket_slot": "2026-12-10"
 }
