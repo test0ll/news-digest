@@ -887,14 +887,14 @@
 "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
 "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
 "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
-"https://www.investing.com/news/economy-news/analysissplit-fed-vote-on-bank-capital-rules-could-make-them-a-democratic-target-5080151"
+"https://www.investing.com/news/economy-news/analysissplit-fed-vote-on-bank-capital-rules-could-make-them-a-democratic-target-5080151",
+"https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories"
 ],
-"last_run": 1796929217,
+"last_run": 1796929640,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Главный стратег Bitwise Мэтт Хоуган видит путь к новым максимумам крипторынка после успешных обновлений безопасности. Трейдеры платформы Derive сократили ставки на рождественский обвал биткоина.",
-"Amazon привлекла компанию Relativity Space Эрика Шмидта для запуска спутников следующего поколения для интернета. Так Amazon расширяет круг поставщиков ракет на фоне дефицита мощностей для запусков в ",
 "Акции Playboy упали на 30% после объявления о размещении акций на $16 млн. Средства пойдут на выкуп собственных акций.",
 "Акции Applied Materials (AMAT) снижаются на торгах в США. Причина в новости не указана.",
 "Акции Astronics растут после того, как компания одобрила программу выкупа собственных акций на $100 млн.",
@@ -932,7 +932,9 @@
 "Разработчики Ethereum отложат некритичные обновления в форке H*, чтобы быстрее выпустить Orbit, постквантовый дизайн консенсуса, сообщил Виталик Бутерин.",
 "Акции Caterpillar снижаются и тянут вниз индекс Dow. Бумага упала на 50% от июньского максимума. По мнению MarketWatch, давление ИИ уже затрагивает не только технологический сектор.",
 "Акции Nvidia опустились ниже уровня, который был до неожиданного возвращения Дженсена Хуанга на пост главы компании. Весь рост после этой новости стёрт меньше чем за три недели.",
-"Ликвидации длинных позиций по биткоину в четвёртом квартале приблизились к $10 млрд, это второй показатель в истории. Объём вырос более чем втрое по сравнению с предыдущим кварталом, до конца квартала"
+"Ликвидации длинных позиций по биткоину в четвёртом квартале приблизились к $10 млрд, это второй показатель в истории. Объём вырос более чем втрое по сравнению с предыдущим кварталом, до конца квартала",
+"Компания AmericanFortress планирует в течение недели представить предложение по бесплатной квантовой защите для биткоина. Технология может оставить уязвимыми некоторые из самых старых кошельков сети.",
+"Акции американских банков слабеют на фоне выравнивания кривой доходности, которое вызвали повышения ставок ФРС. Рынок опасается, что инверсия кривой может стать предвестником рецессии."
 ],
 "premarket_slot": "2026-12-10"
 }
