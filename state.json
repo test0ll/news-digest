@@ -937,13 +937,14 @@
 "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
 "https://www.investing.com/news/stock-market-news/intermex-stock-jumps-after-court-blocks-western-union-merger-exit-5080483",
 "https://www.investing.com/news/stock-market-news/why-is-international-money-express-stock-rallying-today-93CH-5080518",
-"https://www.investing.com/news/stock-market-news/why-is-rh-stock-tumbling-today-93CH-5080522"
+"https://www.investing.com/news/stock-market-news/why-is-rh-stock-tumbling-today-93CH-5080522",
+"https://www.investing.com/news/economy-news/trading-day-stocks-sink-dollar-in-the-pink-5080572",
+"https://www.investing.com/news/stock-market-news/starling-oncology-stock-rises-on-nexus-platform-adherence-data-5080573"
 ],
-"last_run": 1796939835,
+"last_run": 1796940907,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Акции Badger Meter снижаются после того, как Jefferies понизил рекомендацию по бумаге из-за её оценки.",
 "Nvidia подала документ, который снизил опасения инвесторов из-за возможного пересмотра отчётности, но часть тревог сохраняется.",
 "Электрическая стратегия Harley-Davidson дошла до суда по банкротству. Какие активы стоит сохранить, в новости не раскрыто.",
 "Конгресс США пытается протолкнуть ограничения на экспорт чипов до конца года, но законопроект застрял в общей очереди решений перед праздниками.",
@@ -982,7 +983,8 @@
 "Индекс Dow Jones Industrial Average по итогам торгов в США снизился на 3,13%. Акции в целом закрылись в минус.",
 "Акции США пережили худший день более чем за месяц. MarketWatch пишет, что ужесточающая риторика ФРС начинает перекрывать долговой ресурс ИИ-компаний, а трещины видны и в более рискованных кредитах. Не",
 "Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
-"Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана."
+"Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана.",
+"Акции Starling Oncology растут после данных о приверженности («adherence») к платформе Nexus. Цифры и детали в новости не указаны."
 ],
 "premarket_slot": "2026-12-10"
 }
