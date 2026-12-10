@@ -798,13 +798,13 @@
 "https://www.investing.com/news/stock-market-news/bernstein-cuts-adobe-to-market-perform-after-weak-fy27-guidance-5079664",
 "https://www.investing.com/news/stock-market-news/why-is-humana-stock-climbing-today-93CH-5079676",
 "https://www.investing.com/news/stock-market-news/what-is-inside-the-etf-that-the-fbi-director-bet-big-on-93CH-5079688",
-"https://www.investing.com/news/stock-market-news/this-is-mizuhos-top-lodging-stock-pick-after-management-meet-5079704"
+"https://www.investing.com/news/stock-market-news/this-is-mizuhos-top-lodging-stock-pick-after-management-meet-5079704",
+"https://forklog.com/news/kvantovaya-ugroza-ozhivila-spor-o-poteryannyh-bitkoinah-spustya-17-let-posle-slov-satoshi"
 ],
-"last_run": 1796913311,
+"last_run": 1796914183,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Законодатели США проведут закрытый брифинг с участием гендиректора Nvidia. Тема и детали в новости не указаны.",
 "Неизвестный хакер 6 декабря взломал раздел для участников Intersect, организации, которая координирует управление и развитие Cardano. Он скопировал контакты, адреса кошельков, налоговые номера и копии",
 "Аналитика CryptoSlate: при подготовке к возможному квантовому кризису вопрос, кто понесёт убытки от кражи криптоактивов, может зависеть от места хранения и условий страхования кастодиальных счетов.",
 "Акции SoFi Technologies растут на торгах. Причина в новости не указана.",
@@ -843,7 +843,8 @@
 "Coinbase, PayPal, Kraken, Ripple и ещё 79 компаний подписали письмо Blockchain Association о квантовой безопасности. Участники обязались опубликовать дорожные карты перехода на постквантовые стандарты",
 "Фонд Fidelity возглавил трёхдневный приток в биткоин-ETF в США: чистый приток составил $809 млн, из них около 95% пришлось на Fidelity. BlackRock за этот период показала положительный баланс, но за де",
 "Биткоин опустился до $47 462 в четверг, потеряв уровень выше $50 000, который удерживал в среду. Давление на рисковые активы оказала пауза в строительстве ИИ-дата-центров. Инфляция в США в ноябре совп",
-"Акции Humana растут: прогноз по прибыли выше ожиданий рынка. Компания обозначила ориентир «$42» на 2028 год. Подробности в новости не раскрыты."
+"Акции Humana растут: прогноз по прибыли выше ожиданий рынка. Компания обозначила ориентир «$42» на 2028 год. Подробности в новости не раскрыты.",
+"Ровно 17 лет назад Сатоши Накамото ответил на форуме BitcoinTalk, что потерянные биткоины невозможно восстановить. Из-за квантовой угрозы спор о судьбе этих активов снова ожил в сообществе."
 ],
 "premarket_slot": "2026-12-10"
 }
