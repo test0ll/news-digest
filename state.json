@@ -817,13 +817,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-applied-materials-stock-sliding-today-93CH-5079830",
 "https://www.investing.com/news/stock-market-news/astronics-stock-rises-after-100m-share-buyback-authorization-5079831",
 "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5079833",
-"https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5079835"
+"https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5079835",
+"https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
 ],
-"last_run": 1796915931,
+"last_run": 1796916340,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Акции Vanda Pharmaceuticals выросли на 40% после того, как Bausch Health сообщила о предложении о поглощении компании.",
 "Подразделение электромотоциклов Harley-Davidson LiveWire подало заявление о банкротстве. Размер долгов в новости не указан.",
 "Парламент принял во втором чтении законопроект о реформе единой системы оплаты труда в бюджетной сфере. Поправки оппозиции отклонены.",
 "Компания BitGo запустила услугу Managed Security: для бизнеса предлагаются проверки кода и инфраструктуры с помощью ИИ при участии собственных инженеров по безопасности.",
@@ -862,7 +862,8 @@
 "Акции Applied Materials (AMAT) снижаются на торгах в США. Причина в новости не указана.",
 "Акции Astronics растут после того, как компания одобрила программу выкупа собственных акций на $100 млн.",
 "Акции NVIDIA снижаются на торгах в США. Причина в новости не указана.",
-"Акции CoreWeave снижаются на торгах в США. Причина в новости не указана."
+"Акции CoreWeave снижаются на торгах в США. Причина в новости не указана.",
+"CNBC разбирает, куда попадали ИИ-чипы Nvidia, по обвинительным заключениям. Цепочка ведёт к покупателю в Сингапуре, а дело связано с предполагаемым китайским шпионом и политическими потрясениями в Ваш"
 ],
 "premarket_slot": "2026-12-10"
 }
