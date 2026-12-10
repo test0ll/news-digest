@@ -819,18 +819,19 @@
 "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-sliding-today-93CH-5079833",
 "https://www.investing.com/news/stock-market-news/why-is-coreweave-stock-sliding-today-93CH-5079835",
 "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-"https://forklog.com/upbit-perevela-bitkoiny-v-novye-holodnye-koshelki-na-fone-kvantovyh-riskov"
+"https://forklog.com/upbit-perevela-bitkoiny-v-novye-holodnye-koshelki-na-fone-kvantovyh-riskov",
+"https://www.investing.com/news/stock-market-news/cintas-options-signal-48-move-ahead-of-dec-17-earnings-93CH-5079852",
+"https://www.investing.com/news/stock-market-news/coty-downgraded-to-sell-at-goldman-as-riskreward-skews-negative-5079854",
+"https://www.investing.com/news/stock-market-news/general-mills-options-signal-4-move-ahead-of-dec-17-earnings-93CH-5079866",
+"https://www.investing.com/news/stock-market-news/nike-options-signal-81-stock-move-around-dec-17-earnings-93CH-5079870",
+"https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
+"https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
+"https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880"
 ],
-"last_run": 1796916872,
+"last_run": 1796917186,
 "prices_slot": "2026-12-10-07",
 "feeds_version": 3,
 "recent": [
-"Парламент принял во втором чтении законопроект о реформе единой системы оплаты труда в бюджетной сфере. Поправки оппозиции отклонены.",
-"Компания BitGo запустила услугу Managed Security: для бизнеса предлагаются проверки кода и инфраструктуры с помощью ИИ при участии собственных инженеров по безопасности.",
-"Акции SEALSQ (LAES) резко растут на торгах в США. Причина в новости не указана.",
-"Комиссия CFTC спрашивает, может ли розничный покупатель в США получить биткоин, купленный с плечом, если кредитор сохраняет залог на монеты.",
-"Акции Vera Bradley резко растут на торгах в США. Причина в новости не указана.",
-"Adobe дала прогноз ниже ожиданий аналитиков, а несколько аналитиков понизили рекомендации по акциям. Цифры прогноза в новости не указаны.",
 "CrowdStrike сообщила, что с июля по ноябрь число взломов с использованием ИИ выросло в 91 раз. Злоумышленники применяют открытый ИИ-фреймворк Artex, который позволяет быстро находить уязвимости в защи",
 "Фонд Ethereum назначил первый пересмотр финансирования Ethereum Kernel на второй квартал 2027 года. Kernel определяет, что нужно для работы сети, сколько стоит эта работа и кто из финансирующих должен",
 "Акции Voyager Therapeutics падают на 21% на торгах. Причина в новости не указана.",
@@ -864,7 +865,13 @@
 "Акции NVIDIA снижаются на торгах в США. Причина в новости не указана.",
 "Акции CoreWeave снижаются на торгах в США. Причина в новости не указана.",
 "CNBC разбирает, куда попадали ИИ-чипы Nvidia, по обвинительным заключениям. Цепочка ведёт к покупателю в Сингапуре, а дело связано с предполагаемым китайским шпионом и политическими потрясениями в Ваш",
-"Биржа Upbit перевела биткоины с платформы в новые холодные кошельки как превентивную меру на случай изменений в криптографии. По данным Tiger Research, монеты ушли с адресов с раскрытыми публичными кл"
+"Биржа Upbit перевела биткоины с платформы в новые холодные кошельки как превентивную меру на случай изменений в криптографии. По данным Tiger Research, монеты ушли с адресов с раскрытыми публичными кл",
+"Опционный рынок закладывает возможное движение акций Cintas около 4,8% к отчёту, который выйдет 17 декабря.",
+"Goldman Sachs понизил рекомендацию по акциям Coty до «Продавать». По мнению банка, соотношение риска и потенциальной доходности сейчас негативное.",
+"Опционный рынок закладывает возможное движение акций General Mills около 4% к отчёту, который выйдет 17 декабря.",
+"Опционный рынок закладывает возможное движение акций Nike около 8,1% к отчёту, который выйдет 17 декабря.",
+"Опционный рынок закладывает возможное движение акций CarMax около 11% к отчёту, который выйдет 17 декабря.",
+"Опционный рынок закладывает возможное движение акций Accenture около 8,1% к отчёту, который выйдет 17 декабря."
 ],
 "premarket_slot": "2026-12-10"
 }
