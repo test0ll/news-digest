@@ -1090,13 +1090,13 @@
 "https://www.investing.com/news/stock-market-news/tsx-futures-inch-down-amid-oil-price-slump-central-bank-tightening-worries-5081831",
 "https://www.investing.com/news/stock-market-news/airline-stocks-rise-as-oil-prices-slide-on-easing-middle-east-tensions-5081849",
 "https://www.investing.com/news/economy-news/brazils-annual-inflation-hits-highest-level-in-over-a-year-5081914",
-"https://point.md/ru/novosti/politika/za-polgoda-natsbank-moldovy-potratil-pochti-5-mln-leev-na-poezdki-sotrudnikov/"
+"https://point.md/ru/novosti/politika/za-polgoda-natsbank-moldovy-potratil-pochti-5-mln-leev-na-poezdki-sotrudnikov/",
+"https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
 ],
-"last_run": 1796993124,
+"last_run": 1796993783,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Bitcoin опустился ниже $47 000 на фоне опасений по финансированию ИИ-инфраструктуры. Акции южнокорейских производителей чипов лидируют в региональном снижении азиатских рынков.",
 "Парламент Молдовы ратифицировал кредитное соглашение с ЕБРР на 344 млн евро для модернизации национальных автодорог R7 и M3. Всего будет восстановлено 134 километра дорог.",
 "UBS Global Wealth Management ожидает два дополнительных повышения ставки ФРС в 2027 году.",
 "Goldman Sachs подал в SEC заявление об отзыве регистрации Bitcoin Premium Income ETF, который должен был инвестировать в спотовые биткоин-ETP и давать ежемесячный доход за счёт опционов. Решение совпа",
@@ -1135,7 +1135,8 @@
 "Индекс относительной силы (RSI) биткоина опустился в зону перепроданности (ниже 30) и достиг минимума с 2018 года, говорится в рыночном обзоре CoinShares.",
 "Premarket: акции Planet Labs (PL) и RH снижаются из-за слабых прогнозов, акции Nvidia (NVDA) восстанавливаются.",
 "Wells Fargo: CTA-фонды («трендовые» алгоритмические стратегии) сохраняют короткие позиции по акциям США, пока S&P 500 не преодолеет уровень 7 400.",
-"Акции авиакомпаний растут, а нефть дешевеет на фоне снижения напряжённости на Ближнем Востоке."
+"Акции авиакомпаний растут, а нефть дешевеет на фоне снижения напряжённости на Ближнем Востоке.",
+"На Уолл-стрит «забастовка покупателей»: в ходе распродажи в четверг из акций индекса S&P 500 выросли только 29. Также в обзоре рассмотрены стратегия Nvidia против контрабанды чипов и налоговый эффект "
 ],
 "premarket_slot": "2026-12-10"
 }
