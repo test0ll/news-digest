@@ -994,13 +994,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-sattrix-information-security-stock-rallying-today-93CH-5081078",
 "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-506-5081079",
 "https://www.investing.com/news/stock-market-news/why-is-atturra-stock-sliding-today-93CH-5081080",
-"https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-5081088"
+"https://www.investing.com/news/stock-market-news/why-is-taiwan-semiconductor-manufacturing-stock-sliding-today-93CH-5081088",
+"https://forklog.com/news/ethereum-pozhertvuet-chastyu-obnovlenij-radi-kvantovoj-zashhity"
 ],
-"last_run": 1796969974,
+"last_run": 1796970890,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"MarketWatch пишет, что война с Ираном обходится каждой американской семье в $2 340. Инфляция ощущается на заправках, в магазинах и в других расходах, а новые повышения ставок ФРС могут ухудшить ситуац",
 "Крупнейшие американские компании удерживают прибыль, пока широкий рынок США распродаётся. Цифры и названия бумаг в новости не указаны.",
 "Мамдани и городской совет Нью-Йорка достигли соглашения, которое изменит доставку Amazon в городе. Условия и детали в новости не раскрыты.",
 "Nasdaq и Cboe ускоряют планы по выпуску токенизированных акций и ETF по инициативе эмитентов. Nasdaq нацелен на запуск площадки во втором квартале 2027 года.",
@@ -1039,7 +1039,8 @@
 "Акции Nvidia приближаются к минимумам, зафиксированным после ухода Дженсена Хуанга, на фоне растущих опасений вокруг ИИ.",
 "Судья в Вашингтоне постановил, что сервис стейкинга Coinbase не является предложением ценной бумаги по законодательству штата Вашингтон. Решение завершает 3,5-летнее судебное дело.",
 "Минфин Молдовы подготовил постановление о повышении на 30% тарифов на часть услуг в сфере драгметаллов. Проект вынесен на публичные консультации.",
-"Акции Taiwan Semiconductor Manufacturing (TSM) снижаются на торгах в США. Причина в новости не указана."
+"Акции Taiwan Semiconductor Manufacturing (TSM) снижаются на торгах в США. Причина в новости не указана.",
+"Основные разработчики Ethereum договорились исключить «некритичные» EIP из хардфорка Hegota, чтобы быстрее перевести консенсус на криптографию, устойчивую к квантовым компьютерам и ИИ. Решение обсужда"
 ],
 "premarket_slot": "2026-12-10"
 }
