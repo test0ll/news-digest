@@ -1164,13 +1164,15 @@
 "https://www.investing.com/news/economy-news/chicago-feds-goolsbee-backs-rate-hikes-warns-inflation-is-overheating-5082360",
 "https://www.investing.com/news/stock-market-news/teslas-optimus-ambitions-are-already-priced-into-the-stock-wells-fargo-says-5082363",
 "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-rallying-today-93CH-5082368",
-"https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373"
+"https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
+"https://www.cnbc.com/2026/12/11/anthropic-trump-accounts.html",
+"https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+"https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories"
 ],
-"last_run": 1797004622,
+"last_run": 1797005435,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Акции ASML снижаются на торгах в США. Причина в новости не указана.",
 "Акции Roblox растут на торгах в США. Причина в новости не указана.",
 "Blockchain.com получила полную регистрацию Комиссии по ценным бумагам Нигерии (SEC) и вошла в число первых криптобирж, которые её получили. Вместе с ней регистрацию получили Luno и Quidax.",
 "Дизель в Молдове подешевеет на 27 бани и с 12 по 14 декабря будет стоить не больше 29,61 лея за литр. Бензин COR 95 подорожает на 6 бани, до 28,20 лея. Данные ANRE.",
@@ -1209,7 +1211,8 @@
 "Брокерские компании Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, так как инфляция сохраняется.",
 "Райан Коэн, глава GameStop, может привлечь ещё $15 млрд для своего смелого плана поглощения eBay.",
 "TD Cowen снизил прогноз цены биткоина на конец 2027 года примерно до $104 000 и понизил целевые цены пяти компаний, которые держат криптовалюту в казначействе, после распродажи, связанной с квантовыми",
-"Президент ФРБ Чикаго Остан Гулсби поддержал повышение ставки и предупредил, что инфляция перегревается."
+"Президент ФРБ Чикаго Остан Гулсби поддержал повышение ставки и предупредил, что инфляция перегревается.",
+"Nvidia меняет способ поставок новых чипов, чтобы пресечь их перенаправление в обход официальных каналов. Один из аналитиков ожидает «умеренного» удара по выручке в 2028 финансовом году."
 ],
 "premarket_slot": "2026-12-11"
 }
