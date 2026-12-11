@@ -1251,13 +1251,13 @@
 "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
 "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
 "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-"https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html"
 ],
-"last_run": 1797026436,
+"last_run": 1797028264,
 "prices_slot": "2026-12-11-19",
 "feeds_version": 3,
 "recent": [
-"Binance сворачивает работу в Европе, а французские законодатели предлагают тюремные сроки за часть анонимных транзакций. Ситуация показывает нежелательный эффект MiCA: доступ следователей к оповещения",
 "Principal Financial (PFG) сообщила об инциденте безопасности: доступ владельцев 401(k) к планам ограничен у растущего числа компаний. Акции компании на торгах в США снижаются.",
 "Фьючерсы на акции США слегка снижаются на фоне опасений по ИИ и ставок на повышение ставки ФРС.",
 "Доходность казначейских облигаций США снизилась: инвесторы переходят в госбумаги на фоне распродажи акций, связанных с ИИ, которая распространилась с Уолл-стрит на мировые рынки.",
@@ -1296,7 +1296,8 @@
 "США могут ввести морскую блокаду Ирана. По данным CNBC, это может вызвать серьёзную эскалацию на Ближнем Востоке, пока Тегеран теряет доходы от нефти. Такой сценарий перечеркнёт прогнозы роста предлож",
 "Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер.",
 "Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал.",
-"Нью-Йоркская ФРБ возобновит операции по покупке активов для управления резервами (reserve management purchases)."
+"Нью-Йоркская ФРБ возобновит операции по покупке активов для управления резервами (reserve management purchases).",
+"Квартальная отчётность Nvidia задержана, и усилилось внимание к роли Трампа в возвращении Дженсена Хуанга на пост главы компании."
 ],
 "premarket_slot": "2026-12-11"
 }
