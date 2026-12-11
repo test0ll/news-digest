@@ -954,14 +954,16 @@
 "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
 "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
 "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/stock-market-news/gold-prices-extend-losses-as-sticky-us-inflation-strengthens-fed-hike-bets-5080807",
+"https://www.investing.com/news/stock-market-news/us-stock-futures-dip-as-ai-rate-jitters-persist-5080820",
+"https://www.investing.com/news/stock-market-news/why-is-ingenia-communities-stock-plummeting-today-93CH-5080822",
+"https://www.investing.com/news/stock-market-news/vercel-explores-potential-ipo-as-early-as-next-year-the-information-93CH-5080824"
 ],
-"last_run": 1796950780,
+"last_run": 1796951994,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"Coinbase планирует к концу февраля снизить квантовый риск для 85% хранимых криптоактивов. Перенос биткоинов на одноразовые кошельки должен завершиться около 19 января, полное покрытие биткоинов зависи",
-"Биткоин упал ниже $48 000 на фоне инфляции в США: данные за ноябрь укрепили ожидания, что ФРС продолжит повышать ставки в 2027 году. Акции и другие рисковые активы тоже снижаются.",
 "ЕБРР предоставит Молдове кредит €344 млн на модернизацию двух национальных трасс: R7 (Дрокия-Костешты) и M3 (Кишинёв-Комрат-Джурджулешты). Всего планируется отремонтировать около 134 км дорог. Парламе",
 "Affirm получила одобрение FDIC на создание собственного банка. Это может дать компании более дешёвый источник фондирования на фоне роста ставок ФРС.",
 "ФРС пересматривает правила капитала банков: по заголовку, небольшие банки могут получить больше послаблений, чем крупнейшие банки Уолл-стрит.",
@@ -999,7 +1001,9 @@
 "Costco получила $489 млн возвратов по пошлинам, введённым Трампом на основании чрезвычайных полномочий. Это 90% ожидаемой суммы. Компания говорит, что использует деньги для снижения цен на стейки и ко",
 "Акции GameStop упали на 13% после объявления о размещении акций, количество которых более чем вдвое превышает текущее. Компания говорит, что выручка может пойти на финансирование возможной заявки на e",
 "Ledger предупредил пользователей о возможной уязвимости Taproot в Bitcoin. Со-основатель Satflow Роберт Кларк сообщил, что помог нескольким пользователям, чьи Taproot-адреса были опустошены.",
-"Трёхкратный биткоин-ETF с плечом потерял 16,5% в первый день торгов. Новые фонды с плечом выше 2x усиливают колебания цены биткоина и эфира."
+"Трёхкратный биткоин-ETF с плечом потерял 16,5% в первый день торгов. Новые фонды с плечом выше 2x усиливают колебания цены биткоина и эфира.",
+"Золото продолжает снижаться: стойкая инфляция в США усиливает ожидания повышения ставок ФРС.",
+"Компания Vercel рассматривает возможность IPO уже в следующем году."
 ],
 "premarket_slot": "2026-12-10"
 }
