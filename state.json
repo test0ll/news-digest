@@ -1091,13 +1091,17 @@
 "https://www.investing.com/news/stock-market-news/airline-stocks-rise-as-oil-prices-slide-on-easing-middle-east-tensions-5081849",
 "https://www.investing.com/news/economy-news/brazils-annual-inflation-hits-highest-level-in-over-a-year-5081914",
 "https://point.md/ru/novosti/politika/za-polgoda-natsbank-moldovy-potratil-pochti-5-mln-leev-na-poezdki-sotrudnikov/",
-"https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/a-buyers-strike-has-gripped-wall-street-only-29-s-p-500-stocks-rose-in-thursdays-selloff-938b7a5f?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/why-is-united-airlines-stock-surging-today-93CH-5081919",
+"https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-rallying-today-93CH-5081920",
+"https://www.investing.com/news/stock-market-news/dell-falls-as-nvidia-changes-ai-server-sales-model-5081934",
+"https://www.investing.com/news/stock-market-news/why-is-airbnb-stock-rallying-today-93CH-5081941",
+"https://www.investing.com/news/stock-market-news/why-is-southwest-airlines-stock-rallying-today-93CH-5081948"
 ],
-"last_run": 1796993783,
+"last_run": 1796993945,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Парламент Молдовы ратифицировал кредитное соглашение с ЕБРР на 344 млн евро для модернизации национальных автодорог R7 и M3. Всего будет восстановлено 134 километра дорог.",
 "UBS Global Wealth Management ожидает два дополнительных повышения ставки ФРС в 2027 году.",
 "Goldman Sachs подал в SEC заявление об отзыве регистрации Bitcoin Premium Income ETF, который должен был инвестировать в спотовые биткоин-ETP и давать ежемесячный доход за счёт опционов. Решение совпа",
 "Министерство экономического развития провело отбор среди сотен государственных компаний для их дальнейшей приватизации. Утверждение итогового списка предприятий, по данным новости, остаётся «политичес",
@@ -1136,7 +1140,8 @@
 "Premarket: акции Planet Labs (PL) и RH снижаются из-за слабых прогнозов, акции Nvidia (NVDA) восстанавливаются.",
 "Wells Fargo: CTA-фонды («трендовые» алгоритмические стратегии) сохраняют короткие позиции по акциям США, пока S&P 500 не преодолеет уровень 7 400.",
 "Акции авиакомпаний растут, а нефть дешевеет на фоне снижения напряжённости на Ближнем Востоке.",
-"На Уолл-стрит «забастовка покупателей»: в ходе распродажи в четверг из акций индекса S&P 500 выросли только 29. Также в обзоре рассмотрены стратегия Nvidia против контрабанды чипов и налоговый эффект "
+"На Уолл-стрит «забастовка покупателей»: в ходе распродажи в четверг из акций индекса S&P 500 выросли только 29. Также в обзоре рассмотрены стратегия Nvidia против контрабанды чипов и налоговый эффект ",
+"Акции Dell снижаются после того, как Nvidia изменила модель продаж своих ИИ-серверов. Подробностей в новости нет."
 ],
 "premarket_slot": "2026-12-10"
 }
