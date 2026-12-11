@@ -968,13 +968,13 @@
 "https://www.investing.com/news/stock-market-news/bofa-names-two-european-paper-and-packaging-stocks-to-buy-for-2027-5080900",
 "https://www.investing.com/news/economy-news/analysisjapan-wins-new-foreign-bond-buyers-but-loses-some-shelter-from-global-shocks-5080914",
 "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668",
-"https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/"
+"https://cryptoslate.com/coinbases-bitcoin-quantum-security-plan-could-trigger-large-on-chain-transfers-over-the-coming-weeks/",
+"https://www.investing.com/news/stock-market-news/fintech-plaid-eyes-ipo-in-early-2027-at-15-bln-valuation-wsj-reports-5080944"
 ],
-"last_run": 1796958728,
+"last_run": 1796959128,
 "prices_slot": "2026-12-10-19",
 "feeds_version": 3,
 "recent": [
-"ФРС пересматривает правила капитала банков: по заголовку, небольшие банки могут получить больше послаблений, чем крупнейшие банки Уолл-стрит.",
 "Сенатор Синтия Ламмис, которую называют «сенатором биткоина» и которая уходит с поста, хочет запретить одному управляющему активами решать, какие монеты получат держатели ETF, если квантовый риск прив",
 "Разработчики Ethereum отложат некритичные обновления в форке H*, чтобы быстрее выпустить Orbit, постквантовый дизайн консенсуса, сообщил Виталик Бутерин.",
 "Акции Caterpillar снижаются и тянут вниз индекс Dow. Бумага упала на 50% от июньского максимума. По мнению MarketWatch, давление ИИ уже затрагивает не только технологический сектор.",
@@ -1013,7 +1013,8 @@
 "Золото продолжает снижаться: стойкая инфляция в США усиливает ожидания повышения ставок ФРС.",
 "Компания Vercel рассматривает возможность IPO уже в следующем году.",
 "Протокол Chainflip приостановлен, после взлома на $12,6 млн. SwapKit направляет новые обмены через сторонних провайдеров. Для покрытия убытков через комиссии может понадобиться $3,6 млрд обменов.",
-"Coinbase готовит защиту биткоина от квантовых угроз: одноразовые ключи сокращают время, в течение которого средства привязаны к уязвимым ключам. Более широкую защиту компания планирует запустить к кон"
+"Coinbase готовит защиту биткоина от квантовых угроз: одноразовые ключи сокращают время, в течение которого средства привязаны к уязвимым ключам. Более широкую защиту компания планирует запустить к кон",
+"Финтех-компания Plaid рассматривает IPO в начале 2027 года при оценке около $15 млрд, сообщает WSJ."
 ],
 "premarket_slot": "2026-12-10"
 }
