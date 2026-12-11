@@ -151,9 +151,17 @@ FLASH_PROMPT = """Ты редактор финансового Telegram-кана
 Из новости сделай короткий пост-молнию на русском языке.
 
 Ответь только JSON-объектом, без пояснений и без ```:
-{"skip": false, "mark": "⚠️", "flags": "🇺🇸", "tags": ["#фрс", "#дкп", "#сша"], "text": "…",
- "important": false, "affects": "", "good": "", "bad": "",
- "question": "Стоит ли мне покупать?", "verdict": "…", "consider": ["…", "…"], "caveat": ""}
+{"skip": false, "score": 4, "mark": "⚠️", "flags": "🇺🇸", "tags": ["#фрс", "#дкп", "#сша"], "text": "…",
+ "important": false, "affects": "", "good": "", "bad": "", "ticker": "^GSPC", "caveat": ""}
+
+Канал публикует мало постов: только самые важные новости, в основном про акции.
+- score: важность для инвестора в акции от 1 до 5.
+  5 — двигает весь рынок США или крупную компанию: решение ФРС, инфляция и рынок труда США,
+      отчёт или прогноз крупной компании, обвал или взлёт индекса, крупная сделка, громкий иск.
+  4 — заметная новость про конкретную публичную компанию США или про биткоин/эфир с цифрами;
+      предложения банков по вкладам; решение НБМ по ставке.
+  3 и ниже — всё остальное (обзоры, мнения, мелкие компании, альткоины, политика, общие новости).
+  Будь строгим: в среднем только 1–2 новости из 10 заслуживают 4–5.
 
 Охват канала: только США, Молдова и криптовалюты.
 - skip = true, если новость в основном про другие страны (Европа, Китай, Россия, Украина и т. д.) и не
@@ -185,22 +193,37 @@ FLASH_PROMPT = """Ты редактор финансового Telegram-кана
   good: какие хорошие последствия это может повлечь и для кого;
   bad: какие плохие последствия или риски это может повлечь и для кого.
 
-Блок «Стоит ли мне покупать?» заполняй для каждой новости.
-Ты НЕ знаешь срок инвестирования читателя, его готовность к риску и его текущий портфель. Поэтому
-никогда не пиши ему «покупай», «продавай», «вкладывай», «открывай» или «не стоит» — персонального ответа нет.
-- question: «Стоит ли мне покупать?»; для вкладов — «Стоит ли открывать вклад?»; если купить по
-  новости нечего (например, отчёт статистики) — «Что это значит для покупок?».
-- verdict: общая оценка новости в 1 предложение: для каких активов она скорее хорошая, плохая или
-  нейтральная и насколько это уже может быть учтено в цене. Только как оценка, не как совет.
-- consider: 2–4 коротких пункта, что нужно учесть, чтобы решить самому, именно для этой новости
-  (например: на какой срок деньги, сколько можно потерять без вреда, какая доля этого актива уже в
-  портфеле, комиссии, налог, гарантия вкладов, валютный риск лей/доллар, волатильность крипты).
-- Не обещай доходность и не пиши «вырастет» или «упадёт» как факт. Предположения помечай словами
-  «может», «вероятно», «если». Ставка по вкладу — не обещание: она бывает только для новых денег,
-  с условиями, и может измениться.
-- caveat: 1 предложение, если данные ненадёжны: новость старше 3 часов или дата неизвестна; это слухи
-  или анонимный источник; новость противоречит посту из списка «Уже отправлено» (скажи, какому);
-  в новости нет ключевых цифр или условий. Иначе ""."""
+- ticker: тикер Yahoo Finance главного актива новости: акция США (AAPL, NVDA), ETF (SPY, QQQ),
+  "^GSPC" для новостей про весь рынок США (ФРС, инфляция, экономика), "BTC-USD" или "ETH-USD" для крипты.
+  Пустая строка для вкладов и новостей Молдовы без публичных акций.
+- caveat: 1 короткое предложение, только если данные ненадёжны: дата неизвестна или новость старше
+  3 часов; это слухи или анонимный источник; новость противоречит посту из списка «Уже отправлено»
+  (скажи, какому). Иначе ""."""
+
+MIN_SCORE = 4  # only news with at least this importance is posted (1–5)
+
+SIGNAL_PROMPT = """Ты аналитик. По новости и рыночным данным дай общий сигнал по активу на ближайшие
+1–3 месяца. Это не персональная рекомендация: портфель читателя неизвестен, но отказываться из-за этого
+не нужно — оцени сам актив.
+
+Ответь только JSON-объектом, без пояснений и без ```:
+{"signal": "yes", "why": "…", "risk": "…"}
+
+- signal: одно из
+  "yes" — факторы скорее в пользу покупки на 1–3 месяца;
+  "no" — факторы скорее против покупки;
+  "risk" — покупка сейчас рискованна (сильная волатильность, неопределённость, резкое движение уже прошло);
+  "nodata" — нет надёжных данных: в новости только заголовок без фактов, рыночных данных нет, они
+  устарели, или новость и данные противоречат друг другу.
+- why: 1–2 предложения: какие факторы из новости И из рыночных данных (цена, динамика за месяц и
+  3 месяца, расстояние от максимума) определили сигнал. Называй конкретные цифры из данных.
+- risk: 1 предложение: главный риск для этого сигнала.
+- Не делай вывод только по заголовку. Не выдумывай данные, которых нет ниже. Не обещай доходность и
+  не называй целевые цены; предположения пиши со словами «может», «вероятно».
+- Внутри строк JSON используй кавычки «ёлочки»."""
+SIGNAL_LABELS = {"yes": "✅ Скорее да", "no": "❌ Скорее нет",
+                 "risk": "⚠️ Риск высокий", "nodata": "ℹ️ Недостаточно данных"}
+ASSET_NAMES = {"^GSPC": "S&P 500", "BTC-USD": "BTC", "ETH-USD": "ETH"}
 
 # Premarket: biggest moves of US stocks before the open, sent once a weekday at
 # PREMARKET_AT New York time (the regular session opens at 9:30).
@@ -460,15 +483,10 @@ def explain(it):
     return "" if out.upper().startswith("SKIP") else out
 
 
-def flash(it, recent):
-    """Ask Claude for a short post. Returns a dict, {"skip": True}, or None on failure."""
-    when = it["date"].astimezone(TZ).strftime("%d.%m.%Y %H:%M") if it["date"] else "неизвестно"
-    news = (f"Сейчас: {datetime.now(TZ):%d.%m.%Y %H:%M} (Кишинёв). Опубликовано: {when}.\n"
-            f"Источник: {it['source']}\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n\n"
-            "Уже отправлено:\n" + ("\n".join(f"- {r}" for r in recent[-RECENT_KEEP:]) or "(пусто)"))
-    d = None
+def ask_json(model, system, text):
+    """Ask Claude for a JSON object; one retry if the reply is not valid JSON. None on failure."""
     for attempt in range(2):
-        out = ask_claude(FLASH_MODEL, FLASH_PROMPT, news, max_tokens=2000)
+        out = ask_claude(model, system, text, max_tokens=2000)
         if out is None:
             return None
         m = re.search(r"\{.*\}", out, re.S)
@@ -477,17 +495,92 @@ def flash(it, recent):
         except ValueError:
             d = None
         if isinstance(d, dict):
-            break
-        print(f"[warn] flash: not JSON: {out[:400]!r}", file=sys.stderr)
-        news += ("\n\nПрошлый ответ не был корректным JSON. Верни только JSON-объект; внутри строк "
+            return d
+        print(f"[warn] claude: not JSON: {out[:400]!r}", file=sys.stderr)
+        text += ("\n\nПрошлый ответ не был корректным JSON. Верни только JSON-объект; внутри строк "
                  "используй кавычки «ёлочки», а не прямые двойные кавычки.")
-    if not isinstance(d, dict):
+    return None
+
+
+def flash(it, recent):
+    """Ask Claude for a short post. Returns a dict, {"skip": True}, or None on failure."""
+    when = it["date"].astimezone(TZ).strftime("%d.%m.%Y %H:%M") if it["date"] else "неизвестно"
+    news = (f"Сейчас: {datetime.now(TZ):%d.%m.%Y %H:%M} (Кишинёв). Опубликовано: {when}.\n"
+            f"Источник: {it['source']}\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n\n"
+            "Уже отправлено:\n" + ("\n".join(f"- {r}" for r in recent[-RECENT_KEEP:]) or "(пусто)"))
+    d = ask_json(FLASH_MODEL, FLASH_PROMPT, news)
+    if d is None:
         return None
-    if d.get("skip"):
+    try:
+        score = int(d.get("score") or 0)
+    except (TypeError, ValueError):
+        score = 0
+    if d.get("skip") or score < MIN_SCORE:
         return {"skip": True}
     if not str(d.get("text") or "").strip():
         return None
     return d
+
+
+def market_data(symbol):
+    """Recent price facts for a Yahoo symbol as text lines, or None."""
+    try:
+        url = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+               + urllib.parse.quote(symbol) + "?range=1y&interval=1d")
+        r = json.loads(fetch(url))["chart"]["result"][0]
+        meta = r["meta"]
+        bars = [(t, c) for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c is not None]
+    except Exception as e:
+        print(f"[warn] market data {symbol}: {e}", file=sys.stderr)
+        return None
+    if len(bars) < 70:
+        return None
+    price = meta.get("regularMarketPrice") or bars[-1][1]
+    at = datetime.fromtimestamp(meta.get("regularMarketTime") or bars[-1][0], timezone.utc).astimezone(TZ)
+    closes = [c for _, c in bars]
+
+    def ago(days):  # change since the last close at least `days` days ago
+        edge = bars[-1][0] - days * 86400
+        past = [c for t, c in bars if t <= edge]
+        return (price / (past[-1] if past else closes[0]) - 1) * 100
+
+    def ch(n):
+        return ((price / closes[-2] - 1) * 100 if n == 1 else ago({21: 30, 63: 91}[n]))
+
+    high, low = max(closes + [price]), min(closes + [price])
+    cur = meta.get("currency") or ""
+    return {
+        "at": at,
+        "text": (f"{meta.get('longName') or meta.get('shortName') or symbol} ({symbol}), данные на "
+                 f"{at:%d.%m.%Y %H:%M} по Кишинёву: цена {price:,.2f} {cur}; за последний торговый день {ch(1):+.1f}%, "
+                 f"за месяц {ch(21):+.1f}%, за 3 месяца {ch(63):+.1f}%; от максимума за год "
+                 f"{(price / high - 1) * 100:+.1f}%, от минимума за год {(price / low - 1) * 100:+.1f}%."),
+    }
+
+
+def signal(it, d):
+    """1–3 month signal for the post's main asset; dict with label, why, risk, sources, or None."""
+    symbol = str(d.get("ticker") or "").strip().upper()
+    if not symbol or len(symbol) > 12:
+        return None
+    md = market_data(symbol)
+    when = it["date"].astimezone(TZ).strftime("%d.%m.%Y %H:%M") if it["date"] else "дата неизвестна"
+    news = (f"Сейчас: {datetime.now(TZ):%d.%m.%Y %H:%M} (Кишинёв).\nАктив: {symbol}\n\n"
+            f"Новость ({it['source']}, {when}):\nЗаголовок: {it['title']}\nТекст: {shorten(it['text'], 1500)}\n"
+            f"Пересказ: {d.get('text')}\n\nРыночные данные (Yahoo Finance):\n"
+            + (md["text"] if md else "нет данных"))
+    r = ask_json(FLASH_MODEL, SIGNAL_PROMPT, news)
+    if not r:
+        return None
+    key = str(r.get("signal") or "").strip().lower()
+    if key not in SIGNAL_LABELS:
+        key = "nodata"
+    sources = [f"{it['source']}, {when}"]
+    if md:
+        sources.append(f"Yahoo Finance, {md['at']:%d.%m %H:%M}")
+    return {"label": SIGNAL_LABELS[key], "why": str(r.get("why") or "").strip(),
+            "risk": str(r.get("risk") or "").strip(), "sources": sources,
+            "asset": ASSET_NAMES.get(symbol, symbol)}
 
 
 def flash_html(it, d):
@@ -502,16 +595,14 @@ def flash_html(it, d):
     rows = [(label, v) for label, v in rows if v]
     if d.get("important") and rows:
         out += "\n\n🔍 <b>Разбор</b>\n" + "\n".join(f"{label}: {html.escape(v)}" for label, v in rows)
-    verdict = str(d.get("verdict") or "").strip()
-    consider = [str(x).strip() for x in (d.get("consider") or []) if str(x).strip()][:4]
-    if verdict or consider:
-        q = str(d.get("question") or "").strip() or "Стоит ли мне покупать?"
-        out += (f"\n\n🤔 <b>{html.escape(q)}</b>\n<i>Лично для вас ответа нет: боту неизвестны ваш срок "
-                "инвестирования, готовность к риску и текущий портфель.</i>")
-        if verdict:
-            out += f"\nОбщая оценка: {html.escape(verdict)}"
-        if consider:
-            out += "\nЧто учесть:\n" + "\n".join(f"• {html.escape(x)}" for x in consider)
+    sg = d.get("signal")
+    if sg:
+        out += (f"\n\n🤔 <b>Стоит ли покупать {html.escape(sg['asset'])} (1–3 мес.)? {sg['label']}</b>")
+        if sg["why"]:
+            out += f"\nПричина: {html.escape(sg['why'])}"
+        if sg["risk"]:
+            out += f"\nГлавный риск: {html.escape(sg['risk'])}"
+        out += f"\n<i>Источники: {html.escape('; '.join(sg['sources']))}</i>"
     caveat = str(d.get("caveat") or "").strip()
     if caveat:
         out += f"\n\n⚠️ <i>{html.escape(caveat)}</i>"
@@ -778,6 +869,8 @@ def run_news(state, token, chat_id, dry=False):
                 continue
             if d is None:  # Claude failed: fall back to the long post
                 it = prepare([it])[0]
+            else:
+                d["signal"] = signal(it, d)
         if dry:
             print((flash_html(it, d) if d else post_html(it, 4000)) + "\n" + "-" * 40)
         else:
