@@ -1024,13 +1024,14 @@
 "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5081281",
 "https://www.investing.com/news/stock-market-news/how-trump-and-xi-went-from-tariff-war-to-trade-truce-5081348",
 "https://point.md/ru/novosti/ekonomika/minekonomiki-provelo-otbor-gospredpriiatii-dlia-dal-neishei-privatizatsii/",
-"https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689"
+"https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+"https://forklog.com/news/investitsii-sbi-v-xrp-kaznachejstvo-evernorth-obestsenilis-na-111-mln",
+"https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
 ],
-"last_run": 1796979754,
+"last_run": 1796980320,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Трамп раскритиковал председателя ФРС Уорша за нежелание снижать ставки.",
 "Индекс Dow Jones Industrial Average по итогам торгов в США снизился на 3,13%. Акции в целом закрылись в минус.",
 "Акции США пережили худший день более чем за месяц. MarketWatch пишет, что ужесточающая риторика ФРС начинает перекрывать долговой ресурс ИИ-компаний, а трещины видны и в более рискованных кредитах. Не",
 "Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
@@ -1069,7 +1070,8 @@
 "UBS Global Wealth Management ожидает два дополнительных повышения ставки ФРС в 2027 году.",
 "Goldman Sachs подал в SEC заявление об отзыве регистрации Bitcoin Premium Income ETF, который должен был инвестировать в спотовые биткоин-ETP и давать ежемесячный доход за счёт опционов. Решение совпа",
 "Министерство экономического развития провело отбор среди сотен государственных компаний для их дальнейшей приватизации. Утверждение итогового списка предприятий, по данным новости, остаётся «политичес",
-"Японский конгломерат SBI Holdings: его вложения в Evernorth, казначейскую компанию XRP с листингом на Nasdaq, подешевели на 57%. Бумажный убыток составляет около $110,8 млн."
+"Японский конгломерат SBI Holdings: его вложения в Evernorth, казначейскую компанию XRP с листингом на Nasdaq, подешевели на 57%. Бумажный убыток составляет около $110,8 млн.",
+"Совет директоров FDIC одобрил окончательное правило по реализации закона GENIUS для стейблкоинов. Правило требует резервов 1:1, двухдневного окна погашения и режима страхования резервов как корпоратив"
 ],
 "premarket_slot": "2026-12-10"
 }
