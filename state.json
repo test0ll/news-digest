@@ -1232,13 +1232,17 @@
 "https://www.investing.com/news/stock-market-news/deloitte-says-us-employee-payroll-data-affected-by-cybersecurity-incident-5082581",
 "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576",
 "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
-"https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/nvidias-jensen-huang-frustrates-congress-again-is-there-a-way-washington-can-oust-him-b0961b00?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/broad-market-vs-sector-etf-tradeoffs-diversification-cost-and-timing-risk-93CH-5082586",
+"https://www.investing.com/news/stock-market-news/weekly-economic-review-what-the-fed-and-economic-data-signaled-93CH-5082589",
+"https://www.investing.com/news/stock-market-news/weekly-market-drivers-fed-hikes-and-ai-funding-doubts-drag-indexes-3-lower-93CH-5082595",
+"https://www.investing.com/news/economy-news/feds-waller-says-he-supported-quarterpoint-hike-with-projections-sending-the-right-hawkish-signal-5082601",
+"https://www.investing.com/news/stock-market-news/brazil-stocks-lower-at-close-of-trade-bovespa-down-012-5082602"
 ],
-"last_run": 1797021177,
+"last_run": 1797021593,
 "prices_slot": "2026-12-11-19",
 "feeds_version": 3,
 "recent": [
-"МЭА снизило прогноз мирового предложения нефти в 2027 году на 1,3 млн баррелей в сутки. Причины: растущие риски безопасности, включая атаки на танкеры, и отсутствие целевых уровней добычи ОПЕК+.",
 "Законопроект расширит обязанность передавать сведения о выданных кредитах в бюро кредитных историй. Её получат сберегательные и кредитные ассоциации, эмитенты электронных денег и другие категории орга",
 "Binance сворачивает работу в Европе, а французские законодатели предлагают тюремные сроки за часть анонимных транзакций. Ситуация показывает нежелательный эффект MiCA: доступ следователей к оповещения",
 "Principal Financial (PFG) сообщила об инциденте безопасности: доступ владельцев 401(k) к планам ограничен у растущего числа компаний. Акции компании на торгах в США снижаются.",
@@ -1277,7 +1281,8 @@
 "Хешпрайс биткоина упал на 63% ниже минимумов медвежьего рынка 2022 года, и майнеры испытывают давление на выручку. JPMorgan в ноябре предупреждал, что майнеры могут продавать запасы биткоина, чтобы по",
 "Netflix получила права на вещание чемпионатов мира по футболу 2030 и 2034 годов в США. Сумма сделки составляет около $3,8 млрд за оба турнира. Netflix обошла Amazon и Fox-Univision.",
 "США могут ввести морскую блокаду Ирана. По данным CNBC, это может вызвать серьёзную эскалацию на Ближнем Востоке, пока Тегеран теряет доходы от нефти. Такой сценарий перечеркнёт прогнозы роста предлож",
-"Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер."
+"Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер.",
+"Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал."
 ],
 "premarket_slot": "2026-12-11"
 }
