@@ -832,9 +832,9 @@ def main():
 
     if mode == "preview":  # show the newest news as posts in the log, send nothing
         state = load_state()
-        state["seen"] = []
-        global MAX_POSTS_PER_RUN
-        MAX_POSTS_PER_RUN = 30
+        state["seen"], state["recent"] = [], []
+        global MAX_POSTS_PER_RUN, NEWS_MAX_AGE_HOURS
+        MAX_POSTS_PER_RUN, NEWS_MAX_AGE_HOURS = 40, 12
         run_news(state, token, chat_id, dry=True)
 
     if mode == "loop":
