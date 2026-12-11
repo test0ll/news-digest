@@ -1012,13 +1012,17 @@
 "https://ipn.md/ru/porog-v-3-tysyachi-zhitelej-ostanetsya-obyazatelnym-i-posle-reformy-mpu/",
 "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://ipn.md/ru/oon-obyavila-laureatov-premij-za-vklad-v-zashhitu-prav-cheloveka-v-moldove/",
-"https://ipn.md/ru/parlament-ratificziroval-kreditnoe-soglashenie-s-ebrr-na-vosstanovlenie-134-kilometrov-dorog/"
+"https://ipn.md/ru/parlament-ratificziroval-kreditnoe-soglashenie-s-ebrr-na-vosstanovlenie-134-kilometrov-dorog/",
+"https://www.investing.com/news/stock-market-news/avio-stock-gains-as-leonardo-approves-potential-stake-increase-93CH-5081265",
+"https://www.investing.com/news/stock-market-news/nbc-to-acquire-absa-bank-tanzania-in-group-merger-deal-93CH-5081266",
+"https://www.investing.com/news/stock-market-news/why-is-minimax-stock-surging-today-93CH-5081267",
+"https://www.investing.com/news/economy-news/ubs-global-wealth-management-sees-two-more-fed-rate-hikes-in-2027-5081277",
+"https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-sliding-today-93CH-5081279"
 ],
-"last_run": 1796978256,
+"last_run": 1796978425,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Акции CoreWeave и других neocloud-компаний снижаются, на опционном рынке растёт активность трейдеров.",
 "Ethereum рассматривает переработку механизма консенсуса с защитой от квантовых угроз. По предложению, в работе сети будет участвовать меньше валидаторов, а ключевую роль могут сыграть крупные стейкинг",
 "Trump Media, владелец Truth Social, в понедельник проведёт голосование акционеров по слиянию с компанией в сфере термоядерного синтеза. Демократы готовятся подробно изучить сделку.",
 "Регуляторы США продвигают правила для стейблкоинов, хранения криптоактивов и инвестиций криптовалют в пенсионные планы до того, как демократы получат контроль. Отрасль ждёт неопределённость регулирова",
@@ -1057,7 +1061,8 @@
 "Предложение SHRINCS для защиты Bitcoin от квантовых угроз даёт подписи меньшего размера, но кошелькам нужно надёжно фиксировать каждую подпись. Есть компромисс между размером подписи и сложностью коше",
 "Инфляция в Молдове в ноябре ускорилась до 11,5% — максимума с начала года. Эксперт Марин Господаренко отмечает: семье, которой год назад хватало 15 тысяч леев, теперь нужно 16 700.",
 "Bitcoin опустился ниже $47 000 на фоне опасений по финансированию ИИ-инфраструктуры. Акции южнокорейских производителей чипов лидируют в региональном снижении азиатских рынков.",
-"Парламент Молдовы ратифицировал кредитное соглашение с ЕБРР на 344 млн евро для модернизации национальных автодорог R7 и M3. Всего будет восстановлено 134 километра дорог."
+"Парламент Молдовы ратифицировал кредитное соглашение с ЕБРР на 344 млн евро для модернизации национальных автодорог R7 и M3. Всего будет восстановлено 134 километра дорог.",
+"UBS Global Wealth Management ожидает два дополнительных повышения ставки ФРС в 2027 году."
 ],
 "premarket_slot": "2026-12-10"
 }
