@@ -1086,13 +1086,15 @@
 "https://forklog.com/news/coinshares-rsi-bitkoina-opustilsya-do-minimuma-s-2018-goda",
 "https://www.investing.com/news/stock-market-news/premarket-movers-planet-labs-rh-slide-on-weak-outlooks-nvidia-rebounds-5081755",
 "https://www.investing.com/news/stock-market-news/ctas-remain-short-us-stocks-unless-sp-500-clears-7400-wells-fargo-5081756",
-"https://forklog.com/news/fdic-utverdila-pravila-vypuska-stejblkoinov-dochernimi-kompaniyami-bankov"
+"https://forklog.com/news/fdic-utverdila-pravila-vypuska-stejblkoinov-dochernimi-kompaniyami-bankov",
+"https://www.investing.com/news/stock-market-news/tsx-futures-inch-down-amid-oil-price-slump-central-bank-tightening-worries-5081831",
+"https://www.investing.com/news/stock-market-news/airline-stocks-rise-as-oil-prices-slide-on-easing-middle-east-tensions-5081849",
+"https://www.investing.com/news/economy-news/brazils-annual-inflation-hits-highest-level-in-over-a-year-5081914"
 ],
-"last_run": 1796992162,
+"last_run": 1796992703,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Инфляция в Молдове в ноябре ускорилась до 11,5% — максимума с начала года. Эксперт Марин Господаренко отмечает: семье, которой год назад хватало 15 тысяч леев, теперь нужно 16 700.",
 "Bitcoin опустился ниже $47 000 на фоне опасений по финансированию ИИ-инфраструктуры. Акции южнокорейских производителей чипов лидируют в региональном снижении азиатских рынков.",
 "Парламент Молдовы ратифицировал кредитное соглашение с ЕБРР на 344 млн евро для модернизации национальных автодорог R7 и M3. Всего будет восстановлено 134 километра дорог.",
 "UBS Global Wealth Management ожидает два дополнительных повышения ставки ФРС в 2027 году.",
@@ -1131,7 +1133,8 @@
 "Около $107 млрд кредитов частного рынка для средних компаний (middle-market) подлежат погашению в 2027 году, почти в 4 раза больше, чем в 2026-м. Более слабым заёмщикам при рефинансировании предлагают",
 "Индекс относительной силы (RSI) биткоина опустился в зону перепроданности (ниже 30) и достиг минимума с 2018 года, говорится в рыночном обзоре CoinShares.",
 "Premarket: акции Planet Labs (PL) и RH снижаются из-за слабых прогнозов, акции Nvidia (NVDA) восстанавливаются.",
-"Wells Fargo: CTA-фонды («трендовые» алгоритмические стратегии) сохраняют короткие позиции по акциям США, пока S&P 500 не преодолеет уровень 7 400."
+"Wells Fargo: CTA-фонды («трендовые» алгоритмические стратегии) сохраняют короткие позиции по акциям США, пока S&P 500 не преодолеет уровень 7 400.",
+"Акции авиакомпаний растут, а нефть дешевеет на фоне снижения напряжённости на Ближнем Востоке."
 ],
 "premarket_slot": "2026-12-10"
 }
