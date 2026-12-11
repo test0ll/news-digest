@@ -1059,14 +1059,14 @@
 "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
 "https://www.investing.com/news/stock-market-news/why-is-magnum-ice-cream-stock-surging-today-93CH-5081494",
 "https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504",
-"https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+"https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
+"https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html",
+"https://bani.md/paradoxul-agriculturii-moldovenesti-exporturi-de-doua-miliarde-de-euro-dar-vindem-seminte-in-loc-de-ulei/"
 ],
-"last_run": 1796986613,
+"last_run": 1796987562,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Золото продолжает снижаться: стойкая инфляция в США усиливает ожидания повышения ставок ФРС.",
-"Компания Vercel рассматривает возможность IPO уже в следующем году.",
 "Протокол Chainflip приостановлен, после взлома на $12,6 млн. SwapKit направляет новые обмены через сторонних провайдеров. Для покрытия убытков через комиссии может понадобиться $3,6 млрд обменов.",
 "Coinbase готовит защиту биткоина от квантовых угроз: одноразовые ключи сокращают время, в течение которого средства привязаны к уязвимым ключам. Более широкую защиту компания планирует запустить к кон",
 "Финтех-компания Plaid рассматривает IPO в начале 2027 года при оценке около $15 млрд, сообщает WSJ.",
@@ -1104,7 +1104,9 @@
 "Законопроект расширит обязанность передавать сведения о выданных кредитах в бюро кредитных историй. Её получат сберегательные и кредитные ассоциации, эмитенты электронных денег и другие категории орга",
 "Binance сворачивает работу в Европе, а французские законодатели предлагают тюремные сроки за часть анонимных транзакций. Ситуация показывает нежелательный эффект MiCA: доступ следователей к оповещения",
 "Principal Financial (PFG) сообщила об инциденте безопасности: доступ владельцев 401(k) к планам ограничен у растущего числа компаний. Акции компании на торгах в США снижаются.",
-"Фьючерсы на акции США слегка снижаются на фоне опасений по ИИ и ставок на повышение ставки ФРС."
+"Фьючерсы на акции США слегка снижаются на фоне опасений по ИИ и ставок на повышение ставки ФРС.",
+"Доходность казначейских облигаций США снизилась: инвесторы переходят в госбумаги на фоне распродажи акций, связанных с ИИ, которая распространилась с Уолл-стрит на мировые рынки.",
+"Экспорт агропродукции Молдовы оценивается в 1,94 млрд евро, а производство в III квартале 2026 года достигло рекордных 52,8 млрд леев в номинале. По данным Bani.md, структурная проблема в том, что стр"
 ],
 "premarket_slot": "2026-12-10"
 }
