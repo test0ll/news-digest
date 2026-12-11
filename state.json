@@ -1079,13 +1079,15 @@
 "https://cryptoslate.com/the-genius-act-has-opened-an-unexpected-opportunity-for-banks-issuing-stablecoins/",
 "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-"https://point.md/ru/novosti/politika/keptonar-povyshenie-zarplat-deputatov-snizit-korruptsionnye-riski/"
+"https://point.md/ru/novosti/politika/keptonar-povyshenie-zarplat-deputatov-snizit-korruptsionnye-riski/",
+"https://ipn.md/ru/glava-naczionalnogo-banka-ukrainy-podal-v-otstavku/",
+"https://ipn.md/ru/ministerstvo-okruzhayushhej-sredy-vydelyaet-bolee-shesti-millionov-leev-na-rezervuar-dlya-vodosnabzheniya-kishinyova/",
+"https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html"
 ],
-"last_run": 1796990768,
+"last_run": 1796990914,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Хакерская группировка Emperador заявила о взломе Nestle и потребовала $80 млн в биткоинах или Monero. 10 декабря компания подтвердила несанкционированный доступ к данным сотрудников и части сведений о",
 "Депутат Ион Кику предупреждает: более 170 тысяч работников бюджетной сферы в 2027 году могут получить прибавку к зарплате, которая не покроет даже инфляцию текущего года.",
 "Объём ликвидаций длинных позиций по биткоин-фьючерсам в четвёртом квартале 2026 года достиг $9,97 млрд к 10 декабря. Это второй показатель с начала наблюдений в 2020 году.",
 "Предложение SHRINCS для защиты Bitcoin от квантовых угроз даёт подписи меньшего размера, но кошелькам нужно надёжно фиксировать каждую подпись. Есть компромисс между размером подписи и сложностью коше",
@@ -1124,7 +1126,8 @@
 "Три спящих адреса Ethereum, неактивные более 10 лет, перевели свыше 90 000 ETH примерно на $133 млн.",
 "Закон GENIUS о стейблкоинах открывает банкам-эмитентам новые возможности. Правило оставляет часть дочерних рисков вне показателей активов и даёт регуляторам право вмешаться, если банки попытаются завы",
 "Ledger публично признала уязвимость Bitcoin Taproot после сообщений о похищенных средствах. По словам компании, исправление вышло в ноябре, и теперь к её обновлению безопасности есть вопросы.",
-"Nscale, поддерживаемая Nvidia, подписала контракты на ИИ-инфраструктуру на $100 млрд, но теперь ищет финансирование. Компания приостановила строительство флагманского ИИ-кампуса в Западной Вирджинии."
+"Nscale, поддерживаемая Nvidia, подписала контракты на ИИ-инфраструктуру на $100 млрд, но теперь ищет финансирование. Компания приостановила строительство флагманского ИИ-кампуса в Западной Вирджинии.",
+"Около $107 млрд кредитов частного рынка для средних компаний (middle-market) подлежат погашению в 2027 году, почти в 4 раза больше, чем в 2026-м. Более слабым заёмщикам при рефинансировании предлагают"
 ],
 "premarket_slot": "2026-12-10"
 }
