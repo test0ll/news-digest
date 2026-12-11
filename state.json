@@ -1033,14 +1033,20 @@
 "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://bani.md/pretul-biletelor-pentru-cursele-intre-raioane-scade-cu-un-ban-pe-kilometru-dupa-ce-motorina-s-a-ieftinit/",
 "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
-"https://bani.md/inflatia-de-1152-loveste-buzunarele-moldovenilor-radu-marian-invoca-factorii-externi/"
+"https://bani.md/inflatia-de-1152-loveste-buzunarele-moldovenilor-radu-marian-invoca-factorii-externi/",
+"https://www.investing.com/news/stock-market-news/why-is-soitec-stock-sliding-today-93CH-5081405",
+"https://www.investing.com/news/stock-market-news/why-is-stmicroelectronics-stock-sliding-today-93CH-5081406",
+"https://www.investing.com/news/stock-market-news/why-is-planet-labs-stock-tumbling-today-93CH-5081407",
+"https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-209-5081412",
+"https://www.investing.com/news/stock-market-news/why-is-asml-stock-sliding-today-93CH-5081415",
+"https://www.investing.com/news/stock-market-news/why-is-infineon-technologies-stock-sliding-today-93CH-5081423",
+"https://www.investing.com/news/stock-market-news/why-is-asm-international-stock-sliding-today-93CH-5081424",
+"https://www.investing.com/news/stock-market-news/why-is-aixtron-stock-sliding-today-93CH-5081425"
 ],
-"last_run": 1796981725,
+"last_run": 1796981908,
 "prices_slot": "2026-12-11-07",
 "feeds_version": 3,
 "recent": [
-"Акции Intermex растут после того, как суд заблокировал попытку Western Union выйти из сделки о слиянии.",
-"Акции RH (Restoration Hardware) резко снижаются на торгах в США. Причина в новости не указана.",
 "Акции Starling Oncology растут после данных о приверженности («adherence») к платформе Nexus. Цифры и детали в новости не указаны.",
 "Акции Mitek Systems (MITK) резко растут на торгах в США. Причина в новости не указана.",
 "Акции Argan (AGX) растут после объявления программы выкупа собственных акций и дивиденда. Размер выкупа и дивиденда в новости не указан.",
@@ -1078,7 +1084,9 @@
 "Японский конгломерат SBI Holdings: его вложения в Evernorth, казначейскую компанию XRP с листингом на Nasdaq, подешевели на 57%. Бумажный убыток составляет около $110,8 млн.",
 "Совет директоров FDIC одобрил окончательное правило по реализации закона GENIUS для стейблкоинов. Правило требует резервов 1:1, двухдневного окна погашения и режима страхования резервов как корпоратив",
 "С 11 декабря перевозчики в Молдове могут брать не больше 1,08 лея за километр с пассажира на регулярных межрайонных рейсах. Это на 1 бань меньше, чем 1,09 лея с 4 декабря, после подешевения дизеля.",
-"Стратеги Bank of America считают, что риски рецессии рынком недооценены. Девять акций, которые росли, пока широкий рынок падал с октябрьского пика, по их мнению, могут оступиться. В их числе Walmart, "
+"Стратеги Bank of America считают, что риски рецессии рынком недооценены. Девять акций, которые росли, пока широкий рынок падал с октябрьского пика, по их мнению, могут оступиться. В их числе Walmart, ",
+"Акции Planet Labs (PL) резко снижаются на торгах в США. Причина в новости не указана.",
+"Акции ASML снижаются на торгах в США. Причина в новости не указана."
 ],
 "premarket_slot": "2026-12-10"
 }
