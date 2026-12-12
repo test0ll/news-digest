@@ -1303,13 +1303,13 @@
 "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
 "https://point.md/ru/novosti/politika/moldova-namerena-potrebovat-ot-rossii-455-5-mln-leev-za-zagriaznenie-dnestra/",
 "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
-"https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281"
+"https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+"https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
 ],
-"last_run": 1797099022,
+"last_run": 1797102180,
 "prices_slot": "2026-12-12-19",
 "feeds_version": 3,
 "recent": [
-"Фьючерсы на акции США слегка снижаются на фоне опасений по ИИ и ставок на повышение ставки ФРС.",
 "Доходность казначейских облигаций США снизилась: инвесторы переходят в госбумаги на фоне распродажи акций, связанных с ИИ, которая распространилась с Уолл-стрит на мировые рынки.",
 "Экспорт агропродукции Молдовы оценивается в 1,94 млрд евро, а производство в III квартале 2026 года достигло рекордных 52,8 млрд леев в номинале. По данным Bani.md, структурная проблема в том, что стр",
 "Фондстрат Том Ли: инвесторы неохотно покупают акции из-за опасений по финансированию ИИ, «ястребиной» ФРС, кибератак и сходства с 2018 годом. По его словам, история может дать 95% успешных исходов пос",
@@ -1348,7 +1348,8 @@
 "Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал.",
 "Нью-Йоркская ФРБ возобновит операции по покупке активов для управления резервами (reserve management purchases).",
 "Квартальная отчётность Nvidia задержана, и усилилось внимание к роли Трампа в возвращении Дженсена Хуанга на пост главы компании.",
-"Anthropic войдёт в состав индекса Nasdaq 100 21 декабря. Подробностей в новости нет."
+"Anthropic войдёт в состав индекса Nasdaq 100 21 декабря. Подробностей в новости нет.",
+"Биткоин-ETF в США за неделю привлекли $571 млн и прервали шестинедельный отток. Всего спотовые крипто-ETF получили около $493,3 млн; из 15 категорий приток был только у биткоин- и Hyperliquid-фондов."
 ],
 "premarket_slot": "2026-12-11"
 }
