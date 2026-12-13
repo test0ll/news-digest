@@ -1344,13 +1344,13 @@
 "https://point.md/ru/novosti/ekonomika/polovina-rabotnikov-v-moldove-poluchaet-menee-12-600-leev-lidiruet-po-zarplatam-sfera-it/",
 "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
 "https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-bruising-week-5083981",
-"https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs"
+"https://forklog.com/news/itogi-nedeli-neudachnyj-test-bitkoinom-50-000-i-yastrebinaya-frs",
+"https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories"
 ],
-"last_run": 1797172089,
+"last_run": 1797174078,
 "prices_slot": "2026-12-13-07",
 "feeds_version": 3,
 "recent": [
-"Акции Illinois Tool Works (ITW) растут на торгах в США. Причина в новости не указана.",
 "Акции страховой компании AXIS Capital (AXS) растут на торгах в США. Причина в новости не указана.",
 "Акции StubHub растут на торгах в США. Причина в новости не указана.",
 "Глобальные фонды акций снова фиксируют отток средств: инвесторов беспокоят опасения вокруг ИИ и ставки рынка на повышение ставки ФРС. Цифры по объёму оттока в новости не указаны.",
@@ -1389,7 +1389,8 @@
 "Война с Ираном усугубляет энергетический кризис. США заявляют, что поставки нефти из Китая перекрыты.",
 "Неизвестный майнер получил 23,2 BTC (около $1,1 млн), воспользовавшись ошибкой в транзакции другого пользователя. Владелец кошелька с 2015 года отправил монеты на пять адресов с некорректными условиям",
 "Корпус стражей исламской революции Ирана заявил, что на трёх нефтяных танкерах в Ормузском проливе сработали мины и начался пожар. По его словам, инциденты произошли несмотря на сопровождение танкеров",
-"ФРС повысила ключевую ставку и подала «ястребиный» сигнал рынкам. Биткоин не смог закрепиться выше $50 000. Губернатор Уоллер сообщил, что поддерживал повышение на четверть пункта."
+"ФРС повысила ключевую ставку и подала «ястребиный» сигнал рынкам. Биткоин не смог закрепиться выше $50 000. Губернатор Уоллер сообщил, что поддерживал повышение на четверть пункта.",
+"Micron публикует квартальную отчётность в четверг на фоне дефицита чипов памяти. Компания может обогнать Nvidia по темпам роста прибыли среди компаний индекса S&P 500 в этом году."
 ],
 "premarket_slot": "2026-12-11"
 }
