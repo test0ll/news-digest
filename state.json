@@ -1385,13 +1385,16 @@
 "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
 "https://point.md/ru/novosti/ekonomika/marian-o-rekordnoi-infliatsii-my-ne-mozhem-kontrolirovat-mirovye-tseny/",
 "https://point.md/ru/novosti/obschestvo/v-moldove-za-neoplachennuiu-parkovku-mogut-shtrafovat-na-2500-leev/",
-"https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html"
+"https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+"https://www.investing.com/news/stock-market-news/china-fiscalspending-stock-picks-after-the-central-economic-work-conference-93CH-5084314",
+"https://www.investing.com/news/stock-market-news/evercore-cuts-nvidia-price-target-on-rising-neocloud-financing-risks-5084321",
+"https://www.investing.com/news/stock-market-news/chinese-ev-stocks-rise-on-hopes-of-more-govt-support-5084326",
+"https://www.investing.com/news/economy-news/morning-bid-fistful-of-central-banks-shoot-it-out-with-nvidia-5084328"
 ],
-"last_run": 1797227352,
+"last_run": 1797227768,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
-"Балтимор подал иски к операторам криптоматов Bitstop и Express BTM. Город считает, что компании не смогли остановить мошенничество через свои аппараты. Ряд городов и штатов США ограничивают или запрещ",
 "В 2026 году зарплаты в леях в Молдове вырастут, но покупательная способность снизится: инфляция опережает рост доходов, реальная зарплата может упасть на 2,8%. Это третий случай за последние шесть лет",
 "Три спящих адреса Ethereum, неактивные более 10 лет, перевели свыше 90 000 ETH примерно на $133 млн.",
 "Закон GENIUS о стейблкоинах открывает банкам-эмитентам новые возможности. Правило оставляет часть дочерних рисков вне показателей активов и даёт регуляторам право вмешаться, если банки попытаются завы",
@@ -1430,7 +1433,8 @@
 "Micron публикует квартальную отчётность в четверг на фоне дефицита чипов памяти. Компания может обогнать Nvidia по темпам роста прибыли среди компаний индекса S&P 500 в этом году.",
 "Сэйлор намекнул на очередную покупку биткоина. Strategy в этом квартале выкупила акции STRC более чем на $2 млрд. За неделю до 6 декабря около 92% средств, полученных от продажи обыкновенных акций, уш",
 "За неделю владельцы биткоина перевели с адресов, уязвимых для квантовых вычислений, монеты на $30 млрд. Почти $1 млрд пришлось на адреса, которые спали более десяти лет, по данным Chainalysis.",
-"Трамп заявил, что США могут перейти в «наступление» против Ирана и «ЗАВЕРШИТЬ ВСЁ» — Трамп. Его слова связаны с новым этапом войны, которая идёт десятый месяц, и со спором вокруг оборонного бюджета СШ"
+"Трамп заявил, что США могут перейти в «наступление» против Ирана и «ЗАВЕРШИТЬ ВСЁ» — Трамп. Его слова связаны с новым этапом войны, которая идёт десятый месяц, и со спором вокруг оборонного бюджета СШ",
+"Evercore снизила целевую цену по акциям Nvidia на фоне растущих рисков финансирования «неооблачных» провайдеров ИИ-инфраструктуры."
 ],
 "premarket_slot": "2026-12-11"
 }
