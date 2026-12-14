@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,13 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-092-5085921",
 "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-097-5085927",
 "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935",
-"https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932"
+"https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932",
+"https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
 ],
-"last_run": 1797284318,
+"last_run": 1797285378,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер.",
 "Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал.",
 "Нью-Йоркская ФРБ возобновит операции по покупке активов для управления резервами (reserve management purchases).",
 "Квартальная отчётность Nvidia задержана, и усилилось внимание к роли Трампа в возвращении Дженсена Хуанга на пост главы компании.",
@@ -1544,7 +1543,8 @@
 "Oracle прогнозирует выручку за третий квартал выше ожиданий аналитиков на фоне спроса на облачные ИИ-сервисы.",
 "Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к",
 "Акции Oracle растут после отчётности, которая превзошла ожидания, и новых облачных контрактов с Google и Meta. Они укрепляют доверие инвесторов к ИИ-направлению компании.",
-"Акции Cloudflare выросли на 4% после объявления о сделке по ИИ-инфраструктуре на $8,6 млрд."
+"Акции Cloudflare выросли на 4% после объявления о сделке по ИИ-инфраструктуре на $8,6 млрд.",
+"Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока."
 ],
 "premarket_slot": "2026-12-14"
 }
