@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-"https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
-"https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
 "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
 "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
 "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
@@ -1499,9 +1496,12 @@
 "https://bitcoinmagazine.com/videos/bloomberg-analyst-who-called-bitcoins-50-crash-the-stock-market-is-next",
 "https://www.investing.com/news/stock-market-news/florida-joins-states-investigating-metas-muse-ai-agent-over-privacy-concerns-5086068",
 "https://bitcoinmagazine.com/news/strategy-mstr-and-strive-asst-sink",
-"https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+"https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+"https://www.investing.com/news/stock-market-news/inghams-withdraws-fy27-guidance-as-woolworths-cyber-incident-disrupts-supply-5086072",
+"https://www.investing.com/news/economy-news/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves-5086077",
+"https://www.investing.com/news/economy-news/rba-sold-36-tonnes-of-gold-as-part-of-portfolio-overhaul-5086079"
 ],
-"last_run": 1797291229,
+"last_run": 1797291494,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
