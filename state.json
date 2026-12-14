@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
 "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
@@ -1499,13 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935",
 "https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932",
 "https://cointelegraph.com/news/us-regulator-occ-genius-act-stablecoin-licensing-new-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/relay-therapeutics-stock-surges-on-vascular-anomaly-trial-data-5085956",
+"https://www.investing.com/news/stock-market-news/nvidia-erases-huang-comeback-rallyand-then-some-5085957"
 ],
-"last_run": 1797285378,
+"last_run": 1797285521,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал.",
 "Нью-Йоркская ФРБ возобновит операции по покупке активов для управления резервами (reserve management purchases).",
 "Квартальная отчётность Nvidia задержана, и усилилось внимание к роли Трампа в возвращении Дженсена Хуанга на пост главы компании.",
 "Anthropic войдёт в состав индекса Nasdaq 100 21 декабря. Подробностей в новости нет.",
@@ -1544,7 +1543,8 @@
 "Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к",
 "Акции Oracle растут после отчётности, которая превзошла ожидания, и новых облачных контрактов с Google и Meta. Они укрепляют доверие инвесторов к ИИ-направлению компании.",
 "Акции Cloudflare выросли на 4% после объявления о сделке по ИИ-инфраструктуре на $8,6 млрд.",
-"Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока."
+"Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока.",
+"Акции Nvidia полностью стёрли рост, вызванный возвращением Дженсена Хуанга на пост главы компании, и опустились ниже уровня до этого."
 ],
 "premarket_slot": "2026-12-14"
 }
