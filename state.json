@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-"https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-"https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-"https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-"https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
 "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
 "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
 "https://www.cnbc.com/2026/11/25/nvidia-kevin-warsh-fed-market-signals.html",
@@ -1499,9 +1494,14 @@
 "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
 "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
 "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-"https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html"
+"https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+"https://www.investing.com/news/stock-market-news/bitmine-options-signal-36-move-ahead-of-dec-21-earnings-93CH-5085651",
+"https://www.investing.com/news/stock-market-news/database-startup-clickhouse-targets-2028-ipo-following-500m-round--bloomberg-5085652",
+"https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-140-5085655",
+"https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-117-5085657",
+"https://www.investing.com/news/stock-market-news/kazakhstan-pares-back-bullion-sales-as-gold-recovery-looms-bloomberg-reports-5085658"
 ],
-"last_run": 1797266333,
+"last_run": 1797266873,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
