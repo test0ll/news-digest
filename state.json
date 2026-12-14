@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
-"https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
-"https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-"https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-"https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
 "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
 "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
 "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
@@ -1499,13 +1494,17 @@
 "https://www.investing.com/news/economy-news/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise-5085556",
 "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
 "https://newsmaker.md/ru/ekonomika-uskorilas-do-26-vvp-moldovy-v-tretem-kvartale-ros-bystree-chem-v-rumynii-ukraine-i-v-srednem-po-es",
-"https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/"
+"https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/",
+"https://www.investing.com/news/stock-market-news/us-supreme-court-turns-down-apple-watch-import-ban-case-5085569",
+"https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-surging-today-93CH-5085573",
+"https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
+"https://www.investing.com/news/stock-market-news/key-tech-stocks-investors-should-add-to-their-watchlist-for-2027-93CH-5085581",
+"https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-surging-today-93CH-5085582"
 ],
-"last_run": 1797260577,
+"last_run": 1797260880,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
-"Биткоин опустился ниже $47 000, до $46 160 в пятницу в 2:54 ET. Накануне S&P 500 потерял 2,9% — худший день с ноября. Спотовые ETF на биткоин зафиксировали чистый отток.",
 "Фьючерсы на акции США смешанные после того, как вчера S&P 500 и Nasdaq упали каждый более чем на 3%.",
 "Брокерские компании Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, так как инфляция сохраняется.",
 "Райан Коэн, глава GameStop, может привлечь ещё $15 млрд для своего смелого плана поглощения eBay.",
@@ -1544,7 +1543,8 @@
 "Провал препарата для профилактики инсульта бьёт по акциям биофармы. Bristol-Myers Squibb и Johnson & Johnson падают в предрыночной торговле.",
 "Президент ФРБ Сент-Луиса Мусалем ожидает «ещё несколько» повышений ставки, чтобы сдержать инфляцию. Он выступил в понедельник в интервью CNBC и говорил «ястребиным» тоном.",
 "Акции Rocket Lab растут после контракта на $591 млн с Viasat на поставку спутниковых платформ (satellite bus).",
-"Bitmine Immersion Technologies за неделю купила 7578 ETH, её запасы выросли до 6,1 млн монет, это около 4,99% предложения Ethereum. Компания почти достигла цели «накопить 5%». Более 5,2 млн ETH размещ"
+"Bitmine Immersion Technologies за неделю купила 7578 ETH, её запасы выросли до 6,1 млн монет, это около 4,99% предложения Ethereum. Компания почти достигла цели «накопить 5%». Более 5,2 млн ETH размещ",
+"Верховный суд США отказался рассматривать дело о запрете на импорт Apple Watch."
 ],
 "premarket_slot": "2026-12-14"
 }
