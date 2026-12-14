@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,13 +1498,13 @@
 "https://bitcoinmagazine.com/videos/peter-schiff-debates-bitcoins-post-quantum-future",
 "https://www.investing.com/news/stock-market-news/congress-approves-legislation-to-lift-us-ban-on-supersonic-airplanes-5085842",
 "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
-"https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878"
+"https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
+"https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/"
 ],
-"last_run": 1797283207,
+"last_run": 1797283363,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"Хешпрайс биткоина упал на 63% ниже минимумов медвежьего рынка 2022 года, и майнеры испытывают давление на выручку. JPMorgan в ноябре предупреждал, что майнеры могут продавать запасы биткоина, чтобы по",
 "Netflix получила права на вещание чемпионатов мира по футболу 2030 и 2034 годов в США. Сумма сделки составляет около $3,8 млрд за оба турнира. Netflix обошла Amazon и Fox-Univision.",
 "США могут ввести морскую блокаду Ирана. По данным CNBC, это может вызвать серьёзную эскалацию на Ближнем Востоке, пока Тегеран теряет доходы от нефти. Такой сценарий перечеркнёт прогнозы роста предлож",
 "Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер.",
@@ -1544,7 +1543,8 @@
 "Oracle публикует отчётность после закрытия торгов в США. Инвесторы нервничают из-за роста капитальных затрат на фоне непростых условий.",
 "Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники.",
 "Группа из четырёх сенаторов от обеих партий требует немедленно прекратить часть экспортных лицензий, по которым Nvidia продаёт ИИ-чипы и серверные системы в Китай и Юго-Восточную Азию.",
-"Oracle прогнозирует выручку за третий квартал выше ожиданий аналитиков на фоне спроса на облачные ИИ-сервисы."
+"Oracle прогнозирует выручку за третий квартал выше ожиданий аналитиков на фоне спроса на облачные ИИ-сервисы.",
+"Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к"
 ],
 "premarket_slot": "2026-12-14"
 }
