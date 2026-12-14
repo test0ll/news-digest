@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/bofa-downgrades-3-european-business-services-stocks-in-sector-overhaul-5075901",
-"https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-down-008-5075892",
 "https://www.investing.com/news/stock-market-news/why-is-modivo-stock-sliding-today-93CH-5075888",
 "https://www.investing.com/news/stock-market-news/why-is-aerovironment-stock-surging-today-93CH-5075887",
 "https://www.investing.com/news/stock-market-news/why-is-sportradar-stock-climbing-today-93CH-5075885",
@@ -1499,13 +1497,14 @@
 "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
 "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768",
 "https://www.investing.com/news/stock-market-news/citis-top-semiconductor-stock-picks-for-2027-5085774",
-"https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak"
+"https://decrypt.co/385093/bitmine-one-weekly-buy-away-from-ending-steak",
+"https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+"https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories"
 ],
-"last_run": 1797277145,
+"last_run": 1797277287,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"Президент ФРБ Чикаго Остан Гулсби поддержал повышение ставки и предупредил, что инфляция перегревается.",
 "Nvidia меняет способ поставок новых чипов, чтобы пресечь их перенаправление в обход официальных каналов. Один из аналитиков ожидает «умеренного» удара по выручке в 2028 финансовом году.",
 "Хешпрайс биткоина упал на 63% ниже минимумов медвежьего рынка 2022 года, и майнеры испытывают давление на выручку. JPMorgan в ноябре предупреждал, что майнеры могут продавать запасы биткоина, чтобы по",
 "Netflix получила права на вещание чемпионатов мира по футболу 2030 и 2034 годов в США. Сумма сделки составляет около $3,8 млрд за оба турнира. Netflix обошла Amazon и Fox-Univision.",
@@ -1544,7 +1543,8 @@
 "Помощник Белого дома заявил, что в отношении губернатора ФРС Кук нет уголовного расследования Минюста США.",
 "Владелец крупного кошелька биткоина перевёл $186 млн после шести лет бездействия. Это совпадает с ростом активности спящих кошельков на фоне опасений из-за ИИ и квантовых вычислений.",
 "Oracle публикует отчётность после закрытия торгов в США. Инвесторы нервничают из-за роста капитальных затрат на фоне непростых условий.",
-"Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники."
+"Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники.",
+"Группа из четырёх сенаторов от обеих партий требует немедленно прекратить часть экспортных лицензий, по которым Nvidia продаёт ИИ-чипы и серверные системы в Китай и Юго-Восточную Азию."
 ],
 "premarket_slot": "2026-12-14"
 }
