@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-"https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-"https://mf.gov.md/ro/content/comunicat-privind-rezultatele-licita%C8%9Biei-din-01122026",
-"https://mf.gov.md/ro/content/comunicat-privind-rezultatele-subscrierii-din-16112026-30112026",
 "https://www.bnm.md/bdi/pages/reports/dop/DOP5.xhtml?lang=ro&id=81260",
 "https://www.bnm.md/bdi/pages/reports/dpmc/DPMC12.xhtml?lang=ro&id=81200",
 "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
@@ -1499,13 +1495,16 @@
 "https://bitcoinmagazine.com/markets/bitcoin-price-falls-back-below-47000",
 "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
 "https://bitcoinmagazine.com/news/strategy-mstr-buys-500-bitcoin-at-47590",
-"https://point.md/ru/novosti/politika/zarplaty-deputatov-moldovy-prevysiat-sredniuiu-po-ekonomike-v-2-4-raza/"
+"https://point.md/ru/novosti/politika/zarplaty-deputatov-moldovy-prevysiat-sredniuiu-po-ekonomike-v-2-4-raza/",
+"https://www.investing.com/news/stock-market-news/why-is-perimeter-stock-surging-today-93CH-5085331",
+"https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+"https://www.investing.com/news/economy-news/canadas-annual-inflation-rate-falls-sharply-to-24-in-november-5085378",
+"https://point.md/ru/novosti/obschestvo/v-moldove-chislo-sluchaev-agressii-v-otnoshenii-uchitelei-vyroslo-v-piat-raz/"
 ],
-"last_run": 1797255489,
+"last_run": 1797255944,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
-"На Уолл-стрит «забастовка покупателей»: в ходе распродажи в четверг из акций индекса S&P 500 выросли только 29. Также в обзоре рассмотрены стратегия Nvidia против контрабанды чипов и налоговый эффект ",
 "Акции Dell снижаются после того, как Nvidia изменила модель продаж своих ИИ-серверов. Подробностей в новости нет.",
 "Altria и Japan Tobacco, по данным Nikkei Asia, готовят совместное предложение о поглощении британской Imperial Brands.",
 "Акции Corcept (CORT) выросли на 30% после продления срока рассмотрения FDA препарата «Relacorilant».",
@@ -1544,7 +1543,8 @@
 "Акции США начали декабрь хуже всего с 2018 года. Следом ожидается отчётность Oracle.",
 "Strategy Майкла Сэйлора купила 500 биткоинов на $24 млн. Биткоин завершил неделю, прервав девять недель подряд снижения.",
 "Акции HP снижаются: JPMorgan предупредил о более сложных условиях на рынках ПК и печати.",
-"Биткоин опустился до $46 660 в понедельник в 6:42 ET, отдав часть недельного роста на 2,5%. Декабрь может стать худшим для биткоина с 2013 года."
+"Биткоин опустился до $46 660 в понедельник в 6:42 ET, отдав часть недельного роста на 2,5%. Декабрь может стать худшим для биткоина с 2013 года.",
+"Провал препарата для профилактики инсульта бьёт по акциям биофармы. Bristol-Myers Squibb и Johnson & Johnson падают в предрыночной торговле."
 ],
 "premarket_slot": "2026-12-11"
 }
