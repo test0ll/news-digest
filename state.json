@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
 "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
 "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
 "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-193-5085631",
 "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-101-5085632",
 "https://www.theblock.co/news/regulation/2026-12-14-tether-froze-3800-wallets-2026-7-2-billion-usdt-455309",
-"https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641"
+"https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+"https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets"
 ],
-"last_run": 1797265662,
+"last_run": 1797265803,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
-"Брокерские компании Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, так как инфляция сохраняется.",
 "Райан Коэн, глава GameStop, может привлечь ещё $15 млрд для своего смелого плана поглощения eBay.",
 "TD Cowen снизил прогноз цены биткоина на конец 2027 года примерно до $104 000 и понизил целевые цены пяти компаний, которые держат криптовалюту в казначействе, после распродажи, связанной с квантовыми",
 "Президент ФРБ Чикаго Остан Гулсби поддержал повышение ставки и предупредил, что инфляция перегревается.",
@@ -1544,7 +1543,8 @@
 "Акции Rocket Lab растут после контракта на $591 млн с Viasat на поставку спутниковых платформ (satellite bus).",
 "Bitmine Immersion Technologies за неделю купила 7578 ETH, её запасы выросли до 6,1 млн монет, это около 4,99% предложения Ethereum. Компания почти достигла цели «накопить 5%». Более 5,2 млн ETH размещ",
 "Верховный суд США отказался рассматривать дело о запрете на импорт Apple Watch.",
-"Помощник Белого дома заявил, что в отношении губернатора ФРС Кук нет уголовного расследования Минюста США."
+"Помощник Белого дома заявил, что в отношении губернатора ФРС Кук нет уголовного расследования Минюста США.",
+"Владелец крупного кошелька биткоина перевёл $186 млн после шести лет бездействия. Это совпадает с ростом активности спящих кошельков на фоне опасений из-за ИИ и квантовых вычислений."
 ],
 "premarket_slot": "2026-12-14"
 }
