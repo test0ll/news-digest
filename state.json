@@ -1489,13 +1489,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-gerresheimer-stock-surging-today-93CH-5085199",
 "https://www.investing.com/news/stock-market-news/why-is-kpn-stock-rallying-today-93CH-5085200",
 "https://www.investing.com/news/stock-market-news/why-is-oruka-therapeutics-stock-surging-today-93CH-5085220",
-"https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.theblock.co/news/business/2026-12-14-dots-dont-panic-michael-saylor-strategy-bitcoin-ends-nine-week-losing-streak-455132"
 ],
-"last_run": 1797253568,
+"last_run": 1797253717,
 "prices_slot": "2026-12-14-07",
 "feeds_version": 3,
 "recent": [
-"Premarket: акции Planet Labs (PL) и RH снижаются из-за слабых прогнозов, акции Nvidia (NVDA) восстанавливаются.",
 "Wells Fargo: CTA-фонды («трендовые» алгоритмические стратегии) сохраняют короткие позиции по акциям США, пока S&P 500 не преодолеет уровень 7 400.",
 "Акции авиакомпаний растут, а нефть дешевеет на фоне снижения напряжённости на Ближнем Востоке.",
 "На Уолл-стрит «забастовка покупателей»: в ходе распродажи в четверг из акций индекса S&P 500 выросли только 29. Также в обзоре рассмотрены стратегия Nvidia против контрабанды чипов и налоговый эффект ",
@@ -1534,7 +1534,8 @@
 "Минфин Молдовы с 14 декабря 2026 года запускает новую эмиссию государственных ценных бумаг («VMS») для физических лиц. Годовая доходность составит 9,05–9,20%, что ниже годовой инфляции.",
 "Банки Уолл-стрит, андеррайтившие IPO Anthropic, после окончания периода тишины рекомендуют покупать акции компании.",
 "За неделю владельцы биткоина перевели с адресов, уязвимых для квантовых атак, монеты на сумму свыше $30 млрд, сообщили в Chainalysis. Почти $1 млрд пришлось на адреса, которые не двигались более десят",
-"Акции США начали декабрь хуже всего с 2018 года. Следом ожидается отчётность Oracle."
+"Акции США начали декабрь хуже всего с 2018 года. Следом ожидается отчётность Oracle.",
+"Strategy Майкла Сэйлора купила 500 биткоинов на $24 млн. Биткоин завершил неделю, прервав девять недель подряд снижения."
 ],
 "premarket_slot": "2026-12-11"
 }
