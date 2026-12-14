@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/apple-indefinitely-delays-launch-of-some-aipowered-smartwatch-features-bloomberg-news-reports-5085877",
 "https://www.investing.com/news/stock-market-news/oracle-forecasts-thirdquarter-revenue-above-estimates-on-ai-cloud-demand-5085878",
 "https://cryptoslate.com/strategys-5-billion-buyback-spree-could-leave-half-its-original-strc-shares-in-circulation/",
-"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/us-3m-usdt-seizure-crackdown-400m-ransomware-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories"
 ],
-"last_run": 1797283887,
+"last_run": 1797284032,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"Netflix получила права на вещание чемпионатов мира по футболу 2030 и 2034 годов в США. Сумма сделки составляет около $3,8 млрд за оба турнира. Netflix обошла Amazon и Fox-Univision.",
 "США могут ввести морскую блокаду Ирана. По данным CNBC, это может вызвать серьёзную эскалацию на Ближнем Востоке, пока Тегеран теряет доходы от нефти. Такой сценарий перечеркнёт прогнозы роста предлож",
 "Губернатор ФРС Уоллер заявил, что читал письмо с требованиями по ставке от Трампа и «ПРОСТО УДАЛИЛ ЕГО» — Уоллер.",
 "Губернатор ФРС Уоллер сообщил, что поддерживал повышение ставки на четверть пункта. По его словам, прогнозы ФРС отправили «ястребиный» сигнал.",
@@ -1544,7 +1543,8 @@
 "Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники.",
 "Группа из четырёх сенаторов от обеих партий требует немедленно прекратить часть экспортных лицензий, по которым Nvidia продаёт ИИ-чипы и серверные системы в Китай и Юго-Восточную Азию.",
 "Oracle прогнозирует выручку за третий квартал выше ожиданий аналитиков на фоне спроса на облачные ИИ-сервисы.",
-"Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к"
+"Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к",
+"Акции Oracle растут после отчётности, которая превзошла ожидания, и новых облачных контрактов с Google и Meta. Они укрепляют доверие инвесторов к ИИ-направлению компании."
 ],
 "premarket_slot": "2026-12-14"
 }
