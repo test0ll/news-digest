@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-"https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
 "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
@@ -1499,13 +1497,14 @@
 "https://point.md/ru/novosti/politika/khazhder-o-denezhnykh-perevodakh-ot-materi-oni-pomogaiut-mne-pogashat-kredity/",
 "https://point.md/ru/novosti/politika/moldova-vkhodit-v-odin-iz-stsenariev-budushchego-es-k-2040-godu/",
 "https://point.md/ru/novosti/v-mire/ministr-energetiki-rumynii-evropeiskii-mekhanizm-iskusstvenno-zavyshaet-tseny-na-svet/",
-"https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+"https://www.investing.com/news/stock-market-news/google-launches-gemini-ai-assistant-to-handle-emails-and-errands-5085732",
+"https://www.investing.com/news/stock-market-news/trump-media-shareholders-approve-fusion-energy-merger-sources-say-5085743"
 ],
-"last_run": 1797273573,
+"last_run": 1797273714,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
-"TD Cowen снизил прогноз цены биткоина на конец 2027 года примерно до $104 000 и понизил целевые цены пяти компаний, которые держат криптовалюту в казначействе, после распродажи, связанной с квантовыми",
 "Президент ФРБ Чикаго Остан Гулсби поддержал повышение ставки и предупредил, что инфляция перегревается.",
 "Nvidia меняет способ поставок новых чипов, чтобы пресечь их перенаправление в обход официальных каналов. Один из аналитиков ожидает «умеренного» удара по выручке в 2028 финансовом году.",
 "Хешпрайс биткоина упал на 63% ниже минимумов медвежьего рынка 2022 года, и майнеры испытывают давление на выручку. JPMorgan в ноябре предупреждал, что майнеры могут продавать запасы биткоина, чтобы по",
@@ -1544,7 +1543,8 @@
 "Верховный суд США отказался рассматривать дело о запрете на импорт Apple Watch.",
 "Помощник Белого дома заявил, что в отношении губернатора ФРС Кук нет уголовного расследования Минюста США.",
 "Владелец крупного кошелька биткоина перевёл $186 млн после шести лет бездействия. Это совпадает с ростом активности спящих кошельков на фоне опасений из-за ИИ и квантовых вычислений.",
-"Oracle публикует отчётность после закрытия торгов в США. Инвесторы нервничают из-за роста капитальных затрат на фоне непростых условий."
+"Oracle публикует отчётность после закрытия торгов в США. Инвесторы нервничают из-за роста капитальных затрат на фоне непростых условий.",
+"Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники."
 ],
 "premarket_slot": "2026-12-14"
 }
