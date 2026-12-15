@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
 "https://www.rbc.ru/quote/09/12/2026/6b166dd8730f80f62273d2a7",
 "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-066-5087884",
 "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-124-5087885",
 "https://www.investing.com/news/stock-market-news/coinbase-launches-us-stock-perps-as-it-takes-on-exchange-operators-5087902",
-"https://www.investing.com/news/stock-market-news/bitcoin-as-a-market-sentiment-indicator-what-it-signals-and-where-it-falls-short-93CH-5087910"
+"https://www.investing.com/news/stock-market-news/bitcoin-as-a-market-sentiment-indicator-what-it-signals-and-where-it-falls-short-93CH-5087910",
+"https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc"
 ],
-"last_run": 1797352074,
+"last_run": 1797352220,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"Instagram, Facebook и WhatsApp массово недоступны из-за масштабного сбоя у Meta.",
 "Биткоин может завершить декабрь с худшим результатом за 13 лет: падение за месяц превышает 20%. Ожидается, что три крупных центробанка повысят ставки.",
 "Минфин Молдовы с 14 декабря 2026 года запускает новую эмиссию государственных ценных бумаг («VMS») для физических лиц. Годовая доходность составит 9,05–9,20%, что ниже годовой инфляции.",
 "Банки Уолл-стрит, андеррайтившие IPO Anthropic, после окончания периода тишины рекомендуют покупать акции компании.",
@@ -1544,7 +1543,8 @@
 "Акции SEACOR Marine выросли после предложения Britoil купить компанию за $502 млн наличными.",
 "Chipotle расширяет программу выкупа акций на $1,3 млрд, после того как бумаги упали на волне негативной реакции вокруг гриля.",
 "Акции Icahn Enterprises падают почти на 20%. Причина в новости не указана.",
-"Coinbase запустила в США бессрочные фьючерсы на 55 акций и два биржевых фонда на своей регулируемой деривативной платформе. Среди бумаг есть JPMorgan, Visa и Tesla."
+"Coinbase запустила в США бессрочные фьючерсы на 55 акций и два биржевых фонда на своей регулируемой деривативной платформе. Среди бумаг есть JPMorgan, Visa и Tesla.",
+"Глава отдела по работе с инвесторами Strategy (MSTR) признал, что с февраля по май компания избыточно выпустила привилегированные акции STRC, продав их на $5–6 млрд. Объём выкупа этих бумаг превысил $"
 ],
 "premarket_slot": "2026-12-15"
 }
