@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/finances/10/12/2026/6b195cba72cc54644f88efc3",
 "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
 "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
 "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-005-5077440",
@@ -1499,13 +1498,13 @@
 "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
 "https://www.investing.com/news/stock-market-news/jabil-lennar-toro-and-more-set-to-report-earnings-wednesday-93CH-5088080",
 "https://www.investing.com/news/stock-market-news/retail-sales-pmis-and-oil-inventories-among-key-economic-data-due-wednesday-93CH-5088081",
-"https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal"
 ],
-"last_run": 1797362418,
+"last_run": 1797362581,
 "prices_slot": "2026-12-15-19",
 "feeds_version": 3,
 "recent": [
-"Акции США начали декабрь хуже всего с 2018 года. Следом ожидается отчётность Oracle.",
 "Strategy Майкла Сэйлора купила 500 биткоинов на $24 млн. Биткоин завершил неделю, прервав девять недель подряд снижения.",
 "Акции HP снижаются: JPMorgan предупредил о более сложных условиях на рынках ПК и печати.",
 "Биткоин опустился до $46 660 в понедельник в 6:42 ET, отдав часть недельного роста на 2,5%. Декабрь может стать худшим для биткоина с 2013 года.",
@@ -1544,7 +1543,8 @@
 "Акции Disc Medicine растут: препарат bitopertin достиг основных конечных точек в испытании фазы 3.",
 "Акции Disc Medicine растут: препарат bitopertin достиг основных конечных точек в испытании фазы 3.",
 "Президент ФРБ Нью-Йорка Уильямс ожидает, что инфляция продолжит снижаться, но, по его мнению, ФРС нужно продолжать повышать ставку. Он ссылается на влияние ИИ.",
-"SEC выдала WisdomTree письмо о непринятии мер (no-action letter), первое в своём роде. Фонд по закону 1940 года сможет выпускать доли в обычной и токенизированной форме, конвертируемые один к одному. "
+"SEC выдала WisdomTree письмо о непринятии мер (no-action letter), первое в своём роде. Фонд по закону 1940 года сможет выпускать доли в обычной и токенизированной форме, конвертируемые один к одному. ",
+"Акции Anthropic обновили максимум после 15-летней аренды дата-центра в Сиднее на $1,9 млрд. Рост поддержали прогнозы Уолл-стрит и растущий спрос на вычислительные мощности для ИИ."
 ],
 "premarket_slot": "2026-12-15"
 }
