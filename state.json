@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
 "https://www.rbc.ru/quote/09/12/2026/6b166dd8730f80f62273d2a7",
 "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
 "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-124-5087885",
 "https://www.investing.com/news/stock-market-news/coinbase-launches-us-stock-perps-as-it-takes-on-exchange-operators-5087902",
 "https://www.investing.com/news/stock-market-news/bitcoin-as-a-market-sentiment-indicator-what-it-signals-and-where-it-falls-short-93CH-5087910",
-"https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc"
+"https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
+"https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628"
 ],
-"last_run": 1797352220,
+"last_run": 1797352892,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
