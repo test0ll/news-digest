@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
 "https://www.rbc.ru/rbcfreenews/6b19cc6db9ada69f0af63621",
 "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
 "https://www.investing.com/news/economy-news/nvidia-says-most-data-posted-by-hacking-group-came-from-thirdparty-supplier-5077569",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-veradermics-stock-surging-today-93CH-5088125",
 "https://www.cnbc.com/2026/12/15/get-extra-yield-with-toll-road-munis.html",
 "https://bitcoinmagazine.com/videos/lyn-alden-on-bitcoin-ai-hackings-threat-to-markets",
-"https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html"
+"https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
+"https://www.marketwatch.com/story/nasdaq-100-forms-death-cross-in-worrying-sign-for-tech-stocks-7309ae68?mod=mw_rss_topstories"
 ],
-"last_run": 1797365689,
+"last_run": 1797366371,
 "prices_slot": "2026-12-15-19",
 "feeds_version": 3,
 "recent": [
-"Акции HP снижаются: JPMorgan предупредил о более сложных условиях на рынках ПК и печати.",
 "Биткоин опустился до $46 660 в понедельник в 6:42 ET, отдав часть недельного роста на 2,5%. Декабрь может стать худшим для биткоина с 2013 года.",
 "Провал препарата для профилактики инсульта бьёт по акциям биофармы. Bristol-Myers Squibb и Johnson & Johnson падают в предрыночной торговле.",
 "Президент ФРБ Сент-Луиса Мусалем ожидает «ещё несколько» повышений ставки, чтобы сдержать инфляцию. Он выступил в понедельник в интервью CNBC и говорил «ястребиным» тоном.",
@@ -1544,7 +1543,8 @@
 "Президент ФРБ Нью-Йорка Уильямс ожидает, что инфляция продолжит снижаться, но, по его мнению, ФРС нужно продолжать повышать ставку. Он ссылается на влияние ИИ.",
 "SEC выдала WisdomTree письмо о непринятии мер (no-action letter), первое в своём роде. Фонд по закону 1940 года сможет выпускать доли в обычной и токенизированной форме, конвертируемые один к одному. ",
 "Акции Anthropic обновили максимум после 15-летней аренды дата-центра в Сиднее на $1,9 млрд. Рост поддержали прогнозы Уолл-стрит и растущий спрос на вычислительные мощности для ИИ.",
-"Акции American Express снижаются и опустились до минимума за 52 недели. Причина в заголовке не указана."
+"Акции American Express снижаются и опустились до минимума за 52 недели. Причина в заголовке не указана.",
+"Nasdaq-100 сформировал «крест смерти»: короткая скользящая средняя опустилась ниже длинной. Это первый такой сигнал с апреля 2025 года, на фоне усиления распродажи на рынке."
 ],
 "premarket_slot": "2026-12-15"
 }
