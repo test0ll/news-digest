@@ -1,13 +1,5 @@
 {
 "seen": [
-"https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483?mod=mw_rss_topstories",
-"https://www.investing.com/news/stock-market-news/crossamerica-partners-stock-falls-after-24-distribution-cut-5077665",
-"https://www.investing.com/news/economy-news/brazils-central-bank-holds-rates-steady-at-1375-93CH-5077703",
-"https://www.investing.com/news/economy-news/here-is-how-the-latest-rate-hike-will-impact-your-money-5077658",
-"https://www.investing.com/news/stock-market-news/why-is-mbx-biosciences-stock-sliding-in-afterhours-trading-today-93CH-5077713",
-"https://www.investing.com/news/economy-news/us-defense-bill-sets-record-spending-drops-israel-and-pentagon-rename-plans-93CH-5077720",
-"https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-"https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737",
 "https://www.investing.com/news/stock-market-news/nvidia-shares-rise-after-it-files-its-delayed-quarterly-report-slashes-ceo-huangs-pay-5077739",
 "https://www.rbc.ru/politics/10/12/2026/6b19db6c21db9c84ba85ffc3",
 "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
@@ -1499,17 +1491,20 @@
 "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
 "https://www.investing.com/news/stock-market-news/caesarstone-shares-plunge-61-on-report-of-expected-bankruptcy-filing-5088216",
-"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-112-5088293"
+"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-112-5088293",
+"https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-037-5088316",
+"https://www.investing.com/news/stock-market-news/nvidia-has-lost-29-trillion-in-market-value-as-shares-fall-50-from-record-5088315",
+"https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-050-5088320",
+"https://www.investing.com/news/stock-market-news/michigan-sues-meta-over-allegedly-profiting-from-scam-advertisements-5088330",
+"https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-044-5088334",
+"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342",
+"https://www.investing.com/news/stock-market-news/unitedhealth-forecasts-2027-profit-above-estimates-revenue-outlook-falls-short-5088346",
+"https://www.investing.com/news/stock-market-news/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-5088386"
 ],
-"last_run": 1797370052,
+"last_run": 1797371422,
 "prices_slot": "2026-12-15-19",
 "feeds_version": 3,
 "recent": [
-"Акции Rocket Lab растут после контракта на $591 млн с Viasat на поставку спутниковых платформ (satellite bus).",
-"Bitmine Immersion Technologies за неделю купила 7578 ETH, её запасы выросли до 6,1 млн монет, это около 4,99% предложения Ethereum. Компания почти достигла цели «накопить 5%». Более 5,2 млн ETH размещ",
-"Верховный суд США отказался рассматривать дело о запрете на импорт Apple Watch.",
-"Помощник Белого дома заявил, что в отношении губернатора ФРС Кук нет уголовного расследования Минюста США.",
-"Владелец крупного кошелька биткоина перевёл $186 млн после шести лет бездействия. Это совпадает с ростом активности спящих кошельков на фоне опасений из-за ИИ и квантовых вычислений.",
 "Oracle публикует отчётность после закрытия торгов в США. Инвесторы нервничают из-за роста капитальных затрат на фоне непростых условий.",
 "Акционеры Trump Media одобрили слияние с компанией в сфере термоядерной энергетики, сообщают источники.",
 "Группа из четырёх сенаторов от обеих партий требует немедленно прекратить часть экспортных лицензий, по которым Nvidia продаёт ИИ-чипы и серверные системы в Китай и Юго-Восточную Азию.",
@@ -1544,7 +1539,12 @@
 "Nasdaq-100 сформировал «крест смерти»: короткая скользящая средняя опустилась ниже длинной. Это первый такой сигнал с апреля 2025 года, на фоне усиления распродажи на рынке.",
 "Micron Technology готовится к отчётности на фоне новых споров о рынке чипов памяти и опасений спада. Morgan Stanley сохраняет позитивный взгляд на акции, хотя настроения на Уолл-стрит ухудшились.",
 "Еженедельная аудитория Microsoft Copilot достигла 80 млн пользователей. За год она выросла более чем вдвое.",
-"Dow Jones и Nasdaq Composite с начала 2026 года ушли в минус: продавцы взяли контроль над рынком акций. Стратег Interactive Brokers Стив Сосник называет текущее состояние «нисходящим трендом»."
+"Dow Jones и Nasdaq Composite с начала 2026 года ушли в минус: продавцы взяли контроль над рынком акций. Стратег Interactive Brokers Стив Сосник называет текущее состояние «нисходящим трендом».",
+"Nvidia потеряла $2,9 трлн рыночной капитализации: акции упали на 50% от рекордного уровня.",
+"Штат Мичиган подал иск против Meta. Компанию обвиняют в получении прибыли от рекламы мошеннических объявлений.",
+"Американские акции закрылись в минусе: индекс Dow Jones Industrial Average снизился на 1,62%.",
+"UnitedHealth прогнозирует прибыль на 2027 год выше ожиданий аналитиков, но прогноз выручки оказался ниже ожиданий.",
+"Nvidia предоставила Oracle финансирование на $15,7 млрд для закупки оборудования, сообщает Semafor."
 ],
 "premarket_slot": "2026-12-15"
 }
