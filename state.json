@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/rbcfreenews/6b1933bcd9024be90fceca4f",
-"https://www.rbc.ru/quote/09/12/2026/6b1922628de550051684e6e4",
 "https://www.rbc.ru/politics/09/12/2026/6b192ef6664d827ec37d8f9f",
 "https://www.rbc.ru/politics/09/12/2026/6b192e0364af1f7ec35cf7b7",
 "https://www.rbc.ru/rbcfreenews/6b191ff08de550051684e6b7",
@@ -1499,13 +1497,14 @@
 "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
 "https://www.investing.com/news/stock-market-news/why-is-apa-stock-sliding-today-93CH-5086372",
 "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
-"https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359"
+"https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
+"https://www.investing.com/news/economy-news/trump-signs-interim-trade-deals-with-india-and-vietnam-at-g20-summit-5086398",
+"https://www.investing.com/news/stock-market-news/exclusivenvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-5086400"
 ],
-"last_run": 1797311521,
+"last_run": 1797311934,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"Anthropic войдёт в состав индекса Nasdaq 100 21 декабря. Подробностей в новости нет.",
 "Биткоин-ETF в США за неделю привлекли $571 млн и прервали шестинедельный отток. Всего спотовые крипто-ETF получили около $493,3 млн; из 15 категорий приток был только у биткоин- и Hyperliquid-фондов.",
 "PepsiCo рассматривает вопрос о преемнике гендиректора и стратегическую перестройку компании на фоне отставания акций и продаж в США. Сообщение со ссылкой на WSJ.",
 "Война с Ираном усугубляет энергетический кризис. США заявляют, что поставки нефти из Китая перекрыты.",
@@ -1544,7 +1543,8 @@
 "Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока.",
 "Акции Nvidia полностью стёрли рост, вызванный возвращением Дженсена Хуанга на пост главы компании, и опустились ниже уровня до этого.",
 "Биткоин упал до $45 000 в вечерней распродаже в понедельник, это минимум с 6 декабря, и полностью стёр недельный рост. Снижение совпало с падением акций США и принудительным закрытием лонгов с плечом.",
-"Акции Strategy (MSTR) закрылись на $59,05, это минимум закрытия с 8 февраля 2024 года. Strive (ASST) упала до $8,34. Бумаги компаний, связанных с биткоином, за полгода потеряли больше, чем сам биткоин"
+"Акции Strategy (MSTR) закрылись на $59,05, это минимум закрытия с 8 февраля 2024 года. Strive (ASST) упала до $8,34. Бумаги компаний, связанных с биткоином, за полгода потеряли больше, чем сам биткоин",
+"Nvidia приостановила поставки в Китай ИИ-чипов, которые соответствуют экспортным правилам США. Об этом сообщают источники, официального подтверждения пока нет."
 ],
 "premarket_slot": "2026-12-14"
 }
