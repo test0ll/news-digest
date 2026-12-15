@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/society/09/12/2026/6b197cc97983315811c10916",
 "https://www.rbc.ru/quote/09/12/2026/6b1980759546a626fb82ef9c",
 "https://www.rbc.ru/sport/09/12/2026/6b1992b64a4ff29d004101e2",
 "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/why-is-uniqure-stock-gaining-today-93CH-5087866",
 "https://www.investing.com/news/stock-market-news/why-is-state-street-stock-sliding-today-93CH-5087867",
 "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-sliding-nearly-20-today-93CH-5087868",
-"https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide"
+"https://bitcoinmagazine.com/news/bloombergs-mike-mcglone-calls-stock-slide",
+"https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps"
 ],
-"last_run": 1797349638,
+"last_run": 1797350181,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
