@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/return-of-the-black-box-feds-next-dot-plot-could-be-its-last-5076002",
-"https://www.investing.com/news/stock-market-news/londons-ftse-100-edges-up-near-record-territory-ahead-of-fed-5075546",
-"https://www.investing.com/news/stock-market-news/citi-urges-volkswagen-leadership-to-improve-communication-after-new-profit-warning-93CH-5075940",
 "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
 "https://www.rbc.ru/politics/09/12/2026/6b193cbedc23672f97ebd12f",
 "https://www.investing.com/news/stock-market-news/goldman-flags-2-uk-homebuilder-stocks-as-policy-support-sets-stage-for-recovery-5075964",
@@ -1499,9 +1496,12 @@
 "https://ipn.md/ru/autosalubritate-predlagaet-povysit-ezhemesyachnyj-tarif-na-vyvoz-musora-v-kishinyove-do-26-leev-s-cheloveka/",
 "https://mf.gov.md/ro/content/comunicat-privind-rezultatele-subscrierii-din-30112026-14122026",
 "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-"https://point.md/ru/novosti/obschestvo/biznesmen-ob-iasnil-peredachu-70-tysiach-leev-eks-gossekretariu-minsel-khoza-druzheskaia-pomoshch/"
+"https://point.md/ru/novosti/obschestvo/biznesmen-ob-iasnil-peredachu-70-tysiach-leev-eks-gossekretariu-minsel-khoza-druzheskaia-pomoshch/",
+"https://www.investing.com/news/stock-market-news/why-is-puma-stock-sliding-today-93CH-5086722",
+"https://www.investing.com/news/economy-news/oracle-cloud-sales-jump-ppi-ahead-bitcoin-drops--whats-moving-markets-5086781",
+"https://forklog.com/postkvantovye-podpisi-solana-pokazali-18-000-tps"
 ],
-"last_run": 1797325249,
+"last_run": 1797325653,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
