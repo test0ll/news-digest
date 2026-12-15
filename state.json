@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/doe-offers-hawaiian-electric-3b-loan-for-grid-upgrades-93CH-5077097",
-"https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-"https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-"https://www.rbc.ru/politics/09/12/2026/6b199b4a4dd5af00c045c3c3",
-"https://www.rbc.ru/politics/09/12/2026/6b199e7bd03e5c847ba6b1fb",
 "https://www.rbc.ru/politics/09/12/2026/6b199fb97983315811c1097c",
 "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
 "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,9 +1494,14 @@
 "https://decrypt.co/385155/ledger-traces-bitcoin-taproot-key-flaw-to-randomness-bug-affecting-eight-apps",
 "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
 "https://ipn.md/ru/chrezvychajnoe-polozhenie-v-ekonomike-vnov-vvedeno-v-pridnestrovskom-regione/",
-"https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632"
+"https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+"https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-289-5087878",
+"https://www.investing.com/news/stock-market-news/why-is-rocket-lab-stock-surging-today-93CH-5087882",
+"https://www.investing.com/news/stock-market-news/semiconductor-earnings-risk-and-the-key-level-threatening-a-bear-market-93CH-5087883",
+"https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-066-5087884",
+"https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-124-5087885"
 ],
-"last_run": 1797350737,
+"last_run": 1797350877,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
