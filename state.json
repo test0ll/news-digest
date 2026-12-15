@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/acacia-research-stock-rises-on-10m-share-buyback-approval-5076612",
-"https://www.investing.com/news/stock-market-news/why-is-strategy-stock-rallying-today-93CH-5076614",
-"https://www.investing.com/news/stock-market-news/evolution-petroleum-stock-rises-on-10m-buyback-and-new-mexico-farmout-5076619",
-"https://www.investing.com/news/stock-market-news/israels-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party-5076620",
-"https://www.rbc.ru/quote/09/12/2026/6b194bc9d08add21631a7814",
 "https://www.rbc.ru/rbcfreenews/6b194f496a8e64586489b0cf",
 "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
@@ -1499,14 +1494,17 @@
 "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
 "https://point.md/ru/novosti/obschestvo/v-bel-tsakh-moshenniki-vynudili-24-letniuiu-devushku-vziat-kredit-pochti-na-276-tysiach-leev/",
 "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-"https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
+"https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+"https://www.investing.com/news/stock-market-news/pfizer-forecasts-2027-profit-below-expectations-5087120",
+"https://www.investing.com/news/stock-market-news/pfizer-2027-revenue-guidance-misses-consensus-93CH-5087122",
+"https://www.investing.com/news/stock-market-news/dow-inc-looks-undervalued-as-rsi-hits-21-and-analyst-estimates-rise-93CH-5087128",
+"https://www.investing.com/news/stock-market-news/jpmorgan-adds-microsoft-to-focus-list-calls-selloff-concerns-overblown-5087132",
+"https://www.investing.com/news/stock-market-news/why-is-cnh-industrial-stock-rallying-today-93CH-5087166"
 ],
-"last_run": 1797336357,
+"last_run": 1797336514,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"ФРС повысила ключевую ставку и подала «ястребиный» сигнал рынкам. Биткоин не смог закрепиться выше $50 000. Губернатор Уоллер сообщил, что поддерживал повышение на четверть пункта.",
-"Micron публикует квартальную отчётность в четверг на фоне дефицита чипов памяти. Компания может обогнать Nvidia по темпам роста прибыли среди компаний индекса S&P 500 в этом году.",
 "Сэйлор намекнул на очередную покупку биткоина. Strategy в этом квартале выкупила акции STRC более чем на $2 млрд. За неделю до 6 декабря около 92% средств, полученных от продажи обыкновенных акций, уш",
 "За неделю владельцы биткоина перевели с адресов, уязвимых для квантовых вычислений, монеты на $30 млрд. Почти $1 млрд пришлось на адреса, которые спали более десяти лет, по данным Chainalysis.",
 "Трамп заявил, что США могут перейти в «наступление» против Ирана и «ЗАВЕРШИТЬ ВСЁ» — Трамп. Его слова связаны с новым этапом войны, которая идёт десятый месяц, и со спором вокруг оборонного бюджета СШ",
@@ -1544,7 +1542,9 @@
 "Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%.",
 "JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
 "Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе.",
-"Очередь на выход из стейкинга Ethereum во вторник составила 1,45 млн ETH — более чем в четыре раза больше, чем ожидают входа в стейкинг, на фоне распродажи на рынке."
+"Очередь на выход из стейкинга Ethereum во вторник составила 1,45 млн ETH — более чем в четыре раза больше, чем ожидают входа в стейкинг, на фоне распродажи на рынке.",
+"Pfizer прогнозирует прибыль на 2027 год ниже ожиданий аналитиков.",
+"JPMorgan включил Microsoft в список приоритетных акций и считает опасения из-за распродажи чрезмерными."
 ],
 "premarket_slot": "2026-12-14"
 }
