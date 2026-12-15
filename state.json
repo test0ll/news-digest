@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/finances/09/12/2026/6b191815f8175b6f8ce010b5",
-"https://www.investing.com/news/stock-market-news/ai-model-picks-1-etf-and-3-stocks-to-hold-for-the-next-five-years-93CH-5076227",
-"https://www.investing.com/news/stock-market-news/why-is-jjill-stock-plunging-today-93CH-5076228",
-"https://www.investing.com/news/stock-market-news/why-is-chewy-stock-surging-today-93CH-5076232",
-"https://www.investing.com/news/stock-market-news/analyst-sees-semiconductor-juggling-act-as-broadcom-earnings-approach-5076231",
 "https://www.investing.com/news/economy-news/ecb-to-hike-rates-on-december-17-and-again-next-quarter-economists-say-reuters-poll-5076229",
 "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-054-5076319",
 "https://www.investing.com/news/stock-market-news/dianthus-therapeutics-stock-jumps-21-on-positive-mmn-trial-data-5076318",
@@ -1499,13 +1494,17 @@
 "https://www.investing.com/news/stock-market-news/mitsubishi-electric-stock-rises-on-report-of-higher-midterm-targets-93CH-5086895",
 "https://www.investing.com/news/stock-market-news/why-is-partners-group-stock-sliding-today-93CH-5086897",
 "https://point.md/ru/novosti/proisshestviya/troikh-moldavan-osudili-v-litve-za-popytki-ogrableniia-bankomatov/",
-"https://point.md/ru/novosti/v-mire/dzhennifer-lopes-snova-vystupit-v-bukhareste-lichnaia-vstrecha-so-zvezdoi-oboidetsia-v-6000-leev/"
+"https://point.md/ru/novosti/v-mire/dzhennifer-lopes-snova-vystupit-v-bukhareste-lichnaia-vstrecha-so-zvezdoi-oboidetsia-v-6000-leev/",
+"https://www.investing.com/news/stock-market-news/india-stocks-mixed-at-close-of-trade-nifty-50-up-005-5086900",
+"https://www.investing.com/news/stock-market-news/wall-street-split-on-asm-ubs-downgrades-to-neutral-bofa-names-it-a-top-pick-5086904",
+"https://www.investing.com/news/stock-market-news/chinese-executive-shao-resigns-from-lettall-days-after-us-nvidiachip-indictment-5086901",
+"https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+"https://www.investing.com/news/stock-market-news/eu-countries-approve-teslaassisted-driving-across-europe-5086909"
 ],
-"last_run": 1797331451,
+"last_run": 1797331606,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"Неизвестный майнер получил 23,2 BTC (около $1,1 млн), воспользовавшись ошибкой в транзакции другого пользователя. Владелец кошелька с 2015 года отправил монеты на пять адресов с некорректными условиям",
 "Корпус стражей исламской революции Ирана заявил, что на трёх нефтяных танкерах в Ормузском проливе сработали мины и начался пожар. По его словам, инциденты произошли несмотря на сопровождение танкеров",
 "ФРС повысила ключевую ставку и подала «ястребиный» сигнал рынкам. Биткоин не смог закрепиться выше $50 000. Губернатор Уоллер сообщил, что поддерживал повышение на четверть пункта.",
 "Micron публикует квартальную отчётность в четверг на фоне дефицита чипов памяти. Компания может обогнать Nvidia по темпам роста прибыли среди компаний индекса S&P 500 в этом году.",
@@ -1544,7 +1543,8 @@
 "Nvidia приостановила поставки в Китай ИИ-чипов, которые соответствуют экспортным правилам США. Об этом сообщают источники, официального подтверждения пока нет.",
 "Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT.",
 "Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%.",
-"JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша."
+"JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
+"Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе."
 ],
 "premarket_slot": "2026-12-14"
 }
