@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/aussie-dollar-slips-ahead-of-rba-decision-fed-meeting-looms-5072261",
 "https://www.investing.com/news/stock-market-news/acacia-research-stock-rises-on-10m-share-buyback-approval-5076612",
 "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-rallying-today-93CH-5076614",
 "https://www.investing.com/news/stock-market-news/evolution-petroleum-stock-rises-on-10m-buyback-and-new-mexico-farmout-5076619",
@@ -1499,13 +1498,13 @@
 "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
 "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
 "https://point.md/ru/novosti/obschestvo/v-bel-tsakh-moshenniki-vynudili-24-letniuiu-devushku-vziat-kredit-pochti-na-276-tysiach-leev/",
-"https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html"
+"https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+"https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432"
 ],
-"last_run": 1797336079,
+"last_run": 1797336357,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"Корпус стражей исламской революции Ирана заявил, что на трёх нефтяных танкерах в Ормузском проливе сработали мины и начался пожар. По его словам, инциденты произошли несмотря на сопровождение танкеров",
 "ФРС повысила ключевую ставку и подала «ястребиный» сигнал рынкам. Биткоин не смог закрепиться выше $50 000. Губернатор Уоллер сообщил, что поддерживал повышение на четверть пункта.",
 "Micron публикует квартальную отчётность в четверг на фоне дефицита чипов памяти. Компания может обогнать Nvidia по темпам роста прибыли среди компаний индекса S&P 500 в этом году.",
 "Сэйлор намекнул на очередную покупку биткоина. Strategy в этом квартале выкупила акции STRC более чем на $2 млрд. За неделю до 6 декабря около 92% средств, полученных от продажи обыкновенных акций, уш",
@@ -1544,7 +1543,8 @@
 "Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT.",
 "Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%.",
 "JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
-"Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе."
+"Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе.",
+"Очередь на выход из стейкинга Ethereum во вторник составила 1,45 млн ETH — более чем в четыре раза больше, чем ожидают входа в стейкинг, на фоне распродажи на рынке."
 ],
 "premarket_slot": "2026-12-14"
 }
