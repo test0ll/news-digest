@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
 "https://www.rbc.ru/politics/09/12/2026/6b19b476c54438faf04352ec",
 "https://www.investing.com/news/economy-news/bank-of-canada-rate-hike-seen-as-start-of-pause-as-economists-expect-no-further-in-5077218",
 "https://www.investing.com/news/economy-news/mexico-central-bank-warns-of-trade-uncertainty-rising-financialmarket-stress-5077251",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-148-5087992",
 "https://www.investing.com/news/stock-market-news/why-is-zoetis-stock-sliding-today-93CH-5087994",
 "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-"https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu"
+"https://forklog.com/swissquote-provel-tranzaktsiyu-usdc-s-postkvantovoj-podpisyu",
+"https://bitcoinmagazine.com/news/nakamoto-and-utxo-report-explains-bitcoins"
 ],
-"last_run": 1797356029,
+"last_run": 1797356188,
 "prices_slot": "2026-12-15-19",
 "feeds_version": 3,
 "recent": [
