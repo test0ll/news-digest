@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://forklog.com/news/canaan-podklyuchit-storonnih-proizvoditelej-k-vypusku-domashnih-bitkoin-majnerov",
-"https://forklog.com/news/hakery-atakovali-infrastrukturnogo-provajdera-validatorov-solana",
 "https://forklog.com/apechain-vozobnovila-rabotu-posle-vzloma",
 "https://forklog.com/microsoft-prizvala-uzhestochit-regulirovanie-ii",
 "https://forklog.com/tether-namerena-investirovat-v-ethena-labs",
@@ -1499,9 +1497,11 @@
 "https://cryptoslate.com/etherscan-confirms-server-exploitation-as-ethereum-users-await-answers-on-data-exposure/",
 "https://www.investing.com/news/stock-market-news/why-is-inghams-stock-plunging-today-93CH-5086093",
 "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096",
-"https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+"https://www.investing.com/news/economy-news/ai-reality-check-shifts-asia-2027-ipo-spotlight-to-safer-bets-5086105"
 ],
-"last_run": 1797299467,
+"last_run": 1797301043,
 "prices_slot": "2026-12-14-19",
 "feeds_version": 3,
 "recent": [
