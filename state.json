@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.kommersant.ru/doc/9166515",
 "https://www.kommersant.ru/doc/9166518",
 "https://www.kommersant.ru/doc/9166330",
 "https://www.kommersant.ru/doc/9166290",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/economy-news/jefferies-cuts-2027-sp-500-target-as-market-risks-mount-5086496",
 "https://point.md/ru/novosti/obschestvo/vershinin-kto-to-zarabatyvaet-na-zakupkakh-gaza-za-sezon-poriadka-2-mlrd-leev/",
 "https://www.investing.com/news/stock-market-news/apollobacked-brightspeed-files-for-bankruptcy-in-texas-secures-25-bln-loan-93CH-5086507",
-"https://www.investing.com/news/economy-news/analysisforeigners-are-bringing-japans-bonds-in-from-the-cold-5086521"
+"https://www.investing.com/news/economy-news/analysisforeigners-are-bringing-japans-bonds-in-from-the-cold-5086521",
+"https://forklog.com/news/bitkoin-upal-nizhe-44-000-na-fone-ukrepleniya-dollara"
 ],
-"last_run": 1797317942,
+"last_run": 1797318351,
 "prices_slot": "2026-12-15-07",
 "feeds_version": 3,
 "recent": [
-"PepsiCo рассматривает вопрос о преемнике гендиректора и стратегическую перестройку компании на фоне отставания акций и продаж в США. Сообщение со ссылкой на WSJ.",
 "Война с Ираном усугубляет энергетический кризис. США заявляют, что поставки нефти из Китая перекрыты.",
 "Неизвестный майнер получил 23,2 BTC (около $1,1 млн), воспользовавшись ошибкой в транзакции другого пользователя. Владелец кошелька с 2015 года отправил монеты на пять адресов с некорректными условиям",
 "Корпус стражей исламской революции Ирана заявил, что на трёх нефтяных танкерах в Ормузском проливе сработали мины и начался пожар. По его словам, инциденты произошли несмотря на сопровождение танкеров",
@@ -1544,7 +1543,8 @@
 "Биткоин упал до $45 000 в вечерней распродаже в понедельник, это минимум с 6 декабря, и полностью стёр недельный рост. Снижение совпало с падением акций США и принудительным закрытием лонгов с плечом.",
 "Акции Strategy (MSTR) закрылись на $59,05, это минимум закрытия с 8 февраля 2024 года. Strive (ASST) упала до $8,34. Бумаги компаний, связанных с биткоином, за полгода потеряли больше, чем сам биткоин",
 "Nvidia приостановила поставки в Китай ИИ-чипов, которые соответствуют экспортным правилам США. Об этом сообщают источники, официального подтверждения пока нет.",
-"Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT."
+"Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT.",
+"Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%."
 ],
 "premarket_slot": "2026-12-14"
 }
