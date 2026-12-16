@@ -1,12 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing-5078785",
-"https://forklog.com/haker-vzlomal-portal-cardano-organizatsii-intersect",
-"https://cryptoslate.com/coinbase-and-paypal-sign-crypto-quantum-security-pledge-that-leaves-investor-compensation-open/",
-"https://ipn.md/ru/ekskursiya-po-kishinyovu-s-dedom-morozom-turisticheskie-trollejbusy-nachnut-kursirovat-s-12-dekabrya/",
-"https://www.investing.com/news/economy-news/fed-rate-hike-exposes-trumps-dimming-influence-over-us-central-bank-5078852",
-"https://www.investing.com/news/stock-market-news/why-is-sofi-technologies-stock-climbing-today-93CH-5078863",
-"https://www.investing.com/news/stock-market-news/citi-just-promoted-this-chip-stock-to-top-compute-pick-in-2027-5078875",
 "https://www.investing.com/news/economy-news/chinese-leaders-pledge-to-maintain-proper-levels-of-fiscal-deficit-and-spending-in-agendasetting-meeting-5078708",
 "https://www.investing.com/news/stock-market-news/why-is-target-stock-sliding-today-93CH-5078901",
 "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,13 +1492,19 @@
 "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
 "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
 "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-"https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+"https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
+"https://www.investing.com/news/stock-market-news/tesla-applies-for-driverless-testing-permit-in-california-5090531",
+"https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-101-5090534",
+"https://www.investing.com/news/stock-market-news/vanta-cuts-16-of-staff-after-hitting-400-million-in-annual-recurring-revenue-5090538",
+"https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-043-5090539",
+"https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-056-5090540",
+"https://www.investing.com/news/stock-market-news/exclusivegoogle-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement-5090532",
+"https://www.investing.com/news/stock-market-news/tesla-seeks-driverless-vehicle-testing-permit-in-california-bloomberg-news-reports-5090548"
 ],
-"last_run": 1797437276,
+"last_run": 1797437459,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"Pfizer прогнозирует прибыль на 2027 год ниже ожиданий аналитиков.",
 "JPMorgan включил Microsoft в список приоритетных акций и считает опасения из-за распродажи чрезмерными.",
 "Индекс цен производителей в США в ноябре снизился из-за подешевевшей нефти, но инфляция не замедляется: давление на цены сохраняется.",
 "Акции SEACOR Marine выросли после предложения Britoil купить компанию за $502 млн наличными.",
@@ -1544,7 +1543,8 @@
 "Биткоин упал до $43 359,64 и опустился ниже вторничного минимума $43 628,88. Спотовые биткоин-ETF в США во вторник потеряли $250,8 млн — четвёртый день оттока подряд.",
 "Apple объявила о сделке с Micron на $8,5 млрд на поставки памяти. Micron будет выпускать специализированную память для сотовых модемов Apple на своём предприятии в Вирджинии.",
 "Губернатор ФРС Мишель Боуман поддержала последнее повышение ставки и не берётся обещать снижение ставок в будущем.",
-"Сообщается о новом расследовании генпрокурора штата Нью-Йорк и о дополнительных внебрачных отношениях главы Nvidia Дженсена Хуанга. Акции компании при этом растут."
+"Сообщается о новом расследовании генпрокурора штата Нью-Йорк и о дополнительных внебрачных отношениях главы Nvidia Дженсена Хуанга. Акции компании при этом растут.",
+"Google выплатит $1 млрд в рамках урегулирования с FTC. Школы смогут отказаться от режима ИИ в поиске."
 ],
 "premarket_slot": "2026-12-16"
 }
