@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://bitcoinmagazine.com/news/bitcoin-price-falls-below-48000",
-"https://www.investing.com/news/stock-market-news/why-is-prokidney-stock-sliding-today-93CH-5079661",
-"https://www.investing.com/news/stock-market-news/humana-rises-as-earnings-outlook-beats-expectations-targets-42-in-2028-5079663",
 "https://www.investing.com/news/stock-market-news/bernstein-cuts-adobe-to-market-perform-after-weak-fy27-guidance-5079664",
 "https://www.investing.com/news/stock-market-news/why-is-humana-stock-climbing-today-93CH-5079676",
 "https://www.investing.com/news/stock-market-news/what-is-inside-the-etf-that-the-fbi-director-bet-big-on-93CH-5079688",
@@ -1499,9 +1496,12 @@
 "https://www.investing.com/news/economy-news/bessent-says-dollar-will-still-be-worlds-reserve-currency-in-25-years-5090857",
 "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
 "https://bitcoinmagazine.com/videos/matt-cole-bitcoins-upgrade-a-buy-the-news-event",
-"https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html"
+"https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+"https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-069-5090986",
+"https://www.investing.com/news/stock-market-news/why-is-millerknoll-stock-plunging-today-93CH-5091017",
+"https://www.investing.com/news/stock-market-news/california-police-nab-more-than-200-million-in-stolen-nvidia-chips-5090985"
 ],
-"last_run": 1797456049,
+"last_run": 1797456445,
 "prices_slot": "2026-12-16-19",
 "feeds_version": 3,
 "recent": [
