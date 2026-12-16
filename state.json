@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://forklog.com/news/izbytochnye-rezervy-tether-sokratilis-na-fone-padeniya-kriptorynka",
-"https://www.investing.com/news/stock-market-news/why-is-at--s-austria-technologie--systemtechnik-stock-rallying-today-93CH-5078451",
-"https://www.investing.com/news/stock-market-news/why-is-experian-stock-sliding-today-93CH-5078466",
-"https://www.investing.com/news/economy-news/nvidia-flags-material-fines-warsh-comments-cpi-ahead--whats-moving-markets-5078473",
-"https://www.investing.com/news/stock-market-news/experian-slips-as-deutsche-bank-downgrades-stock-to-hold-after-20-rally-5078477",
 "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
 "https://www.investing.com/news/stock-market-news/119-76-earnings-beats-have-these-new-aipicked-smallcaps-climbing-already-5078487",
 "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
@@ -1499,14 +1494,17 @@
 "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
 "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
 "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710",
-"https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html"
+"https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+"https://www.investing.com/news/stock-market-news/why-is-advanced-micro-devices-stock-surging-today-93CH-5090189",
+"https://www.investing.com/news/stock-market-news/nn-inc-stock-rises-after-winning-humanoid-robotics-contracts-5090190",
+"https://www.investing.com/news/stock-market-news/trimble-stock-rises-on-22b-transportation-unit-sale-plan-5090191",
+"https://www.investing.com/news/stock-market-news/its-anthropics-stock-market-were-just-living-in-it-5090208",
+"https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000"
 ],
-"last_run": 1797429955,
+"last_run": 1797430122,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT.",
-"Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%.",
 "JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
 "Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе.",
 "Очередь на выход из стейкинга Ethereum во вторник составила 1,45 млн ETH — более чем в четыре раза больше, чем ожидают входа в стейкинг, на фоне распродажи на рынке.",
@@ -1544,7 +1542,9 @@
 "Владельцы переместили 23 100 BTC, остававшихся неподвижными не менее 15 лет, за 30 дней по 14 декабря. Это в 10 раз больше прежнего рекорда (Galaxy Research). Доля предложения, уязвимого перед квантов",
 "Аналитики крупных брокеров Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, поскольку инфляция сохраняется.",
 "Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты.",
-"GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут."
+"GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут.",
+"Акции Trimble растут после плана продажи транспортного подразделения за $2,2 млрд.",
+"Биткоин упал до $43 359,64 и опустился ниже вторничного минимума $43 628,88. Спотовые биткоин-ETF в США во вторник потеряли $250,8 млн — четвёртый день оттока подряд."
 ],
 "premarket_slot": "2026-12-16"
 }
