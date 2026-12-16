@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
-"https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169",
-"https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-013-5078170",
-"https://www.investing.com/news/stock-market-news/china-faces-record-oil-demand-drop-as-iran-war-accelerates-energy-shift-bloomberg-93CH-5078180",
-"https://www.investing.com/news/stock-market-news/samurai-bond-sales-hit-7year-high-in-2026-bloomberg-data-shows-93CH-5078181",
 "https://www.rbc.ru/rbcfreenews/6b1a344cd0747adeabb58b18",
 "https://www.rbc.ru/quote/10/12/2026/6b1a285a9853db36a62b263c",
 "https://www.rbc.ru/rbcfreenews/6b1a373887166a4b4e3e5ad0",
@@ -1499,13 +1494,17 @@
 "https://www.investing.com/news/stock-market-news/jefferies-sets-dec27-nifty-target-at-29500-on-earnings-growth-93CH-5089049",
 "https://www.investing.com/news/stock-market-news/why-is-hsbc--hong-kong-stock-falling-today-93CH-5089053",
 "https://www.investing.com/news/stock-market-news/gerresheimer-shares-rise-5-on-private-equity-takeover-interest-93CH-5089063",
-"https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+"https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+"https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-022-5089067",
+"https://www.investing.com/news/stock-market-news/bofa-names-top-us-engineering--construction-and-industrials-stocks-5089068",
+"https://www.investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076",
+"https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086",
+"https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075"
 ],
-"last_run": 1797405201,
+"last_run": 1797406140,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"Акции Oracle растут после отчётности, которая превзошла ожидания, и новых облачных контрактов с Google и Meta. Они укрепляют доверие инвесторов к ИИ-направлению компании.",
 "Акции Cloudflare выросли на 4% после объявления о сделке по ИИ-инфраструктуре на $8,6 млрд.",
 "Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока.",
 "Акции Nvidia полностью стёрли рост, вызванный возвращением Дженсена Хуанга на пост главы компании, и опустились ниже уровня до этого.",
@@ -1544,7 +1543,8 @@
 "Фьючерсы на американские акции снижаются на фоне опасений повышения ставки ФРС и потерь технологических компаний.",
 "Доллар удерживает позиции, трейдеры готовятся к дальнейшему повышению ставок ФРС.",
 "Goldman Sachs перенёс прогноз повышения ставки ФРС на январь после заявлений президента ФРБ Нью-Йорка Уильямса.",
-"Трамп заявил, что США готовы экспортировать в Китай больше ИИ-чипов, сообщает Xinhua. Прямых слов Трампа в новости нет."
+"Трамп заявил, что США готовы экспортировать в Китай больше ИИ-чипов, сообщает Xinhua. Прямых слов Трампа в новости нет.",
+"STMicroelectronics заключила с Amazon сделку на многомиллиардные доллары на поставки лазерных чипов для ИИ-дата-центров."
 ],
 "premarket_slot": "2026-12-15"
 }
