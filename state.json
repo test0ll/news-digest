@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/rbcfreenews/6b1a0fa8baac49e35968286a",
-"https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html",
-"https://www.investing.com/news/economy-news/eu-institutions-agree-on-legal-framework-for-digital-euro-5078076",
 "https://www.investing.com/news/stock-market-news/why-is-suzhou-ribo-life-science-stock-surging-today-93CH-5078077",
 "https://www.investing.com/news/economy-news/hong-kong-monetary-authority-raises-base-rate-to-450-following-us-fed-hike-5078089",
 "https://www.investing.com/news/stock-market-news/asia-stocks-rise-as-tech-shares-rebound-feds-hawkish-outlook-in-focus-5078099",
@@ -1499,14 +1496,15 @@
 "https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
 "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
 "https://www.investing.com/news/stock-market-news/us-commerce-sec-lutnick-defends-nvidia-chips-enforcement-ahead-of-senate-hearing-5088862",
-"https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html"
+"https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+"https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891",
+"https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
+"https://www.investing.com/news/stock-market-news/trump-says-us-willing-to-export-more-chips-to-china-xinhua-reports-5088905"
 ],
-"last_run": 1797397301,
+"last_run": 1797397730,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"Oracle прогнозирует выручку за третий квартал выше ожиданий аналитиков на фоне спроса на облачные ИИ-сервисы.",
-"Strategy потратила на выкуп привилегированных акций STRC почти в 13 раз больше, чем на покупку биткоинов на прошлой неделе, пока обыкновенные акции продолжают снижаться. По отчёту SEC от 14 декабря, к",
 "Акции Oracle растут после отчётности, которая превзошла ожидания, и новых облачных контрактов с Google и Meta. Они укрепляют доверие инвесторов к ИИ-направлению компании.",
 "Акции Cloudflare выросли на 4% после объявления о сделке по ИИ-инфраструктуре на $8,6 млрд.",
 "Индексы S&P 500 и Nasdaq Composite после очередного падения в понедельник опустились ниже ключевого порогового уровня. Аналитики видят мало признаков скорого отскока.",
@@ -1544,7 +1542,9 @@
 "Nvidia предоставила Oracle финансирование на $15,7 млрд для закупки оборудования, сообщает Semafor.",
 "Трамп заявил, что говорил с лидером Китая Си Цзиньпином о Дженсене Хуанге, главе Nvidia. Подробности в новости не раскрыты.",
 "Фьючерсы на американские акции снижаются на фоне опасений повышения ставки ФРС и потерь технологических компаний.",
-"Доллар удерживает позиции, трейдеры готовятся к дальнейшему повышению ставок ФРС."
+"Доллар удерживает позиции, трейдеры готовятся к дальнейшему повышению ставок ФРС.",
+"Goldman Sachs перенёс прогноз повышения ставки ФРС на январь после заявлений президента ФРБ Нью-Йорка Уильямса.",
+"Трамп заявил, что США готовы экспортировать в Китай больше ИИ-чипов, сообщает Xinhua. Прямых слов Трампа в новости нет."
 ],
 "premarket_slot": "2026-12-15"
 }
