@@ -1,13 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-"https://www.cnbc.com/2026/11/24/trump-accounts-family-contributions-billion.html",
-"https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers",
-"https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
 "https://www.theblock.co/newsletters/the-daily/2026-12-10-cryptoquant-bitcoin-quantum-upgrade-2027-or-longer-83-crypto-firms-post-quantum-security-more-news-453114",
 "https://www.theblock.co/news/regulation/2026-12-09-sec-framework-for-self-custodial-wallets-453156",
 "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
@@ -1499,13 +1491,20 @@
 "https://cryptoslate.com/ethereums-quantum-upgrade-could-undermine-one-of-the-biggest-conveniences-of-crypto-payments/",
 "https://bani.md/romania-inghite-aproape-toata-rapita-moldovei-exporturi-record-de-peste-3-miliarde-de-lei/",
 "https://bani.md/capcana-miliardelor-promise-pensionarilor-lupusor-avertizeaza-reforma-poate-face-mai-mult-rau-decat-bine/",
-"https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+"https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+"https://www.investing.com/news/stock-market-news/citi-raises-procter--gamble-stock-target-to-a-new-streethigh-names-top-pick-93CH-5089822",
+"https://www.investing.com/news/stock-market-news/premarket-movers-caterpillar-ciena-rise-on-analyst-upgrades-worthington-soars-5089824",
+"https://www.investing.com/news/stock-market-news/why-is-tmc-the-metals-company-stock-surging-today-93CH-5089845",
+"https://www.investing.com/news/stock-market-news/ge-vernova-stock-rises-after-doubling-dividend-naming-ceo-as-chair-93CH-5089846",
+"https://www.investing.com/news/stock-market-news/piper-sandler-shakes-up-staples-coverage-upgrades-pg-and-cuts-hershey-pepsico-5089853",
+"https://www.investing.com/news/stock-market-news/why-is-xenon-pharmaceuticals-stock-surging-today-93CH-5089873",
+"https://www.investing.com/news/economy-news/fed-survey-shows-cfos-expect-higher-inflation-in-2027-5089869",
+"https://bani.md/guvernul-da-doua-zile-de-concediu-in-plus-patronii-primesc-o-factura-de-117-miliarde-de-lei/"
 ],
-"last_run": 1797424792,
+"last_run": 1797425231,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"Nvidia приостановила поставки в Китай ИИ-чипов, которые соответствуют экспортным правилам США. Об этом сообщают источники, официального подтверждения пока нет.",
 "Nvidia предлагает Amazon оплатить ИИ-чипы в рассрочку до года, сообщает FT.",
 "Биткоин опустился ниже $44 000 на фоне укрепления доллара. За сутки он подешевел более чем на 6%.",
 "JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
@@ -1544,7 +1543,8 @@
 "Японская Metaplanet перевела на Coinbase Prime 8410 BTC (около $381 млн). По оценке Kairos Research, на платформе всего около 21 900 BTC, это примерно 52% резервов компании. Продажи пока не подтвержде",
 "Владельцы переместили 23 100 BTC, остававшихся неподвижными не менее 15 лет, за 30 дней по 14 декабря. Это в 10 раз больше прежнего рекорда (Galaxy Research). Доля предложения, уязвимого перед квантов",
 "Аналитики крупных брокеров Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, поскольку инфляция сохраняется.",
-"Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты."
+"Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты.",
+"GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут."
 ],
 "premarket_slot": "2026-12-15"
 }
