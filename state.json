@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://ipn.md/ru/nbm-preduprezhdaet-o-popytkah-moshennichestva-s-ispolzovaniem-imeni-uchrezhdeniya/",
 "https://bani.md/au-castigat-aproape-60-de-milioane-de-lei-in-noiembrie-cat-au-de-platit-freelancerii-la-stat/",
 "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-climbing-today-93CH-5078514",
 "https://www.investing.com/news/stock-market-news/why-income-investors-are-flocking-to-mplx-while-tech-stocks-wobble-5076623",
@@ -1499,13 +1498,13 @@
 "https://bitcoinmagazine.com/markets/bitcoin-price-continues-falling-near-43000",
 "https://www.investing.com/news/economy-news/feds-bowman-says-closely-watching-inflation-for-clues-for-next-rate-move-5090238",
 "https://www.investing.com/news/stock-market-news/these-2-consumer-staples-stocks-are-new-top-picks-at-citi-5090242",
-"https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-surging-today-93CH-5090267"
+"https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-surging-today-93CH-5090267",
+"https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
 ],
-"last_run": 1797431043,
+"last_run": 1797431318,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
-"JPMorgan и Jefferies снизили целевые цены по индексу S&P 500 на 2027 год. Причина: неопределённость из-за ФРС Кевина Уорша.",
 "Страны ЕС одобрили помощь водителю от Tesla в вождении по всей Европе.",
 "Очередь на выход из стейкинга Ethereum во вторник составила 1,45 млн ETH — более чем в четыре раза больше, чем ожидают входа в стейкинг, на фоне распродажи на рынке.",
 "Pfizer прогнозирует прибыль на 2027 год ниже ожиданий аналитиков.",
@@ -1544,7 +1543,8 @@
 "Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты.",
 "GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут.",
 "Акции Trimble растут после плана продажи транспортного подразделения за $2,2 млрд.",
-"Биткоин упал до $43 359,64 и опустился ниже вторничного минимума $43 628,88. Спотовые биткоин-ETF в США во вторник потеряли $250,8 млн — четвёртый день оттока подряд."
+"Биткоин упал до $43 359,64 и опустился ниже вторничного минимума $43 628,88. Спотовые биткоин-ETF в США во вторник потеряли $250,8 млн — четвёртый день оттока подряд.",
+"Apple объявила о сделке с Micron на $8,5 млрд на поставки памяти. Micron будет выпускать специализированную память для сотовых модемов Apple на своём предприятии в Вирджинии."
 ],
 "premarket_slot": "2026-12-16"
 }
