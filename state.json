@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.rbc.ru/rbcfreenews/6b1a344cd0747adeabb58b18",
 "https://www.rbc.ru/quote/10/12/2026/6b1a285a9853db36a62b263c",
 "https://www.rbc.ru/rbcfreenews/6b1a373887166a4b4e3e5ad0",
 "https://www.rbc.ru/rbcfreenews/6b1a3c77d0747adeabb58b38",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/bofa-names-top-us-engineering--construction-and-industrials-stocks-5089068",
 "https://www.investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076",
 "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086",
-"https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075"
+"https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
+"https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html"
 ],
-"last_run": 1797406140,
+"last_run": 1797406668,
 "prices_slot": "2026-12-16-07",
 "feeds_version": 3,
 "recent": [
