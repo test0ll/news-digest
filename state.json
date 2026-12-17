@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-delta-air-lines-stock-rallying-today-93CH-5081920",
 "https://www.investing.com/news/stock-market-news/dell-falls-as-nvidia-changes-ai-server-sales-model-5081934",
 "https://www.investing.com/news/stock-market-news/why-is-airbnb-stock-rallying-today-93CH-5081941",
 "https://www.investing.com/news/stock-market-news/why-is-southwest-airlines-stock-rallying-today-93CH-5081948",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/carnival-corp-darden-restaurants-winnebago-and-more-set-to-report-earnings-friday-93CH-5093304",
 "https://www.investing.com/news/stock-market-news/dell-intel-among-market-cap-stock-movers-on-thursday-93CH-5093312",
 "https://www.investing.com/news/stock-market-news/how-nvidia-ceo-jensen-huang-got-entangled-in-china-chip-and-spy-scandal-5093314",
-"https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+"https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000"
 ],
-"last_run": 1797535042,
+"last_run": 1797535185,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
-"Аналитики крупных брокеров Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, поскольку инфляция сохраняется.",
 "Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты.",
 "GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут.",
 "Акции Trimble растут после плана продажи транспортного подразделения за $2,2 млрд.",
@@ -1544,7 +1543,8 @@
 "S&P Global Ratings присвоило Ethereum оценку «1», минимальный уровень риска по шестибалльной шкале. Solana и Arbitrum получили «2», Base «3». Главными преимуществами названы децентрализованный набор в",
 "Nike в четверг после закрытия торгов отчитается за второй фискальный квартал. Инвесторы ждут доказательств, что компания оптимизирует свой бизнес.",
 "Акции американских банков переживают худшее за десятилетия падение: проблем у сектора становится всё больше.",
-"Акции Nvidia растут после заявления министра торговли США Лютника в защиту ограничений на экспорт чипов в Китай."
+"Акции Nvidia растут после заявления министра торговли США Лютника в защиту ограничений на экспорт чипов в Китай.",
+"Биткоин поднялся выше $46 000, в 13:15 по восточному времени достигнув $46 444,44. Акции Strategy (MSTR) и Strive (ASST) выросли примерно на 10%, индекс S&P 500 — на 2,8% на фоне ралли акций производи"
 ],
 "premarket_slot": "2026-12-17"
 }
