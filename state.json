@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/microsoft-issues-emergency-fix-for-critical-flaw-under-active-attack-5080278",
-"https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
 "https://bitcoinmagazine.com/news/doomberg-says-bitcoin-could-harden",
 "https://bitcoinmagazine.com/videos/mike-flaum-bitcoin-sees-asymmetric-upside-after-quantum-panic",
@@ -1499,9 +1497,11 @@
 "https://www.investing.com/news/stock-market-news/wells-fargo-lists-8-chips-stocks-to-buy-for-2027-5092216",
 "https://www.investing.com/news/stock-market-news/why-is-array-digital-infrastructure-stock-rallying-today-93CH-5092225",
 "https://www.investing.com/news/stock-market-news/exclusiveus-senate-panel-to-seek-testimony-from-nvidia-board-chair-directors-aide-says-5092209",
-"https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+"https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+"https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+"https://bani.md/soferii-pot-verifica-in-evo-incalcarile-surprinse-de-camere-si-plati-taxa-de-drum/"
 ],
-"last_run": 1797508590,
+"last_run": 1797508728,
 "prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
