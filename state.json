@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/asia-stocks-tumble-as-ai-funding-fears-hammer-chipmakers-5080955",
 "https://www.investing.com/news/economy-news/japan-core-inflation-seen-above-boj-price-target-for-third-month-reuters-poll-5080973",
 "https://www.investing.com/news/stock-market-news/50-23-15-ais-energy-picks-stay-steady-while-tech-drags-stocks-lower-5080998",
 "https://www.investing.com/news/stock-market-news/why-is-geely-automobile-stock-rallying-today-93CH-5081008",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/economy-news/cleveland-feds-hammack-flags-rising-risk-of-an-inflationary-mindset-5092686",
 "https://www.investing.com/news/stock-market-news/iren-stock-rises-as-mackenzie-data-center-launches-kubernetes-cluster-5092710",
 "https://www.investing.com/news/stock-market-news/why-is-swatch-stock-rallying-today-93CH-5092712",
-"https://www.investing.com/news/stock-market-news/why-is-watches-of-switzerland-stock-rallying-today-93CH-5092716"
+"https://www.investing.com/news/stock-market-news/why-is-watches-of-switzerland-stock-rallying-today-93CH-5092716",
+"https://bitcoinmagazine.com/news/cleanspark-clsk-sells-7442-bitcoin"
 ],
-"last_run": 1797515152,
+"last_run": 1797515686,
 "prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
-"Nvidia предоставила Oracle финансирование на $15,7 млрд для закупки оборудования, сообщает Semafor.",
 "Трамп заявил, что говорил с лидером Китая Си Цзиньпином о Дженсене Хуанге, главе Nvidia. Подробности в новости не раскрыты.",
 "Фьючерсы на американские акции снижаются на фоне опасений повышения ставки ФРС и потерь технологических компаний.",
 "Доллар удерживает позиции, трейдеры готовятся к дальнейшему повышению ставок ФРС.",
@@ -1544,7 +1543,8 @@
 "General Mills подтвердила годовые прогнозы, но ожидает прибыль в нижней части диапазона из-за высоких издержек.",
 "Годовая инфляция в Молдове в ноябре выросла до 11,52% (+0,75 п.п. за месяц). Это выше верхней границы целевого диапазона и прогноза НБМ. Базовая ставка сохранена на уровне 11%.",
 "Глава ФРБ Кливленда Бет Хаммак заявила, что ФРС нужны «ЕЩЁ НЕСКОЛЬКО» повышений ставки. — Хаммак",
-"Wells Fargo снизила целевую цену акций Micron на 39% перед отчётом компании. Подробности в новости не раскрыты."
+"Wells Fargo снизила целевую цену акций Micron на 39% перед отчётом компании. Подробности в новости не раскрыты.",
+"CleanSpark (CLSK) с 30 сентября продала около 7 442 BTC примерно за $372 млн, чтобы финансировать развитие дата-центров в Техасе. На 15 декабря у компании осталось 7 543 BTC, большая часть защищена оп"
 ],
 "premarket_slot": "2026-12-16"
 }
