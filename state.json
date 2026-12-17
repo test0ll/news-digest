@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/youtubes-audiobook-launch-heats-up-the-race-for-multibilliondollar-market-5079965",
-"https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-013-5079967",
 "https://www.investing.com/news/stock-market-news/nvidia-filing-calms-investor-fears-over-restatement-but-worries-linger-5079962",
 "https://www.investing.com/news/stock-market-news/mizuhos-americas-top-picks-10-stocks-to-watch-across-key-sectors-5079966",
 "https://www.investing.com/news/stock-market-news/harleydavidsons-electric-dream-hits-bankruptcy-court-what-is-worth-saving-5079972",
@@ -1499,13 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/why-is-tsmc-stock-surging-today-93CH-5091746",
 "https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-293-5091749",
 "https://www.theblock.co/news/defi/2026-12-17-solana-anatoly-yakovenko-q1-post-quantum-finality-pretty-easy-455887",
-"https://bani.md/fiscul-a-dat-amenzi-de-peste-821-de-mii-de-lei-pentru-afaceri-ilegale-490-de-cazuri-sanctionate-intr-o-luna/"
+"https://bani.md/fiscul-a-dat-amenzi-de-peste-821-de-mii-de-lei-pentru-afaceri-ilegale-490-de-cazuri-sanctionate-intr-o-luna/",
+"https://www.investing.com/news/stock-market-news/drahis-optimum-communications-files-for-bankruptcy-5091763",
+"https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426"
 ],
-"last_run": 1797492205,
+"last_run": 1797492375,
 "prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
-"Акции Disc Medicine растут: препарат bitopertin достиг основных конечных точек в испытании фазы 3.",
 "Президент ФРБ Нью-Йорка Уильямс ожидает, что инфляция продолжит снижаться, но, по его мнению, ФРС нужно продолжать повышать ставку. Он ссылается на влияние ИИ.",
 "SEC выдала WisdomTree письмо о непринятии мер (no-action letter), первое в своём роде. Фонд по закону 1940 года сможет выпускать доли в обычной и токенизированной форме, конвертируемые один к одному. ",
 "Акции Anthropic обновили максимум после 15-летней аренды дата-центра в Сиднее на $1,9 млрд. Рост поддержали прогнозы Уолл-стрит и растущий спрос на вычислительные мощности для ИИ.",
@@ -1544,7 +1543,8 @@
 "Чистый отток из спотовых биткоин-ETF фондов BlackRock и Fidelity составил $719 млн за четыре сессии по 15 декабря. От трёхдневного отскока в $809 млн осталось лишь $26,9 млн.",
 "Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3.",
 "Доля предложения биткоина, уязвимая перед квантовыми вычислениями, сократилась на 919 000 BTC по данным CryptoQuant. Исследование ИИ описало теоретический, но практически нереализуемый способ взломать",
-"Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg."
+"Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg.",
+"Optimum Communications Патрика Драи подала заявление о банкротстве."
 ],
 "premarket_slot": "2026-12-16"
 }
