@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-magnum-ice-cream-stock-surging-today-93CH-5081494",
-"https://www.investing.com/news/stock-market-news/can-the-us-stock-market-withstand-another-two-fed-rate-hikes-ubs-weighs-in-5081504",
 "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520",
 "https://www.cnbc.com/2026/12/11/treasury-yields-bonds-fed.html",
 "https://bani.md/paradoxul-agriculturii-moldovenesti-exporturi-de-doua-miliarde-de-euro-dar-vindem-seminte-in-loc-de-ulei/",
@@ -1499,14 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-212-5093140",
 "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
 "https://bitcoinmagazine.com/news/ecb-raises-rates-and-bank-of-england",
-"https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688"
+"https://www.theblock.co/newsletters/tokenization-briefing/2026-12-17-bitcoin-fell-32-tokenized-assets-grew-65-455688",
+"https://forklog.com/ethereum-poluchil-luchshuyu-otsenku-v-analize-riskov-ot-s-amp-p",
+"https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
 ],
-"last_run": 1797526897,
+"last_run": 1797527050,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
-"STMicroelectronics заключила с Amazon сделку на многомиллиардные доллары на поставки лазерных чипов для ИИ-дата-центров.",
-"Суд ЕС встал на сторону Nvidia в антимонопольном споре о сделке с Run:ai.",
 "Японская Metaplanet перевела на Coinbase Prime 8410 BTC (около $381 млн). По оценке Kairos Research, на платформе всего около 21 900 BTC, это примерно 52% резервов компании. Продажи пока не подтвержде",
 "Владельцы переместили 23 100 BTC, остававшихся неподвижными не менее 15 лет, за 30 дней по 14 декабря. Это в 10 раз больше прежнего рекорда (Galaxy Research). Доля предложения, уязвимого перед квантов",
 "Аналитики крупных брокеров Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, поскольку инфляция сохраняется.",
@@ -1544,7 +1542,9 @@
 "Президент ФРБ Чикаго Гулсби предупредил, что ИИ создаёт «опасную» угрозу инфляции. Он отметил, что рост цен из-за энергоносителей и пошлин начинает замедляться.",
 "Первичные заявки на пособие по безработице в США за неделю снизились на 14 000 до 181 000. Начала строительства жилья в ноябре упали на 7,1%, индекс ФРБ Филадельфии снизился до 2,3. Биткоин превысил $",
 "Нефть подорожала на 3% после атак на танкеры в Персидском заливе и Ормузском проливе. За последние сутки атакованы не менее пяти судов, сообщают агентства морской безопасности.",
-"Конгресс США принял двухпартийный законопроект «Connected Vehicle Security Act of 2026», который запрещает китайские автомобили на территории страны. Документ направлен Трампу."
+"Конгресс США принял двухпартийный законопроект «Connected Vehicle Security Act of 2026», который запрещает китайские автомобили на территории страны. Документ направлен Трампу.",
+"S&P Global Ratings присвоило Ethereum оценку «1», минимальный уровень риска по шестибалльной шкале. Solana и Arbitrum получили «2», Base «3». Главными преимуществами названы децентрализованный набор в",
+"Nike в четверг после закрытия торгов отчитается за второй фискальный квартал. Инвесторы ждут доказательств, что компания оптимизирует свой бизнес."
 ],
 "premarket_slot": "2026-12-17"
 }
