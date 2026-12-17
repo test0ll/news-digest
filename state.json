@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-iren-stock-sliding-today-93CH-5082305",
 "https://www.investing.com/news/stock-market-news/why-is-stitch-fix-stock-surging-today-93CH-5082306",
 "https://www.investing.com/news/stock-market-news/why-is-exxonmobil-stock-sliding-today-93CH-5082308",
 "https://www.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-5082310",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/economy-news/trading-day-nvidia-supercharges-wall-street-surge-5093771",
 "https://www.investing.com/news/stock-market-news/spinnova-delays-us-ipo-and-nasdaq-dual-listing-to-early-2027-432SI-5093732",
 "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-"https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/"
+"https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
+"https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
 ],
-"last_run": 1797547340,
+"last_run": 1797547613,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
-"Apple объявила о сделке с Micron на $8,5 млрд на поставки памяти. Micron будет выпускать специализированную память для сотовых модемов Apple на своём предприятии в Вирджинии.",
 "Губернатор ФРС Мишель Боуман поддержала последнее повышение ставки и не берётся обещать снижение ставок в будущем.",
 "Сообщается о новом расследовании генпрокурора штата Нью-Йорк и о дополнительных внебрачных отношениях главы Nvidia Дженсена Хуанга. Акции компании при этом растут.",
 "Google выплатит $1 млрд в рамках урегулирования с FTC. Школы смогут отказаться от режима ИИ в поиске.",
@@ -1544,7 +1543,8 @@
 "Трамп заявил, что «ПОКА РАЗОЧАРОВАН» председателем ФРС Уоршем. По его словам, снижение ставок может помочь погасить долг. — Трамп",
 "Micron отчиталась о квартале лучше ожиданий: выручка выросла более чем в четыре раза на фоне спроса на ИИ и роста цен на память.",
 "Nike отчиталась за второй фискальный квартал с выручкой ниже оценок аналитиков. Слабость в Китае тормозит восстановление компании.",
-"Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США."
+"Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США.",
+"Block, компания Джека Дорси, выплатит почти $1 млрд из-за провалов контроля против отмывания денег в Cash App. Прокуроры заявляют, что компания намеренно ослабила такие проверки, и через приложение го"
 ],
 "premarket_slot": "2026-12-17"
 }
