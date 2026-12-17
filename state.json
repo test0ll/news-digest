@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/eu-proposes-ban-on-crypto-exchangekucoin-in-russia-sanctions-package-document-shows-5080054",
 "https://www.investing.com/news/stock-market-news/why-is-symbotic-stock-sliding-today-93CH-5080058",
 "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
 "https://cryptoslate.com/coinbase-plans-to-cut-quantum-risk-for-85-of-the-crypto-it-stores-by-februarys-end/",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/evn-shares-drop-after-profit-forecast-signals-decline-ahead-93CH-5091911",
 "https://www.investing.com/news/stock-market-news/swiss-watch-stocks-rise-as-november-exports-jump-16-on-us-demand-5091914",
 "https://www.investing.com/news/economy-news/renewed-ai-optimism-boosts-stocks-micron-to-report--whats-moving-markets-5091915",
-"https://newsmaker.md/ru/poetomu-ya-zdes-i-siju-v-parlamente-voronin-pojalovalsya-na-schet-za-otoplenie-v-razmere-11-tys-leev"
+"https://newsmaker.md/ru/poetomu-ya-zdes-i-siju-v-parlamente-voronin-pojalovalsya-na-schet-za-otoplenie-v-razmere-11-tys-leev",
+"https://cryptoslate.com/coinbase-brings-blackrocks-stock-gold-and-treasury-etfs-to-a-market-that-never-closes/"
 ],
-"last_run": 1797499749,
+"last_run": 1797499912,
 "prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
-"Акции Anthropic обновили максимум после 15-летней аренды дата-центра в Сиднее на $1,9 млрд. Рост поддержали прогнозы Уолл-стрит и растущий спрос на вычислительные мощности для ИИ.",
 "Акции American Express снижаются и опустились до минимума за 52 недели. Причина в заголовке не указана.",
 "Nasdaq-100 сформировал «крест смерти»: короткая скользящая средняя опустилась ниже длинной. Это первый такой сигнал с апреля 2025 года, на фоне усиления распродажи на рынке.",
 "Micron Technology готовится к отчётности на фоне новых споров о рынке чипов памяти и опасений спада. Morgan Stanley сохраняет позитивный взгляд на акции, хотя настроения на Уолл-стрит ухудшились.",
@@ -1544,7 +1543,8 @@
 "Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg.",
 "Optimum Communications Патрика Драи подала заявление о банкротстве.",
 "Imperial Brands отклонила предложение о поглощении стоимостью $36,74 млрд от Altria и Japan Tobacco.",
-"Аналитик BTIG Кринский считает, что дно S&P 500 ещё не достигнуто, и ожидает дальнейшего снижения индекса до 6 600 пунктов."
+"Аналитик BTIG Кринский считает, что дно S&P 500 ещё не достигнуто, и ожидает дальнейшего снижения индекса до 6 600 пунктов.",
+"Coinbase запускает токены Base, которые дают инвесторам вне США круглосуточный доступ к ETF BlackRock на акции, казначейские облигации и золото."
 ],
 "premarket_slot": "2026-12-16"
 }
