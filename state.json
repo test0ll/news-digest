@@ -1,14 +1,5 @@
 {
 "seen": [
-"https://forklog.com/upbit-perevela-bitkoiny-v-novye-holodnye-koshelki-na-fone-kvantovyh-riskov",
-"https://www.investing.com/news/stock-market-news/cintas-options-signal-48-move-ahead-of-dec-17-earnings-93CH-5079852",
-"https://www.investing.com/news/stock-market-news/coty-downgraded-to-sell-at-goldman-as-riskreward-skews-negative-5079854",
-"https://www.investing.com/news/stock-market-news/general-mills-options-signal-4-move-ahead-of-dec-17-earnings-93CH-5079866",
-"https://www.investing.com/news/stock-market-news/nike-options-signal-81-stock-move-around-dec-17-earnings-93CH-5079870",
-"https://www.investing.com/news/stock-market-news/turkey-stocks-higher-at-close-of-trade-bist-100-up-025-5079873",
-"https://www.investing.com/news/stock-market-news/carmax-options-signal-11-move-around-dec-17-earnings-93CH-5079876",
-"https://www.investing.com/news/stock-market-news/accenture-options-signal-81-move-ahead-of-dec-17-earnings-93CH-5079880",
-"https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
 "https://www.cnbc.com/investingclub/2026/12/10/our-top-and-bottom-stocks-over-what-has-been-a-stunningly-wild-month-in-the-market.html",
 "https://point.md/ru/novosti/politika/parlament-otkazalsia-otmenit-povyshenie-zarplat-deputatov-prezidenta-i-prem-era/",
 "https://www.investing.com/news/stock-market-news/caterpillar-and-coeur-dalene-among-market-cap-stock-movers-on-thursday-93CH-5079886",
@@ -1499,14 +1490,21 @@
 "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
 "https://www.investing.com/news/stock-market-news/ssc-miami-international-kbr-rise-on-sp-midcap-400-and-smallcap-600-changes-5091260",
 "https://cryptoslate.com/wisdomtree-sees-tokenization-helping-us-etfs-reach-50-trillion-but-liquidity-remains-a-major-hurdle/",
-"https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html"
+"https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+"https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+"https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864",
+"https://www.investing.com/news/stock-market-news/anthropic-in-talks-to-buy-17-bln-nvidia-chips-bloomberg-5091645",
+"https://www.investing.com/news/stock-market-news/spacex-eases-musk-lockup-restrictions-so-he-can-fund-child-trump-accounts-5091600",
+"https://www.investing.com/news/stock-market-news/why-is-ihi-stock-sliding-today-93CH-5091656",
+"https://www.investing.com/news/stock-market-news/cantor-fitzgerald-defends-nvidia-trades-ahead-of-lutnick-hearingin-us-senate-5091457",
+"https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-003-5091658",
+"https://www.investing.com/news/stock-market-news/why-is-nidec-stock-surging-today-93CH-5091669",
+"https://point.md/ru/novosti/politika/stoianoglo-predlozhit-pravitel-stvu-vozobnovit-peregovory-s-rossiei-o-postavkakh-gaza/"
 ],
-"last_run": 1797466963,
-"prices_slot": "2026-12-16-19",
+"last_run": 1797487035,
+"prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
-"Глава отдела по работе с инвесторами Strategy (MSTR) признал, что с февраля по май компания избыточно выпустила привилегированные акции STRC, продав их на $5–6 млрд. Объём выкупа этих бумаг превысил $",
-"Акции Disc Medicine растут: препарат bitopertin достиг основных конечных точек в испытании фазы 3.",
 "Акции Disc Medicine растут: препарат bitopertin достиг основных конечных точек в испытании фазы 3.",
 "Президент ФРБ Нью-Йорка Уильямс ожидает, что инфляция продолжит снижаться, но, по его мнению, ФРС нужно продолжать повышать ставку. Он ссылается на влияние ИИ.",
 "SEC выдала WisdomTree письмо о непринятии мер (no-action letter), первое в своём роде. Фонд по закону 1940 года сможет выпускать доли в обычной и токенизированной форме, конвертируемые один к одному. ",
@@ -1544,7 +1542,9 @@
 "S&P 500 с начала декабря снизился примерно на 5%. Если тенденция сохранится, индекс впервые с 1941 года закроет каждый из последних четырёх месяцев года в минусе.",
 "Акции Uber показали рекордную серию падений. Несколько аналитиков за последние дни понизили рейтинг компании на фоне давления со стороны робotaxi-сервисов Waymo и Tesla.",
 "Чистый отток из спотовых биткоин-ETF фондов BlackRock и Fidelity составил $719 млн за четыре сессии по 15 декабря. От трёхдневного отскока в $809 млн осталось лишь $26,9 млн.",
-"Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3."
+"Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3.",
+"Доля предложения биткоина, уязвимая перед квантовыми вычислениями, сократилась на 919 000 BTC по данным CryptoQuant. Исследование ИИ описало теоретический, но практически нереализуемый способ взломать",
+"Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg."
 ],
 "premarket_slot": "2026-12-16"
 }
