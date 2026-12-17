@@ -1,11 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-outfront-media-stock-sliding-today-93CH-5081625",
-"https://www.investing.com/news/stock-market-news/why-is-dover-stock-sliding-today-93CH-5081626",
-"https://www.investing.com/news/stock-market-news/why-is-illinois-tool-works-stock-gaining-today-93CH-5081627",
-"https://www.investing.com/news/stock-market-news/why-is-axis-capital-stock-gaining-today-93CH-5081629",
-"https://www.investing.com/news/stock-market-news/why-is-affirm-stock-climbing-today-93CH-5081639",
-"https://www.investing.com/news/stock-market-news/why-is-stubhub-stock-gaining-today-93CH-5081643",
 "https://www.investing.com/news/economy-news/global-equity-funds-see-renewed-outflows-on-ai-concerns-fed-rate-hike-bets-5081631",
 "https://www.investing.com/news/stock-market-news/why-is-duolingo-stock-rallying-today-93CH-5081648",
 "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
@@ -1499,14 +1493,18 @@
 "https://www.investing.com/news/economy-news/analysishousing-slump-compounds-chemical-makers-woes-as-wardriven-costs-squeeze-profits-5093173",
 "https://decrypt.co/385301/kraken-parent-xpo-buy-into-private-companies-before-ipo",
 "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-"https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/crypto-advocacy-groups-seek-to-depoliticize-industry-after-us-midterms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/economy-news/analysisus-bank-stocks-endure-worst-rout-in-decades-as-pitfalls-multiply-5093191",
+"https://www.investing.com/news/economy-news/brazils-galipolo-welcomes-fiscal-package-but-warns-of-structural-challenges-5093196",
+"https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-088-5093202",
+"https://www.investing.com/news/stock-market-news/stifels-top-lifestyle-brand-stocks-to-watch-in-2027-5093211",
+"https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
+"https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197"
 ],
-"last_run": 1797528120,
+"last_run": 1797528542,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
-"Японская Metaplanet перевела на Coinbase Prime 8410 BTC (около $381 млн). По оценке Kairos Research, на платформе всего около 21 900 BTC, это примерно 52% резервов компании. Продажи пока не подтвержде",
-"Владельцы переместили 23 100 BTC, остававшихся неподвижными не менее 15 лет, за 30 дней по 14 декабря. Это в 10 раз больше прежнего рекорда (Galaxy Research). Доля предложения, уязвимого перед квантов",
 "Аналитики крупных брокеров Уолл-стрит ожидают, что ФРС повысит ставку в 2027 году, поскольку инфляция сохраняется.",
 "Глава Nvidia Дженсен Хуанг оказался вовлечён в скандал вокруг поставок чипов в Китай и шпионажа. Подробности в новости не раскрыты.",
 "GE Vernova удвоила дивиденд и назначила гендиректора председателем совета директоров. Акции компании растут.",
@@ -1544,7 +1542,9 @@
 "Нефть подорожала на 3% после атак на танкеры в Персидском заливе и Ормузском проливе. За последние сутки атакованы не менее пяти судов, сообщают агентства морской безопасности.",
 "Конгресс США принял двухпартийный законопроект «Connected Vehicle Security Act of 2026», который запрещает китайские автомобили на территории страны. Документ направлен Трампу.",
 "S&P Global Ratings присвоило Ethereum оценку «1», минимальный уровень риска по шестибалльной шкале. Solana и Arbitrum получили «2», Base «3». Главными преимуществами названы децентрализованный набор в",
-"Nike в четверг после закрытия торгов отчитается за второй фискальный квартал. Инвесторы ждут доказательств, что компания оптимизирует свой бизнес."
+"Nike в четверг после закрытия торгов отчитается за второй фискальный квартал. Инвесторы ждут доказательств, что компания оптимизирует свой бизнес.",
+"Акции американских банков переживают худшее за десятилетия падение: проблем у сектора становится всё больше.",
+"Акции Nvidia растут после заявления министра торговли США Лютника в защиту ограничений на экспорт чипов в Китай."
 ],
 "premarket_slot": "2026-12-17"
 }
