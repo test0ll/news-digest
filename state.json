@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-"https://www.investing.com/news/economy-news/investors-seek-balm-in-tech-earnings-after-rocky-week-5081456",
-"https://ipn.md/ru/predostavlenie-informaczii-o-kreditah-stanet-obyazatelnym-dlya-bolshego-chisla-uchrezhdenij/",
 "https://cryptoslate.com/binances-european-withdrawal-exposes-an-unintended-consequence-of-mica/",
 "https://www.investing.com/news/stock-market-news/sunrise-shares-fall-after-citi-downgrade-93CH-5081463",
 "https://www.investing.com/news/stock-market-news/india-stocks-higher-at-close-of-trade-nifty-50-up-087-5081467",
@@ -1499,9 +1496,12 @@
 "https://www.investing.com/news/stock-market-news/ondas-stock-rises-as-cyberhawk-wins-faa-waiver-for-4-drones-per-pilot-5093118",
 "https://www.investing.com/news/stock-market-news/spx-technologies-stock-rises-after-61m-aries-industries-acquisition-5093125",
 "https://www.investing.com/news/stock-market-news/webull-stock-rises-after-adding-realtime-x-posts-to-platform-5093128",
-"https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943"
+"https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+"https://decrypt.co/385298/ethereum-foundation-much-more-devastating-attack-cryptography-bitcoin",
+"https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+"https://cryptoslate.com/drifts-comeback-fails-as-victims-of-its-285-million-hack-face-one-cent-on-the-dollar/"
 ],
-"last_run": 1797524968,
+"last_run": 1797525128,
 "prices_slot": "2026-12-17-07",
 "feeds_version": 3,
 "recent": [
