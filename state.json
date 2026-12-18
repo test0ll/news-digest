@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
-"https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
 "https://point.md/ru/novosti/ekonomika/gosdep-ssha-u-bankov-moldovy-est-den-gi-no-poluchit-kredit-slozhno/",
 "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
 "https://www.investing.com/news/economy-news/iran-war-deepens-energy-crisis-as-us-claims-china-oil-exports-cut-off-5083842",
@@ -1499,13 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/is-microns-postearnings-selloff-justified-or-a-buying-opportunity-93CH-5095096",
 "https://www.investing.com/news/stock-market-news/digi-power-x-stock-rises-on-1716m-ai-compute-contract-5095097",
 "https://www.investing.com/news/stock-market-news/why-is-csg-stock-sliding-today-93CH-5095104",
-"https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish"
+"https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish",
+"https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+"https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-44000-as-micron"
 ],
-"last_run": 1797602476,
+"last_run": 1797602752,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Чистый отток из спотовых биткоин-ETF фондов BlackRock и Fidelity составил $719 млн за четыре сессии по 15 декабря. От трёхдневного отскока в $809 млн осталось лишь $26,9 млн.",
 "Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3.",
 "Доля предложения биткоина, уязвимая перед квантовыми вычислениями, сократилась на 919 000 BTC по данным CryptoQuant. Исследование ИИ описало теоретический, но практически нереализуемый способ взломать",
 "Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg.",
@@ -1544,7 +1543,8 @@
 "Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC.",
 "Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов.",
 "Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал ",
-"Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос"
+"Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос",
+"Биткоин упал ниже $44 000 и достиг $43 773,67 к 8:36 по восточному времени в пятницу, это минимум с вечера среды. Акции Micron упали на 6,7% в премаркете после отчёта, Strategy и Strive снизились боле"
 ],
 "premarket_slot": "2026-12-18"
 }
