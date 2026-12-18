@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
 "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
 "https://point.md/ru/novosti/obschestvo/maiia-sandu-podpisala-ukaz-ob-otstavke-ministra-oborony-anatoliia-nosatogo/",
 "https://ipn.md/ru/prezident-podpisala-ukaz-ob-otstavke-ministra-oborony/",
@@ -1499,9 +1498,10 @@
 "https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/",
 "https://www.investing.com/news/economy-news/congress-overrides-trump-veto-on-epstein-files-bill-5094125",
 "https://www.investing.com/news/economy-news/boj-hikes-interest-rates-by-25-bps-as-expected-in-third-raise-this-year-5094140",
-"https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141"
+"https://www.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5094141",
+"https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053"
 ],
-"last_run": 1797566292,
+"last_run": 1797569094,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
