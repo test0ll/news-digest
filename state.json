@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
-"https://www.investing.com/news/stock-market-news/asia-stocks-bounce-eyes-on-central-banks-and-nvidia-5084159",
 "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-as-wall-st-nurses-weekly-losses-on-ai-rate-jitters-5084169",
 "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
 "https://www.investing.com/news/stock-market-news/why-is-woolworths-stock-sliding-today-93CH-5084186",
@@ -1499,9 +1497,11 @@
 "https://www.investing.com/news/stock-market-news/mizuho-outlines-its-preferred-oil-and-gas-stocks-for-2027-5095305",
 "https://bitcoinmagazine.com/news/block-xyz-charged-with-bank-secrecy",
 "https://www.investing.com/news/stock-market-news/micron-palo-alto-among-market-cap-stock-movers-on-friday-93CH-5095310",
-"https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326"
+"https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-036-5095326",
+"https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+"https://cryptoslate.com/bitcoin-was-also-down-65-this-far-into-the-last-bear-market-why-does-it-feel-so-much-worse-now/"
 ],
-"last_run": 1797609297,
+"last_run": 1797610102,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
