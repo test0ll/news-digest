@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/venezuela-clears-idb-arrears-with-us-treasury-bridge-loan-5082868",
-"https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/",
-"https://www.investing.com/news/stock-market-news/maryland-governor-declares-state-of-emergency-amid-cyberattacks-on-unemployment-insurance-system-5082933",
-"https://www.investing.com/news/economy-news/trump-to-delay-saudi-nuclear-deal-over-israel-normalization--wsj-5082982",
 "https://www.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5082981",
 "https://cryptoslate.com/xrp-borrowing-costs-could-rise-even-if-demand-for-new-loans-stops-growing/",
 "https://www.investing.com/news/economy-news/us-judge-blocks-trump-rule-ending-housing-aid-for-mixed-immigration-status-families-5083028",
@@ -1499,13 +1495,16 @@
 "https://www.investing.com/news/economy-news/ecb-policymakers-put-further-rate-hike-on-the-table-5094708",
 "https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
 "https://point.md/ru/novosti/ekonomika/zhiteli-moldovy-tratiat-na-edu-40-semeinogo-biudzheta-v-italii-vdvoe-men-she/",
-"https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715",
+"https://www.investing.com/news/economy-news/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026-5094743",
+"https://forklog.com/krupnejshij-korporativnyj-derzhatel-sol-otchitalsya-ob-ubytke-v-548-mln",
+"https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092"
 ],
-"last_run": 1797592443,
+"last_run": 1797592730,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Google выплатит $1 млрд в рамках урегулирования с FTC. Школы смогут отказаться от режима ИИ в поиске.",
 "Криптобиржа Gemini ищет $50 млн через необеспеченные облигации на маржинальное кредитование и общие корпоративные нужды. Компания не исключает возможных продаж биткоина. Акции Gemini с начала года упа",
 "Министр финансов США Бессент предупредил, что ФРС может ужесточить монетарную политику слишком сильно на фоне падения рынков.",
 "S&P 500 с начала декабря снизился примерно на 5%. Если тенденция сохранится, индекс впервые с 1941 года закроет каждый из последних четырёх месяцев года в минусе.",
@@ -1544,7 +1543,8 @@
 "Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США.",
 "Block, компания Джека Дорси, выплатит почти $1 млрд из-за провалов контроля против отмывания денег в Cash App. Прокуроры заявляют, что компания намеренно ослабила такие проверки, и через приложение го",
 "FDA одобрило препарат Glemway от Novo Nordisk, инъекцию нового поколения от ожирения. Акции компании растут.",
-"Четыре «спящих» биткоин-адреса впервые за более чем десятилетие переместили около $92 млн в BTC, полученных в 2011 и 2016 годах."
+"Четыре «спящих» биткоин-адреса впервые за более чем десятилетие переместили около $92 млн в BTC, полученных в 2011 и 2016 годах.",
+"Forward Industries, крупнейший корпоративный держатель SOL, сообщила о чистом убытке $548 млн за 2026 финансовый год. В четвёртом квартале компания получила прибыль $389,7 млн. С 9 ноября по 11 декабр"
 ],
 "premarket_slot": "2026-12-17"
 }
