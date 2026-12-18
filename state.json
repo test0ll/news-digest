@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
 "https://www.investing.com/news/economy-news/trump-to-host-xi-for-dinner-at-end-of-miami-g20-summit--reuters-5083603",
 "https://cryptoslate.com/24-hour-stock-trading-hidden-costs/",
 "https://point.md/ru/novosti/politika/moldova-namerena-potrebovat-ot-rossii-455-5-mln-leev-za-zagriaznenie-dnestra/",
@@ -1499,13 +1498,13 @@
 "https://bani.md/preturi-la-curent-in-functie-de-ora-moldova-pregateste-un-proiect-pilot/",
 "https://bani.md/republica-chisinau-capitala-concentreaza-65-din-totalul-investitiilor-pe-tara/",
 "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-"https://ipn.md/ru/parlament-utverdil-gosudarstvennyj-byudzhet-byudzhet-soczialnogo-i-mediczinskogo-strahovaniya-na-2027-god/"
+"https://ipn.md/ru/parlament-utverdil-gosudarstvennyj-byudzhet-byudzhet-soczialnogo-i-mediczinskogo-strahovaniya-na-2027-god/",
+"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
 ],
-"last_run": 1797600393,
+"last_run": 1797600543,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Криптобиржа Gemini ищет $50 млн через необеспеченные облигации на маржинальное кредитование и общие корпоративные нужды. Компания не исключает возможных продаж биткоина. Акции Gemini с начала года упа",
 "Министр финансов США Бессент предупредил, что ФРС может ужесточить монетарную политику слишком сильно на фоне падения рынков.",
 "S&P 500 с начала декабря снизился примерно на 5%. Если тенденция сохранится, индекс впервые с 1941 года закроет каждый из последних четырёх месяцев года в минусе.",
 "Акции Uber показали рекордную серию падений. Несколько аналитиков за последние дни понизили рейтинг компании на фоне давления со стороны робotaxi-сервисов Waymo и Tesla.",
@@ -1544,7 +1543,8 @@
 "Block, компания Джека Дорси, выплатит почти $1 млрд из-за провалов контроля против отмывания денег в Cash App. Прокуроры заявляют, что компания намеренно ослабила такие проверки, и через приложение го",
 "FDA одобрило препарат Glemway от Novo Nordisk, инъекцию нового поколения от ожирения. Акции компании растут.",
 "Четыре «спящих» биткоин-адреса впервые за более чем десятилетие переместили около $92 млн в BTC, полученных в 2011 и 2016 годах.",
-"Forward Industries, крупнейший корпоративный держатель SOL, сообщила о чистом убытке $548 млн за 2026 финансовый год. В четвёртом квартале компания получила прибыль $389,7 млн. С 9 ноября по 11 декабр"
+"Forward Industries, крупнейший корпоративный держатель SOL, сообщила о чистом убытке $548 млн за 2026 финансовый год. В четвёртом квартале компания получила прибыль $389,7 млн. С 9 ноября по 11 декабр",
+"Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC."
 ],
 "premarket_slot": "2026-12-17"
 }
