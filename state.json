@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073",
 "https://www.investing.com/news/stock-market-news/indigo-cancels-flights-citing-global-microsoft-outage-shares-down-5084291",
 "https://www.investing.com/news/stock-market-news/why-is-great-wall-motor-stock-surging-today-93CH-5084299",
 "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-010-5084309",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/denmark-stocks-lower-at-close-of-trade-omx-copenhagen-20-down-036-5095371",
 "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
 "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-068-5095376",
-"https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire"
+"https://bitcoinmagazine.com/news/utxo-management-says-dropping-the-tripwire",
+"https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy"
 ],
-"last_run": 1797613324,
+"last_run": 1797613855,
 "prices_slot": "2026-12-18-19",
 "feeds_version": 3,
 "recent": [
