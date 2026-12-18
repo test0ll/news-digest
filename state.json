@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-"https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/",
 "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046",
 "https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
 "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
@@ -1499,13 +1497,14 @@
 "https://forklog.com/glava-coinbase-opredelil-agentnye-finansy-kak-glavnoe-napravlenie-birzhi",
 "https://www.investing.com/news/stock-market-news/raymond-james-lifts-american-airlines-downgrades-alaska-air-after-faa-ground-stop-5095013",
 "https://www.investing.com/news/economy-news/india-rate-panel-favoured-forceful-hike-to-anchor-inflation-expectations-minutes-show-5095021",
-"https://point.md/ru/novosti/ekonomika/parlament-utverdil-gosbiudzhet-moldovy-na-2027-god-s-defitsitom-pochti-20-mlrd-leev/"
+"https://point.md/ru/novosti/ekonomika/parlament-utverdil-gosbiudzhet-moldovy-na-2027-god-s-defitsitom-pochti-20-mlrd-leev/",
+"https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+"https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
 ],
-"last_run": 1797601095,
+"last_run": 1797601378,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Министр финансов США Бессент предупредил, что ФРС может ужесточить монетарную политику слишком сильно на фоне падения рынков.",
 "S&P 500 с начала декабря снизился примерно на 5%. Если тенденция сохранится, индекс впервые с 1941 года закроет каждый из последних четырёх месяцев года в минусе.",
 "Акции Uber показали рекордную серию падений. Несколько аналитиков за последние дни понизили рейтинг компании на фоне давления со стороны робotaxi-сервисов Waymo и Tesla.",
 "Чистый отток из спотовых биткоин-ETF фондов BlackRock и Fidelity составил $719 млн за четыре сессии по 15 декабря. От трёхдневного отскока в $809 млн осталось лишь $26,9 млн.",
@@ -1544,7 +1543,8 @@
 "FDA одобрило препарат Glemway от Novo Nordisk, инъекцию нового поколения от ожирения. Акции компании растут.",
 "Четыре «спящих» биткоин-адреса впервые за более чем десятилетие переместили около $92 млн в BTC, полученных в 2011 и 2016 годах.",
 "Forward Industries, крупнейший корпоративный держатель SOL, сообщила о чистом убытке $548 млн за 2026 финансовый год. В четвёртом квартале компания получила прибыль $389,7 млн. С 9 ноября по 11 декабр",
-"Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC."
+"Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC.",
+"Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов."
 ],
 "premarket_slot": "2026-12-17"
 }
