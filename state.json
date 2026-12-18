@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/spain-stocks-lower-at-close-of-trade-ibex-35-down-104-5082452",
-"https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-075-5082454",
 "https://bitcoinmagazine.com/news/goldman-sachs-gs-withdraws-planned-bitcoin",
 "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
 "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
@@ -1499,9 +1497,11 @@
 "https://www.investing.com/news/economy-news/french-economic-recovery-on-hold-as-central-bank-downgrades-outlook-5094365",
 "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/razrabotchiki-peresmotreli-plan-kvantovoj-zashhity-bitkoina-posle-kritiki",
-"https://bani.md/semnal-de-alarma-pe-piata-imobiliara-ponderea-creditelor-neperformante-a-crescut-de-aproape-sase-ori/"
+"https://bani.md/semnal-de-alarma-pe-piata-imobiliara-ponderea-creditelor-neperformante-a-crescut-de-aproape-sase-ori/",
+"https://ipn.md/ru/natalya-plugaru-bankovskogo-vklada-ne-obyazatelno-oznachaet-chto-chelovek-mozhet-oplachivat-kommunalnye-scheta/",
+"https://bani.md/atacuri-cibernetice-la-energbank-datele-clientilor-ar-fi-fost-compromise-unele-servicii-digitale-restrictionate/"
 ],
-"last_run": 1797579641,
+"last_run": 1797579801,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
