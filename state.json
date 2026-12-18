@@ -1,13 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/pepsico-weighs-ceo-succession-and-strategic-overhaul-as-stock-us-sales-lag--wsj-5083687",
-"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5083691",
-"https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
-"https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/",
-"https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
-"https://www.investing.com/news/stock-market-news/what-can-the-dotcom-dollar-teach-us-about-the-ai-dollar-5083736",
-"https://www.investing.com/news/stock-market-news/sk-hynix-leveraged-etf-crash-triggers-regulatory-crackdown-across-asia-5083753",
-"https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762",
 "https://www.investing.com/news/economy-news/trump-says-putin-will-join-g20-summit-virtually-excludes-zelenskyy-5083795",
 "https://www.investing.com/news/stock-market-news/indias-814-billion-stock-market-rebound-faces-major-tests-in-2027-5083797",
 "https://point.md/ru/novosti/ekonomika/gosdep-ssha-u-bankov-moldovy-est-den-gi-no-poluchit-kredit-slozhno/",
@@ -1499,13 +1491,20 @@
 "https://point.md/ru/novosti/ekonomika/parlament-utverdil-gosbiudzhet-moldovy-na-2027-god-s-defitsitom-pochti-20-mlrd-leev/",
 "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
 "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-"https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/"
+"https://cryptoslate.com/bitcoin-etfs-bleed-1-15-billion-in-six-days-as-ethereum-attracts-fresh-capital/",
+"https://www.investing.com/news/stock-market-news/upstart-ceo-calls-shares-most-undervalued-stock-i-know-of-5095069",
+"https://www.investing.com/news/stock-market-news/why-is-ionic-digital-stock-sliding-today-93CH-5095072",
+"https://www.investing.com/news/stock-market-news/why-is-ondas-stock-slipping-today-93CH-5095093",
+"https://www.investing.com/news/stock-market-news/why-is-darden-restaurants-stock-surging-today-93CH-5095095",
+"https://www.investing.com/news/stock-market-news/is-microns-postearnings-selloff-justified-or-a-buying-opportunity-93CH-5095096",
+"https://www.investing.com/news/stock-market-news/digi-power-x-stock-rises-on-1716m-ai-compute-contract-5095097",
+"https://www.investing.com/news/stock-market-news/why-is-csg-stock-sliding-today-93CH-5095104",
+"https://bitcoinmagazine.com/news/jpmorgan-says-bitcoin-positioning-bearish"
 ],
-"last_run": 1797601914,
+"last_run": 1797602206,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Акции Uber показали рекордную серию падений. Несколько аналитиков за последние дни понизили рейтинг компании на фоне давления со стороны робotaxi-сервисов Waymo и Tesla.",
 "Чистый отток из спотовых биткоин-ETF фондов BlackRock и Fidelity составил $719 млн за четыре сессии по 15 декабря. От трёхдневного отскока в $809 млн осталось лишь $26,9 млн.",
 "Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3.",
 "Доля предложения биткоина, уязвимая перед квантовыми вычислениями, сократилась на 919 000 BTC по данным CryptoQuant. Исследование ИИ описало теоретический, но практически нереализуемый способ взломать",
@@ -1544,7 +1543,8 @@
 "Forward Industries, крупнейший корпоративный держатель SOL, сообщила о чистом убытке $548 млн за 2026 финансовый год. В четвёртом квартале компания получила прибыль $389,7 млн. С 9 ноября по 11 декабр",
 "Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC.",
 "Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов.",
-"Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал "
+"Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал ",
+"Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос"
 ],
 "premarket_slot": "2026-12-17"
 }
