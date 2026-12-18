@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/greece-stocks-lower-at-close-of-trade-athens-general-composite-down-278-5082377",
 "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-086-5082378",
 "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-300-5082379",
 "https://www.investing.com/news/stock-market-news/why-is-viking-stock-rallying-today-93CH-5082383",
@@ -1499,9 +1498,10 @@
 "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043",
 "https://www.investing.com/news/stock-market-news/truist-names-six-energy-stocks-to-buy-for-2027-as-oil-volatility-persists-5094082",
 "https://www.investing.com/news/stock-market-news/plan-2027-like-a-pro-start-with-the-ai-picks-that-beat-wall-street-in-2026-5094095",
-"https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102"
+"https://www.investing.com/news/economy-news/boj-raises-interest-rates-to-31year-high-5094102",
+"https://cryptoslate.com/ethereums-january-upgrade-could-leave-steth-balances-temporarily-out-of-sync-with-staking-rewards/"
 ],
-"last_run": 1797563876,
+"last_run": 1797564787,
 "prices_slot": "2026-12-17-19",
 "feeds_version": 3,
 "recent": [
