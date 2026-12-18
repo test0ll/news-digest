@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://point.md/ru/novosti/obschestvo/v-kishineve-grazhdane-vyshli-na-protest-iz-za-vysokikh-tarifov/",
 "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/",
 "https://www.cnbc.com/2026/12/13/corruption-trump-democrats-cnbc-poll.html",
 "https://www.cnbc.com/2026/12/13/hedge-funds-stock-market-selling.html",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/nextdecade-stock-rises-on-totalenergies-train-6-and-rg2-deal-5095194",
 "https://www.investing.com/news/stock-market-news/del-monte-stock-falls-after-naming-mohammed-abbas-as-new-ceo-5095196",
 "https://www.investing.com/news/stock-market-news/why-is-carmax-stock-rallying-today-93CH-5095208",
-"http://www.bnm.md/ro/content/evolutia-pietei-depozitelor-bancare-luna-noiembrie-2026"
+"http://www.bnm.md/ro/content/evolutia-pietei-depozitelor-bancare-luna-noiembrie-2026",
+"https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
 ],
-"last_run": 1797604687,
+"last_run": 1797604828,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
-"Акции Rezolute растут после того, как препарат ersodetug достиг конечной точки в испытании фазы 3.",
 "Доля предложения биткоина, уязвимая перед квантовыми вычислениями, сократилась на 919 000 BTC по данным CryptoQuant. Исследование ИИ описало теоретический, но практически нереализуемый способ взломать",
 "Anthropic ведёт переговоры о покупке чипов Nvidia на $17 млрд, сообщает Bloomberg.",
 "Optimum Communications Патрика Драи подала заявление о банкротстве.",
@@ -1544,7 +1543,8 @@
 "Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов.",
 "Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал ",
 "Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос",
-"Биткоин упал ниже $44 000 и достиг $43 773,67 к 8:36 по восточному времени в пятницу, это минимум с вечера среды. Акции Micron упали на 6,7% в премаркете после отчёта, Strategy и Strive снизились боле"
+"Биткоин упал ниже $44 000 и достиг $43 773,67 к 8:36 по восточному времени в пятницу, это минимум с вечера среды. Акции Micron упали на 6,7% в премаркете после отчёта, Strategy и Strive снизились боле",
+"Президент ФРБ Нью-Йорка Уильямс заявил CNBC, что инфляция, вызванная ИИ, скорее всего потребует более высоких процентных ставок. По его словам, ИИ создаёт в экономике спрос, который толкает цены вверх"
 ],
 "premarket_slot": "2026-12-18"
 }
