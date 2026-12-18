@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-melrose-industries-stock-rallying-today-93CH-5084636",
-"https://cryptoslate.com/bitcoin-faces-a-new-fed-independence-test-as-trump-renews-pressure-on-lisa-cook/",
 "https://www.investing.com/news/stock-market-news/what-do-q3-earnings-calls-reveal-about-us-corporate-health-5084682",
 "https://www.investing.com/news/stock-market-news/why-is-latecoere-stock-sliding-today-93CH-5084692",
 "https://point.md/ru/novosti/proisshestviya/v-moldove-lzhesotrudniki-mvd-i-sib-vymanili-u-muzhchiny-1-million-leev/",
@@ -1499,9 +1497,11 @@
 "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
 "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
 "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
-"https://www.investing.com/news/stock-market-news/robotics-component-stocks-and-the-2027-production-ramp-93CH-5095514"
+"https://www.investing.com/news/stock-market-news/robotics-component-stocks-and-the-2027-production-ramp-93CH-5095514",
+"https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+"https://cryptoslate.com/waymos-driverless-cars-record-84-fewer-injury-crash-involvements-than-human-drivers/"
 ],
-"last_run": 1797623922,
+"last_run": 1797624195,
 "prices_slot": "2026-12-18-19",
 "feeds_version": 3,
 "recent": [
