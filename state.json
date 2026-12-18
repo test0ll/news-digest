@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/germany-stocks-lower-at-close-of-trade-dax-down-131-5082444",
-"https://www.investing.com/news/economy-news/fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbeesays-5082447",
 "https://www.investing.com/news/stock-market-news/italy-stocks-lower-at-close-of-trade-investingcom-italy-40-down-104-5082449",
 "https://www.investing.com/news/stock-market-news/netherlands-stocks-lower-at-close-of-trade-aex-down-061-5082450",
 "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-096-5082451",
@@ -1499,9 +1497,11 @@
 "https://forklog.com/carrefour-vpervye-ispolzovala-usdc-dlya-perevoda-mezhdu-podrazdeleniyami",
 "https://forklog.com/news/analitik-dopustil-zatyazhnuyu-konsolidatsiyu-bitkoina-u-40-000",
 "https://www.investing.com/news/stock-market-news/why-is-samsung-electronics-stock-sliding-today-93CH-5094328",
-"https://point.md/ru/novosti/politika/vasilii-tofan-o-reshenii-nosatogo-uiti-v-otstavku-on-schiol-eto-zhestom-chesti/"
+"https://point.md/ru/novosti/politika/vasilii-tofan-o-reshenii-nosatogo-uiti-v-otstavku-on-schiol-eto-zhestom-chesti/",
+"https://www.investing.com/news/stock-market-news/japan-stocks-higher-at-close-of-trade-nikkei-225-up-114-5094357",
+"https://www.investing.com/news/economy-news/french-economic-recovery-on-hold-as-central-bank-downgrades-outlook-5094365"
 ],
-"last_run": 1797577699,
+"last_run": 1797578291,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
