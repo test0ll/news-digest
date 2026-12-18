@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/ny-fed-to-restart-reserve-management-purchases-5082624",
-"https://cryptoslate.com/90-million-americans-could-gain-a-new-route-to-bitcoin-through-their-retirement-savings/",
-"https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-173-5082672",
-"https://www.investing.com/news/stock-market-news/colombia-stocks-higher-at-close-of-trade-colcap-up-013-5082688",
 "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-038-5082690",
 "https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-054-5082701",
 "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
@@ -1499,9 +1494,14 @@
 "https://point.md/ru/novosti/ekonomika/v-moldove-dolia-problemnykh-kreditov-na-nedvizhimost-vyrosla-pochti-v-shest-raz/",
 "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
 "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://point.md/ru/novosti/obschestvo/pensionery-s-depozitami-ostalis-bez-kompensatsii-kriterii-mogut-izmenit/"
+"https://point.md/ru/novosti/obschestvo/pensionery-s-depozitami-ostalis-bez-kompensatsii-kriterii-mogut-izmenit/",
+"https://www.investing.com/news/stock-market-news/why-is-factset-research-stock-gaining-today-93CH-5094605",
+"https://www.investing.com/news/stock-market-news/why-is-xplr-infrastructure-stock-sliding-today-93CH-5094606",
+"https://www.investing.com/news/economy-news/bundesbank-sees-sharply-higher-german-inflation-5094618",
+"https://www.investing.com/news/economy-news/inflation-data-headlines-holidayshortened-week-as-investors-hope-for-santa-rally-5094619",
+"https://www.investing.com/news/economy-news/eurozone-bond-yields-on-track-for-weekly-climb-as-traders-parse-ecb-rate-path-5094630"
 ],
-"last_run": 1797588447,
+"last_run": 1797588983,
 "prices_slot": "2026-12-18-07",
 "feeds_version": 3,
 "recent": [
