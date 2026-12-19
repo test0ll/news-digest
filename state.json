@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://point.md/ru/novosti/ekonomika/spynu-o-zakupkakh-gaza-esli-by-pokupali-letom-tarif-sostavlial-by-16-leev/",
 "https://cryptoslate.com/bitcoin-miners-have-never-earned-so-little-and-christmas-day-could-make-things-worse/",
 "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
 "https://www.investing.com/news/stock-market-news/why-is-kaiser-aluminum-stock-gaining-today-93CH-5084905",
@@ -1499,13 +1498,13 @@
 "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
 "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
 "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
-"https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/"
+"https://cryptoslate.com/bitcoin-users-may-need-custodians-to-prove-their-wallets-have-quantum-protection/",
+"https://www.investing.com/news/stock-market-news/sec-scraps-decadesold-stock-trading-rule-in-major-market-overhaul-5095940"
 ],
-"last_run": 1797637347,
+"last_run": 1797640101,
 "prices_slot": "2026-12-18-19",
 "feeds_version": 3,
 "recent": [
-"Аналитик BTIG Кринский считает, что дно S&P 500 ещё не достигнуто, и ожидает дальнейшего снижения индекса до 6 600 пунктов.",
 "Coinbase запускает токены Base, которые дают инвесторам вне США круглосуточный доступ к ETF BlackRock на акции, казначейские облигации и золото.",
 "Министр финансов США Бессент заявил, что H200 — самый продвинутый чип, который США будут продавать Китаю, но лимит на такие поставки будет повышен.",
 "Нацбанк Молдовы принял решение по денежно-кредитной политике. Цель — вернуть инфляцию и удерживать её в среднем сроке в пределах ±1,5 п.п. от ориентира 5,0%.",
@@ -1544,7 +1543,8 @@
 "Дочерняя компания Ondas выиграла контракт армии США на $500 млн на поставку дронов. Акции Ondas растут.",
 "Трейдеры рекордно нарастили короткие позиции по биткоин-ETF BlackRock IBIT: 51,3 млн акций в шорте на 30 ноября. Активы фонда сократились на $30 млрд, а к 17 декабря биткоин упал ещё примерно на четве",
 "Акции американских компаний каннабиса упали примерно на 20% после того, как судья отклонил перевод немедицинских препаратов с каннабисом в другую категорию регулирования.",
-"Капитализация Anthropic после роста акций превысила $2 трлн. До этого такого порога достигли лишь семь других компаний США."
+"Капитализация Anthropic после роста акций превысила $2 трлн. До этого такого порога достигли лишь семь других компаний США.",
+"SEC отменяет десятилетиями действовавшее правило торговли акциями в рамках масштабной реформы рынка."
 ],
 "premarket_slot": "2026-12-18"
 }
