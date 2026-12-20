@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/goldman-sachs-lists-top-us-power-stocks-for-2027-5085553",
-"https://www.investing.com/news/economy-news/feds-musalem-tells-cnbc-that-interest-rates-need-to-rise-5085556",
-"https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-"https://newsmaker.md/ru/ekonomika-uskorilas-do-26-vvp-moldovy-v-tretem-kvartale-ros-bystree-chem-v-rumynii-ukraine-i-v-srednem-po-es",
-"https://cryptoslate.com/nearly-6-of-kaspas-circulating-supply-moved-into-a-single-recovery-wallet-after-ledgers-security-warning/",
 "https://www.investing.com/news/stock-market-news/us-supreme-court-turns-down-apple-watch-import-ban-case-5085569",
 "https://www.investing.com/news/stock-market-news/why-is-sandisk-stock-surging-today-93CH-5085573",
 "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
@@ -1499,13 +1494,17 @@
 "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
 "https://cryptoslate.com/bitcoin-slips-below-47000-as-weekend-spot-buying-fades/",
 "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-2125-2026-5097170",
-"https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893"
+"https://www.investing.com/news/stock-market-news/us-senate-defeats-mufarrige-to-serve-on-federal-trade-commission-5096893",
+"https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+"https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5097254",
+"https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
 ],
-"last_run": 1797783375,
+"last_run": 1797803348,
 "prices_slot": "2026-12-20-07",
 "feeds_version": 3,
 "recent": [
-"Министр финансов США Бессент заявил, что H200 — самый продвинутый чип, который США будут продавать Китаю, но лимит на такие поставки будет повышен.",
 "Нацбанк Молдовы принял решение по денежно-кредитной политике. Цель — вернуть инфляцию и удерживать её в среднем сроке в пределах ±1,5 п.п. от ориентира 5,0%.",
 "Сенатская комиссия намерена вызвать на дачу показаний председателя совета директоров Nvidia и членов совета, сообщил помощник сенатора.",
 "Акции Moderna выросли на 40% после того, как персонализированная вакцина от рака в связке с Merck показала обнадёживающие результаты в испытании при раке мочевого пузыря. Испытание продолжится по план",
@@ -1544,7 +1543,8 @@
 "Акции американских компаний каннабиса упали примерно на 20% после того, как судья отклонил перевод немедицинских препаратов с каннабисом в другую категорию регулирования.",
 "Капитализация Anthropic после роста акций превысила $2 трлн. До этого такого порога достигли лишь семь других компаний США.",
 "SEC отменяет десятилетиями действовавшее правило торговли акциями в рамках масштабной реформы рынка.",
-"С 1 января 2027 года новые федеральные налоговые правила обяжут криптобиржи удерживать 24% от выручки при продаже биткоина у части клиентов, даже если продажа идёт с убытком. Coinbase может ограничить"
+"С 1 января 2027 года новые федеральные налоговые правила обяжут криптобиржи удерживать 24% от выручки при продаже биткоина у части клиентов, даже если продажа идёт с убытком. Coinbase может ограничить",
+"Сенат США одобрил законопроект об экспортном контроле на фоне опасений, связанных с Nvidia."
 ],
 "premarket_slot": "2026-12-18"
 }
