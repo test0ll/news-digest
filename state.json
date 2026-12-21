@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-rules-reuters-5086417",
-"https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-031-5086418",
-"https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.investing.com/news/stock-market-news/jefferies-names-top-european-catering-and-hotels-stocks-5086429",
 "https://point.md/ru/novosti/obschestvo/v-moldove-okolo-2-tysiach-zaiavitelei-ne-poluchat-energokompensatsii-iz-za-novykh-avto/",
 "https://www.investing.com/news/stock-market-news/top-european-utility-stocks-for-2027-according-to-jp-morgan-5086434",
 "https://www.investing.com/news/stock-market-news/nvidia-offers-amazon-oneyear-payment-window-for-ai-chips-ft-reports-5086436",
@@ -1499,13 +1495,16 @@
 "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend",
 "https://forklog.com/strategy-vtroe-narastila-pokupki-bitkoina",
 "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-"https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/"
+"https://cryptoslate.com/zilliqas-blockchain-has-frozen-how-can-holders-get-their-zil-back/",
+"https://www.investing.com/news/stock-market-news/veraxa-biotech-stock-rises-on-jj-tcell-engager-deal-5098423",
+"https://www.investing.com/news/stock-market-news/neonc-technologies-stock-rises-after-fda-confirms-accelerated-approval-path-5098425",
+"https://www.investing.com/news/stock-market-news/mizuho-sees-attractive-entry-point-to-buy-this-major-oil-stock-5098434",
+"https://www.investing.com/news/stock-market-news/why-is-ast-spacemobile-stock-surging-23-today-93CH-5098460"
 ],
-"last_run": 1797864201,
+"last_run": 1797864607,
 "prices_slot": "2026-12-21-07",
 "feeds_version": 3,
 "recent": [
-"CleanSpark (CLSK) с 30 сентября продала около 7 442 BTC примерно за $372 млн, чтобы финансировать развитие дата-центров в Техасе. На 15 декабря у компании осталось 7 543 BTC, большая часть защищена оп",
 "Биткоин вырос до $45 800 — выше вторничного уровня, отскочив на 7,9% от среды-минимума $42 450 на фоне продолжающегося ралли акций производителей чипов.",
 "Президент ФРБ Чикаго Гулсби предупредил, что ИИ создаёт «опасную» угрозу инфляции. Он отметил, что рост цен из-за энергоносителей и пошлин начинает замедляться.",
 "Первичные заявки на пособие по безработице в США за неделю снизились на 14 000 до 181 000. Начала строительства жилья в ноябре упали на 7,1%, индекс ФРБ Филадельфии снизился до 2,3. Биткоин превысил $",
@@ -1544,7 +1543,8 @@
 "Strategy купила 1 500 BTC на $68,3 млн, это втрое больше её обычной недельной покупки. Компания также потратила $328 млн на выкуп префакций STRC, финансируя это продажей акций MSTR на $630 млн.",
 "Nike понижена до рейтинга «Продавать». Аналитики предупреждают, что неблагоприятные факторы для компании усиливаются.",
 "Компания Тома Ли Bitmine довела запасы ETH до 6,1 млн монет, это 5% всего предложения эфира. Стратегия казначейских активов запущена 17 месяцев назад. Компания не сообщила, прекратятся ли еженедельные",
-"Биткоин опустился ниже $45 000: в понедельник в 9:12 по восточному времени он стоил $44 823,88, на 5,5% ниже выходного максимума $47 437,54. Ралли, начавшееся в пятницу, сменилось продажами."
+"Биткоин опустился ниже $45 000: в понедельник в 9:12 по восточному времени он стоил $44 823,88, на 5,5% ниже выходного максимума $47 437,54. Ралли, начавшееся в пятницу, сменилось продажами.",
+"Акции AST SpaceMobile (ASTS) растут на 23% в ходе торгов в США. Причина роста в источнике не указана."
 ],
 "premarket_slot": "2026-12-21"
 }
