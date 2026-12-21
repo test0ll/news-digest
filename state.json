@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://ipn.md/ru/denezhnye-perevody-i-deshyovaya-rabochaya-sila-bolshe-ne-podderzhivayut-ekonomiku-eksperty-predlagayut-sozdat-bank-razvitiya/",
 "https://forklog.com/circle-zavershit-perevod-usdc-na-kvantovuyu-kriptografiyu-do-marta-2027-goda",
 "https://point.md/ru/novosti/v-mire/dzhennifer-lopes-snova-vystupit-v-bukhareste-lichnaia-vstrecha-so-zvezdoi-oboidetsia-v-6-000-leev/",
 "https://www.investing.com/news/stock-market-news/gerresheimer-confirms-takeover-talks-as-one-rock-capital-weighs-bid-5087290",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/powerfleet-stock-drops-after-ceo-steve-towe-announces-departure-5098971",
 "https://www.investing.com/news/stock-market-news/us-senator-warren-urges-doj-scrutiny-of-nvidias-13-billion-hugging-face-acquisition-5099010",
 "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584",
-"https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff"
+"https://bitcoinmagazine.com/videos/coinbase-cto-responds-to-bitcoin-ai-quantum-threats-rob-witoff",
+"https://www.investing.com/news/stock-market-news/congress-passes-sweeping-ai-chip-and-tool-export-curbs-sending-bill-to-trump-5099049"
 ],
-"last_run": 1797891401,
+"last_run": 1797892003,
 "prices_slot": "2026-12-21-19",
 "feeds_version": 3,
 "recent": [
-"S&P Global Ratings присвоило Ethereum оценку «1», минимальный уровень риска по шестибалльной шкале. Solana и Arbitrum получили «2», Base «3». Главными преимуществами названы децентрализованный набор в",
 "Nike в четверг после закрытия торгов отчитается за второй фискальный квартал. Инвесторы ждут доказательств, что компания оптимизирует свой бизнес.",
 "Акции американских банков переживают худшее за десятилетия падение: проблем у сектора становится всё больше.",
 "Акции Nvidia растут после заявления министра торговли США Лютника в защиту ограничений на экспорт чипов в Китай.",
@@ -1544,7 +1543,8 @@
 "Палата представителей США голосует за пакет экспортного контроля, который ограничит доступ иностранных держателей к ИИ-чипам. Ранее его одобрил Сенат.",
 "Акции AST SpaceMobile (ASTS) растут на фоне совместной компании AT&T, Verizon и T-Mobile, которая объединяется с AST SpaceMobile. Компания считается главным конкурентом SpaceX на рынке спутниковых тех",
 "Биткоин снижается к $45 000 на фоне роста цен на нефть из-за напряжённости с Ираном. Иран пообещал прорвать военно-морскую блокаду США. Инвесторы закладывают в цены очередное повышение ставки ФРС в ян",
-"Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд."
+"Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд.",
+"Конгресс США принял законопроект об ужесточении экспортного контроля за ИИ-чипами и инструментами. Документ направлен на подпись Трампу."
 ],
 "premarket_slot": "2026-12-21"
 }
