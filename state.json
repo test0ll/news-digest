@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/ppi-data-and-fed-speakers-headline-tuesdays-us-economic-calendar-93CH-5085758",
 "https://www.investing.com/news/stock-market-news/tesla-netflix-among-market-cap-stock-movers-on-monday-93CH-5085765",
 "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
 "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/why-is-saab-stock-climbing-today-93CH-5097698",
 "https://www.investing.com/news/stock-market-news/netflix-stock-rises-after-barrons-highlights-buying-opportunity-93CH-5097700",
 "https://www.investing.com/news/stock-market-news/why-is-nike-stock-sliding-today-93CH-5097703",
-"https://newsmaker.md/ru/agrarnye-assocziaczii-prosyat-prodlit-liczenzirovanie-importa-zernovyh-i-maslichnyh-na-god-padenie-czen-na-10-grozit-fermeram-poterei-115-mlrd-leev"
+"https://newsmaker.md/ru/agrarnye-assocziaczii-prosyat-prodlit-liczenzirovanie-importa-zernovyh-i-maslichnyh-na-god-padenie-czen-na-10-grozit-fermeram-poterei-115-mlrd-leev",
+"https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1797847644,
+"last_run": 1797848064,
 "prices_slot": "2026-12-21-07",
 "feeds_version": 3,
 "recent": [
-"Нацбанк Молдовы принял решение по денежно-кредитной политике. Цель — вернуть инфляцию и удерживать её в среднем сроке в пределах ±1,5 п.п. от ориентира 5,0%.",
 "Сенатская комиссия намерена вызвать на дачу показаний председателя совета директоров Nvidia и членов совета, сообщил помощник сенатора.",
 "Акции Moderna выросли на 40% после того, как персонализированная вакцина от рака в связке с Merck показала обнадёживающие результаты в испытании при раке мочевого пузыря. Испытание продолжится по план",
 "Accenture превзошла оценки аналитиков по квартальной выручке на фоне спроса на консалтинговые услуги.",
@@ -1544,7 +1543,8 @@
 "Капитализация Anthropic после роста акций превысила $2 трлн. До этого такого порога достигли лишь семь других компаний США.",
 "SEC отменяет десятилетиями действовавшее правило торговли акциями в рамках масштабной реформы рынка.",
 "С 1 января 2027 года новые федеральные налоговые правила обяжут криптобиржи удерживать 24% от выручки при продаже биткоина у части клиентов, даже если продажа идёт с убытком. Coinbase может ограничить",
-"Сенат США одобрил законопроект об экспортном контроле на фоне опасений, связанных с Nvidia."
+"Сенат США одобрил законопроект об экспортном контроле на фоне опасений, связанных с Nvidia.",
+"Биткоин опустился ниже $46 000 после недельного оттока $900 млн из биткоин-ETF. Эфирные ETF завершили серию из 11 недель оттоков. Инвесторы ждут данных по инфляции в США и экспирации опционов на битко"
 ],
 "premarket_slot": "2026-12-18"
 }
