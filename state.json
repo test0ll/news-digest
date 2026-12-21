@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/in-rare-move-australias-central-bank-sells-36-metric-tons-of-gold-reserves-5086077",
-"https://www.investing.com/news/economy-news/rba-sold-36-tonnes-of-gold-as-part-of-portfolio-overhaul-5086079",
 "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
 "https://www.investing.com/news/stock-market-news/trump-invites-tech-ceos-to-g20-dinner-but-jensen-huang-will-not-attend-source-says-5086085",
 "https://www.marketwatch.com/story/why-oracles-earnings-beat-could-bring-good-news-for-the-ai-trade-43988288?mod=mw_rss_topstories",
@@ -1499,13 +1497,14 @@
 "https://bani.md/baronii-betonului-din-moldova-cinci-companii-impart-afaceri-de-sase-miliarde-de-lei/",
 "https://point.md/ru/novosti/obschestvo/zhitel-nitsa-kaushanskogo-raiona-s-pensiei-v-1900-leev-ostalas-bez-energokompensatsii/",
 "https://www.investing.com/news/stock-market-news/skip-the-crowded-ai-trade-for-these-5-safer-yearend-stock-picks-93CH-5098257",
-"https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261"
+"https://www.investing.com/news/stock-market-news/why-is-dollar-general-stock-gaining-today-93CH-5098261",
+"https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+"https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1797859747,
+"last_run": 1797860033,
 "prices_slot": "2026-12-21-07",
 "feeds_version": 3,
 "recent": [
-"General Mills подтвердила годовые прогнозы, но ожидает прибыль в нижней части диапазона из-за высоких издержек.",
 "Годовая инфляция в Молдове в ноябре выросла до 11,52% (+0,75 п.п. за месяц). Это выше верхней границы целевого диапазона и прогноза НБМ. Базовая ставка сохранена на уровне 11%.",
 "Глава ФРБ Кливленда Бет Хаммак заявила, что ФРС нужны «ЕЩЁ НЕСКОЛЬКО» повышений ставки. — Хаммак",
 "Wells Fargo снизила целевую цену акций Micron на 39% перед отчётом компании. Подробности в новости не раскрыты.",
@@ -1544,7 +1543,8 @@
 "Биткоин опустился ниже $46 000 после недельного оттока $900 млн из биткоин-ETF. Эфирные ETF завершили серию из 11 недель оттоков. Инвесторы ждут данных по инфляции в США и экспирации опционов на битко",
 "Участник ICO Ethereum, не проявлявший активности более шести лет, 20 декабря перевёл 100 000 ETH (~$152 млн) на 20 новых кошельков. Владелец адреса купил 102 000 ETH во время ICO за $31 600, по $0,31 ",
 "Акции Vistra и X-Energy выросли после сделки Amazon в сфере атомной энергетики на объекте «Beaver Valley».",
-"Meta урегулировала дело на $16,8 млрд. Вокруг выплат спешно ищут механизмы, чтобы деньги пошли на помощь подросткам."
+"Meta урегулировала дело на $16,8 млрд. Вокруг выплат спешно ищут механизмы, чтобы деньги пошли на помощь подросткам.",
+"Strategy купила 1 500 BTC на $68,3 млн, это втрое больше её обычной недельной покупки. Компания также потратила $328 млн на выкуп префакций STRC, финансируя это продажей акций MSTR на $630 млн."
 ],
 "premarket_slot": "2026-12-18"
 }
