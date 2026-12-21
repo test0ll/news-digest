@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-099-5085684",
-"https://www.investing.com/news/stock-market-news/france-stocks-lower-at-close-of-trade-cac-40-down-017-5085685",
-"https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
 "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
 "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
 "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-012-5085690",
@@ -1499,9 +1496,12 @@
 "https://www.investing.com/news/stock-market-news/why-is-bank-of-maharashtra-stock-sliding-today-93CH-5097599",
 "https://www.investing.com/news/stock-market-news/why-is-mitsubishi-heavy-industries-stock-surging-today-93CH-5097600",
 "https://point.md/ru/novosti/obschestvo/v-moldove-rabotaiushchie-pensionery-smogut-i-v-2027-godu-trebovat-pererascheta-pensii/",
-"https://bani.md/agricultorii-risca-pierderi-de-peste-un-miliard-de-lei-daca-moldova-renunta-la-licentierea-importurilor/"
+"https://bani.md/agricultorii-risca-pierderi-de-peste-un-miliard-de-lei-daca-moldova-renunta-la-licentierea-importurilor/",
+"https://bani.md/vesti-bune-de-pe-piata-gazelor-dar-moldovenii-raman-cu-aceleasi-tarife/",
+"https://point.md/ru/novosti/obschestvo/v-kishineve-rasshirili-spisok-poluchatelei-edinovremennoi-pomoshchi-v-1-500-leev/",
+"https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264"
 ],
-"last_run": 1797840896,
+"last_run": 1797841658,
 "prices_slot": "2026-12-21-07",
 "feeds_version": 3,
 "recent": [
