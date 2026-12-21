@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5085814",
 "https://www.investing.com/news/stock-market-news/us-economic-data-and-fed-speakers-to-watch-this-week-93CH-5085815",
 "https://www.investing.com/news/stock-market-news/chipotle-to-remove-nonstick-grill-surfaces-after-online-backlash-bloomberg-news-reports-5085818",
 "https://www.investing.com/news/stock-market-news/apple-stock-outlook-for-2027-overvalued-at-current-price-analysts-see-limited-upside-93CH-5085822",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-067-5097735",
 "https://newsmaker.md/ru/ot-evrointegraczi-do-dvuznachnoi-inflyaczii-chto-udalos-i-ne-udalos-moldavskoi-ekonomike-v-2026-godu",
 "https://bani.md/anta-a-platit-peste-930-000-de-lei-pentru-mentenanta-unei-platforme-care-a-ramas-partial-nefunctionala/",
-"https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"
+"https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+"https://forklog.com/uchastnik-ico-ethereum-perevel-152-mln-v-eth-posle-shesti-let-bezdejstviya"
 ],
-"last_run": 1797850766,
+"last_run": 1797851038,
 "prices_slot": "2026-12-21-07",
 "feeds_version": 3,
 "recent": [
-"Сенатская комиссия намерена вызвать на дачу показаний председателя совета директоров Nvidia и членов совета, сообщил помощник сенатора.",
 "Акции Moderna выросли на 40% после того, как персонализированная вакцина от рака в связке с Merck показала обнадёживающие результаты в испытании при раке мочевого пузыря. Испытание продолжится по план",
 "Accenture превзошла оценки аналитиков по квартальной выручке на фоне спроса на консалтинговые услуги.",
 "General Mills подтвердила годовые прогнозы, но ожидает прибыль в нижней части диапазона из-за высоких издержек.",
@@ -1544,7 +1543,8 @@
 "SEC отменяет десятилетиями действовавшее правило торговли акциями в рамках масштабной реформы рынка.",
 "С 1 января 2027 года новые федеральные налоговые правила обяжут криптобиржи удерживать 24% от выручки при продаже биткоина у части клиентов, даже если продажа идёт с убытком. Coinbase может ограничить",
 "Сенат США одобрил законопроект об экспортном контроле на фоне опасений, связанных с Nvidia.",
-"Биткоин опустился ниже $46 000 после недельного оттока $900 млн из биткоин-ETF. Эфирные ETF завершили серию из 11 недель оттоков. Инвесторы ждут данных по инфляции в США и экспирации опционов на битко"
+"Биткоин опустился ниже $46 000 после недельного оттока $900 млн из биткоин-ETF. Эфирные ETF завершили серию из 11 недель оттоков. Инвесторы ждут данных по инфляции в США и экспирации опционов на битко",
+"Участник ICO Ethereum, не проявлявший активности более шести лет, 20 декабря перевёл 100 000 ETH (~$152 млн) на 20 новых кошельков. Владелец адреса купил 102 000 ETH во время ICO за $31 600, по $0,31 "
 ],
 "premarket_slot": "2026-12-18"
 }
