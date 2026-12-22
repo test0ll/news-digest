@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://newsmaker.md/ru/v-dele-ob-otmyvanii-bolee-100-mln-leev-figuriruet-populyarnaya-bloger-chto-o-nei-izvestno",
-"https://forklog.com/news/ai/buterin-prizval-podnyat-planku-zashhity-ethereum-do-160-bit",
 "https://bani.md/cu-pofta-de-upgrade-victoriabank-lanseaza-vb24-o-noua-aplicatie-de-banking/",
 "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465",
 "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
@@ -1499,9 +1497,11 @@
 "https://www.investing.com/news/stock-market-news/why-is-sony-stock-gaining-today-93CH-5099499",
 "https://www.investing.com/news/stock-market-news/why-is-tamron-stock-plummeting-today-93CH-5099500",
 "https://www.investing.com/news/stock-market-news/trump-administration-agrees-to-sell-red-cross-hq-site-to-library-foundation-washington-post-reports-93CH-5099504",
-"https://www.investing.com/news/economy-news/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027-5099495"
+"https://www.investing.com/news/economy-news/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027-5099495",
+"https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-017-5099507",
+"https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519"
 ],
-"last_run": 1797917262,
+"last_run": 1797918541,
 "prices_slot": "2026-12-22-07",
 "feeds_version": 3,
 "recent": [
