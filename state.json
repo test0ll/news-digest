@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/exclusiveamazon-to-face-new-labor-complaint-over-chicago-area-delivery-drivers-emails-show-5088484",
 "https://www.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-5088485",
 "https://www.investing.com/news/stock-market-news/ntsb-chair-urges-congress-to-approve-aviation-safety-bill-before-adjourning-5088518",
 "https://www.investing.com/news/stock-market-news/unitedhealth-sets-2027-earnings-floor-above-consensus-revenue-view-trails-street-5088535",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-121-5100623",
 "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
 "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593",
-"https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+"https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+"https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories"
 ],
-"last_run": 1797956765,
+"last_run": 1797956908,
 "prices_slot": "2026-12-22-07",
 "feeds_version": 3,
 "recent": [
-"Трамп заявил, что «ПОКА РАЗОЧАРОВАН» председателем ФРС Уоршем. По его словам, снижение ставок может помочь погасить долг. — Трамп",
 "Micron отчиталась о квартале лучше ожиданий: выручка выросла более чем в четыре раза на фоне спроса на ИИ и роста цен на память.",
 "Nike отчиталась за второй фискальный квартал с выручкой ниже оценок аналитиков. Слабость в Китае тормозит восстановление компании.",
 "Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США.",
@@ -1544,7 +1543,8 @@
 "ФРС оставила надбавки к капиталу JPMorgan и Bank of America без изменений до 2027 года.",
 "Держатели биткоина переместили 1,6 млн BTC с адресов, где открыты публичные ключи, сообщает Glassnode. Coinbase заявила, что 92% хранимых биткоинов соответствуют её критериям безопасности кошельков.",
 "Ведущие брокерские компании Уолл-стрит ожидают, что ФРС повысит процентные ставки в 2027 году, так как инфляция сохраняется.",
-"Биткоин торгуется near $45 100 утром во вторник после падения до $44 586,90 в 1:42 по восточному времени. Цена на 46% ниже уровня от 1 октября, квартал может стать худшим с 2022 года."
+"Биткоин торгуется near $45 100 утром во вторник после падения до $44 586,90 в 1:42 по восточному времени. Цена на 46% ниже уровня от 1 октября, квартал может стать худшим с 2022 года.",
+"Nvidia прорабатывает план преемственности руководства и создаёт временную команду операционного управления. Об этом рассказал Дженсен Хуанг в первом подкасте после начала своего скандала."
 ],
 "premarket_slot": "2026-12-22"
 }
