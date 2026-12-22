@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://cryptoslate.com/kraken-warns-liquidation-alerts-for-its-new-bitcoin-loans-may-come-too-late/",
 "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
 "https://www.investing.com/news/stock-market-news/213-banked-in-2026-your-next-winning-ai-stock-picks-await-5088741",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-040-5100681",
 "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-048-5100685",
 "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
-"https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689"
+"https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
+"https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
 ],
-"last_run": 1797959197,
+"last_run": 1797959871,
 "prices_slot": "2026-12-22-19",
 "feeds_version": 3,
 "recent": [
-"Micron отчиталась о квартале лучше ожиданий: выручка выросла более чем в четыре раза на фоне спроса на ИИ и роста цен на память.",
 "Nike отчиталась за второй фискальный квартал с выручкой ниже оценок аналитиков. Слабость в Китае тормозит восстановление компании.",
 "Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США.",
 "Block, компания Джека Дорси, выплатит почти $1 млрд из-за провалов контроля против отмывания денег в Cash App. Прокуроры заявляют, что компания намеренно ослабила такие проверки, и через приложение го",
@@ -1544,7 +1543,8 @@
 "Держатели биткоина переместили 1,6 млн BTC с адресов, где открыты публичные ключи, сообщает Glassnode. Coinbase заявила, что 92% хранимых биткоинов соответствуют её критериям безопасности кошельков.",
 "Ведущие брокерские компании Уолл-стрит ожидают, что ФРС повысит процентные ставки в 2027 году, так как инфляция сохраняется.",
 "Биткоин торгуется near $45 100 утром во вторник после падения до $44 586,90 в 1:42 по восточному времени. Цена на 46% ниже уровня от 1 октября, квартал может стать худшим с 2022 года.",
-"Nvidia прорабатывает план преемственности руководства и создаёт временную команду операционного управления. Об этом рассказал Дженсен Хуанг в первом подкасте после начала своего скандала."
+"Nvidia прорабатывает план преемственности руководства и создаёт временную команду операционного управления. Об этом рассказал Дженсен Хуанг в первом подкасте после начала своего скандала.",
+"S&P понизило кредитный рейтинг Nvidia из-за возможных нарушений экспортного контроля и текущих расследований. Агентство отмечает, что бизнес и финансовые показатели компании остаются сильными."
 ],
 "premarket_slot": "2026-12-22"
 }
