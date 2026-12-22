@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/japan-stocks-lower-at-close-of-trade-nikkei-225-down-022-5089067",
-"https://www.investing.com/news/stock-market-news/bofa-names-top-us-engineering--construction-and-industrials-stocks-5089068",
-"https://www.investing.com/news/stock-market-news/meta-launches-ai-agent-muse-in-india-5089076",
 "https://www.investing.com/news/stock-market-news/stmicroelectronics-strikes-multibilliondollar-amazon-deal-for-ai-data-centre-laser-chips-5089086",
 "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
 "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
@@ -1499,9 +1496,12 @@
 "https://bitcoinmagazine.com/news/stripes-bridge-wins-final-occ-approval-for-national-trust-bank-to-issue-stablecoins",
 "https://www.investing.com/news/stock-market-news/paychex-earnings-analysis-questions-answered-and-next-catalysts-93CH-5100917",
 "https://www.investing.com/news/stock-market-news/jfrog-stock-sentiment-and-valuation-after-an-85-rally-93CH-5100919",
-"https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920"
+"https://www.investing.com/news/stock-market-news/crowdstrikes-439b-allstock-acquisition-of-zscaler-deal-math-synergies-and-risks-93CH-5100920",
+"https://www.investing.com/news/stock-market-news/largecap-us-bank-stocks-valuations-nii-outlook-and-sector-signals-93CH-5100922",
+"https://www.investing.com/news/stock-market-news/nvidias-credit-downgrade-tightens-financing-risks-for-neoclouds-analysis-93CH-5100923",
+"https://www.investing.com/news/stock-market-news/oem-sector-outlook-sentiment-and-stock-pick-93CH-5100924"
 ],
-"last_run": 1797971464,
+"last_run": 1797972660,
 "prices_slot": "2026-12-22-19",
 "feeds_version": 3,
 "recent": [
