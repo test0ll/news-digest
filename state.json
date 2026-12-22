@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-124-5087885",
-"https://www.investing.com/news/stock-market-news/coinbase-launches-us-stock-perps-as-it-takes-on-exchange-operators-5087902",
-"https://www.investing.com/news/stock-market-news/bitcoin-as-a-market-sentiment-indicator-what-it-signals-and-where-it-falls-short-93CH-5087910",
-"https://bitcoinmagazine.com/news/strategy-mstr-admits-it-over-issued-strc",
 "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628",
 "https://www.investing.com/news/stock-market-news/sweetgreen-stock-rises-on-meta-muse-ai-ordering-integration-5087937",
 "https://www.investing.com/news/stock-market-news/poland-stocks-lower-at-close-of-trade-wig30-down-141-5087940",
@@ -1499,9 +1495,13 @@
 "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
 "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://bani.md/creditprime-aniverseaza-8-ani-in-moldova-cu-aplicari-si-plati-mai-simple/",
-"https://point.md/ru/novosti/ekonomika/zakupochnaia-tsena-gaza-dlia-moldovy-v-ianvare-mozhet-znachitel-no-snizit-sia/"
+"https://point.md/ru/novosti/ekonomika/zakupochnaia-tsena-gaza-dlia-moldovy-v-ianvare-mozhet-znachitel-no-snizit-sia/",
+"https://www.investing.com/news/economy-news/asian-shares-drift-as-us-chip-curb-sours-ai-mood-5099298",
+"https://www.investing.com/news/stock-market-news/sp-500-nasdaq-futures-slip-as-chip-exportcontrol-bill-rekindles-ai-jitters-5099842",
+"https://newsmaker.md/ru/video-skumbriya-ne-po-karmanu-moldavanam-czena-dostigla-400-leev-za-kilogramm",
+"https://www.investing.com/news/stock-market-news/exclusiveitaly-widens-vat-crackdown-to-spotify-tiktok-and-google-5099841"
 ],
-"last_run": 1797935156,
+"last_run": 1797935296,
 "prices_slot": "2026-12-22-07",
 "feeds_version": 3,
 "recent": [
