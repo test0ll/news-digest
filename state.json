@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/us-regulators-tell-congress-consumers-money-is-safe-amid-rising-cyber-risks-5088064",
-"https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
 "https://www.investing.com/news/stock-market-news/jabil-lennar-toro-and-more-set-to-report-earnings-wednesday-93CH-5088080",
 "https://www.investing.com/news/stock-market-news/retail-sales-pmis-and-oil-inventories-among-key-economic-data-due-wednesday-93CH-5088081",
 "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1499,9 +1497,11 @@
 "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
 "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/yuzhnaya-koreya-podgotovit-pravila-dlya-transgranichnyh-stejblkoinov",
-"https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what"
+"https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what",
+"https://www.investing.com/news/stock-market-news/nvidia-asml-adrs-drop-premarket-gilead-sciences-jumps-5100201",
+"https://www.investing.com/news/stock-market-news/jefferies-cuts-targets-on-luxury-stocks-amid-weakening-demand-5100242"
 ],
-"last_run": 1797945240,
+"last_run": 1797946079,
 "prices_slot": "2026-12-22-07",
 "feeds_version": 3,
 "recent": [
