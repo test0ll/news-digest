@@ -1,14 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl-5088740",
-"https://www.investing.com/news/stock-market-news/213-banked-in-2026-your-next-winning-ai-stock-picks-await-5088741",
-"https://www.investing.com/news/economy-news/dollarholds-groundas-traders-brace-for-more-rate-rises-5088739",
-"https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5088780",
-"https://cryptoslate.com/tether-has-frozen-7-2-billion-in-usdt-but-how-much-has-reached-victims/",
-"https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-"https://www.theblock.co/news/regulation/2026-12-15-kalshi-settles-michigan-contempt-motion-455716",
-"https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-"https://www.investing.com/news/stock-market-news/us-commerce-sec-lutnick-defends-nvidia-chips-enforcement-ahead-of-senate-hearing-5088862",
 "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
 "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-fall-on-report-of-imperial-brands-rejecting-takeover-bid-5088891",
 "https://www.investing.com/news/economy-news/goldman-sachs-shifts-fed-rate-hike-forecast-to-january-after-williams-remarks-5088892",
@@ -1499,13 +1490,21 @@
 "https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
 "https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
 "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-"https://point.md/ru/novosti/ekonomika/za-rastamozhku-nedorogikh-posylok-v-moldove-prikhoditsia-platit-bolee-100-leev/"
+"https://point.md/ru/novosti/ekonomika/za-rastamozhku-nedorogikh-posylok-v-moldove-prikhoditsia-platit-bolee-100-leev/",
+"https://www.investing.com/news/stock-market-news/why-is-micron-technology-stock-sliding-today-93CH-5100702",
+"https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-084-5100703",
+"https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-045-5100704",
+"https://www.investing.com/news/stock-market-news/why-is-oracle-stock-sliding-today-93CH-5100705",
+"https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
+"https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
+"https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
+"https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722",
+"https://bitcoinmagazine.com/news/kbw-downgrades-coinbase-coin-on"
 ],
-"last_run": 1797960006,
+"last_run": 1797960306,
 "prices_slot": "2026-12-22-19",
 "feeds_version": 3,
 "recent": [
-"Nike отчиталась за второй фискальный квартал с выручкой ниже оценок аналитиков. Слабость в Китае тормозит восстановление компании.",
 "Индекс Dow Jones Industrial Average вырос на 2,21% по итогам торгов в США.",
 "Block, компания Джека Дорси, выплатит почти $1 млрд из-за провалов контроля против отмывания денег в Cash App. Прокуроры заявляют, что компания намеренно ослабила такие проверки, и через приложение го",
 "FDA одобрило препарат Glemway от Novo Nordisk, инъекцию нового поколения от ожирения. Акции компании растут.",
@@ -1544,7 +1543,8 @@
 "Ведущие брокерские компании Уолл-стрит ожидают, что ФРС повысит процентные ставки в 2027 году, так как инфляция сохраняется.",
 "Биткоин торгуется near $45 100 утром во вторник после падения до $44 586,90 в 1:42 по восточному времени. Цена на 46% ниже уровня от 1 октября, квартал может стать худшим с 2022 года.",
 "Nvidia прорабатывает план преемственности руководства и создаёт временную команду операционного управления. Об этом рассказал Дженсен Хуанг в первом подкасте после начала своего скандала.",
-"S&P понизило кредитный рейтинг Nvidia из-за возможных нарушений экспортного контроля и текущих расследований. Агентство отмечает, что бизнес и финансовые показатели компании остаются сильными."
+"S&P понизило кредитный рейтинг Nvidia из-за возможных нарушений экспортного контроля и текущих расследований. Агентство отмечает, что бизнес и финансовые показатели компании остаются сильными.",
+"Аналитики KBW понизили рейтинг акций Coinbase до «market perform» с «outperform» и снизили целевую цену до $104 с $221 на фоне «криптографической неопределённости». Bullish повышен, целевая цена BitGo"
 ],
 "premarket_slot": "2026-12-22"
 }
