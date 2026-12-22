@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://cryptoslate.com/bitcoin-fell-below-44000-while-nasdaqs-ibit-options-were-closed/",
-"https://www.investing.com/news/stock-market-news/why-is-cerebras-systems-stock-rallying-today-93CH-5087791",
-"https://www.investing.com/news/stock-market-news/why-is-shopify-stock-climbing-today-93CH-5087793",
-"https://www.investing.com/news/stock-market-news/why-is-cisco-systems-stock-sliding-today-93CH-5087795",
-"https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-climbing-today-93CH-5087806",
 "https://www.investing.com/news/stock-market-news/why-is-meta-platforms-stock-climbing-today-93CH-5087812",
 "https://point.md/ru/novosti/obschestvo/minoborony-pri-kontraktnoi-armii-80-oboronnogo-biudzheta-uidet-na-zarplaty/",
 "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499",
@@ -1499,13 +1494,17 @@
 "https://www.investing.com/news/stock-market-news/why-is-tritax-big-box-reit-stock-rallying-today-93CH-5099686",
 "https://www.investing.com/news/stock-market-news/why-is-west-international-stock-surging-today-93CH-5099701",
 "https://bani.md/razboiul-din-marea-neagra-scumpeste-focul-din-sobele-moldovenilor-tona-de-carbune-a-ajuns-la-12-mii-de-lei/",
-"https://point.md/ru/novosti/politika/sandu-vysokie-tseny-problema-no-bylo-by-khuzhe-esli-b-rossiia-ostavila-nas-bez-gaza-i-sveta/"
+"https://point.md/ru/novosti/politika/sandu-vysokie-tseny-problema-no-bylo-by-khuzhe-esli-b-rossiia-ostavila-nas-bez-gaza-i-sveta/",
+"https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-after-us-house-passes-sweeping-exportcontrol-bill-5099703",
+"https://www.investing.com/news/stock-market-news/why-is-toivo-stock-sliding-today-93CH-5099733",
+"https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735",
+"https://www.investing.com/news/stock-market-news/why-is-sig-stock-rallying-today-93CH-5099739",
+"https://www.investing.com/news/economy-news/factboxwall-st-brokerages-expect-fed-to-raise-rates-in-2027-as-inflation-persists-5099741"
 ],
-"last_run": 1797930379,
+"last_run": 1797930914,
 "prices_slot": "2026-12-22-07",
 "feeds_version": 3,
 "recent": [
-"Акции Nvidia растут после заявления министра торговли США Лютника в защиту ограничений на экспорт чипов в Китай.",
 "Биткоин поднялся выше $46 000, в 13:15 по восточному времени достигнув $46 444,44. Акции Strategy (MSTR) и Strive (ASST) выросли примерно на 10%, индекс S&P 500 — на 2,8% на фоне ралли акций производи",
 "Трамп заявил, что «ПОКА РАЗОЧАРОВАН» председателем ФРС Уоршем. По его словам, снижение ставок может помочь погасить долг. — Трамп",
 "Micron отчиталась о квартале лучше ожиданий: выручка выросла более чем в четыре раза на фоне спроса на ИИ и роста цен на память.",
@@ -1544,7 +1543,8 @@
 "Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд.",
 "Конгресс США принял законопроект об ужесточении экспортного контроля за ИИ-чипами и инструментами. Документ направлен на подпись Трампу.",
 "ФРС оставила надбавки к капиталу JPMorgan и Bank of America без изменений до 2027 года.",
-"Держатели биткоина переместили 1,6 млн BTC с адресов, где открыты публичные ключи, сообщает Glassnode. Coinbase заявила, что 92% хранимых биткоинов соответствуют её критериям безопасности кошельков."
+"Держатели биткоина переместили 1,6 млн BTC с адресов, где открыты публичные ключи, сообщает Glassnode. Coinbase заявила, что 92% хранимых биткоинов соответствуют её критериям безопасности кошельков.",
+"Ведущие брокерские компании Уолл-стрит ожидают, что ФРС повысит процентные ставки в 2027 году, так как инфляция сохраняется."
 ],
 "premarket_slot": "2026-12-21"
 }
