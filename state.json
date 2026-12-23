@@ -1,11 +1,5 @@
 {
 "seen": [
-"https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
-"https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw",
-"https://www.investing.com/news/stock-market-news/nvidia-shifts-some-vp-duties-while-kimberly-powell-is-on-leave-bloomberg-news-reports-5090575",
-"https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-"https://www.investing.com/news/economy-news/bank-of-america-others-to-pay-408-million-to-us-cities-in-municipal-bonds-case-5090711",
-"https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
 "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.investing.com/news/stock-market-news/why-is-caredx-stock-surging-today-93CH-5090726",
 "https://www.investing.com/news/stock-market-news/why-is-agomab-therapeutics-stock-surging-today-93CH-5090727",
@@ -1499,9 +1493,15 @@
 "https://www.investing.com/news/stock-market-news/belgium-stocks-higher-at-close-of-trade-bel-20-up-117-5102675",
 "https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-107-5102677",
 "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin"
+"https://bitcoinmagazine.com/news/morgan-stanley-strategist-says-bitcoin",
+"https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-144-5102680",
+"https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-099-5102681",
+"https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-065-5102682",
+"https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-141-5102683",
+"https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-085-5102684",
+"https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-094-5102686"
 ],
-"last_run": 1798046270,
+"last_run": 1798046807,
 "prices_slot": "2026-12-23-19",
 "feeds_version": 3,
 "recent": [
