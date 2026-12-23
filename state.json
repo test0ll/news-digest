@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/india-stocks-lower-at-close-of-trade-nifty-50-down-097-5089422",
 "https://www.investing.com/news/stock-market-news/why-is-applovin-stock-climbing-today-93CH-5089427",
 "https://www.investing.com/news/stock-market-news/why-is-valero-energy-stock-gaining-today-93CH-5089428",
 "https://www.investing.com/news/stock-market-news/why-is-cummins-stock-gaining-today-93CH-5089429",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952",
 "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-088-5101955",
 "https://point.md/ru/novosti/ekonomika/ebrr-ekonomika-moldovy-zamedliaetsia-kommunal-nye-platezhi-mogut-vyrasti-v-2027-godu/",
-"https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621"
+"https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621",
+"https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
 ],
-"last_run": 1798005618,
+"last_run": 1798005760,
 "prices_slot": "2026-12-23-07",
 "feeds_version": 3,
 "recent": [
-"Nvidia требует от облачных провайдеров сообщать о известных или предполагаемых нарушениях экспортного контроля, следует из документов, с которыми ознакомился CNBC.",
 "Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов.",
 "Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал ",
 "Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос",
@@ -1544,7 +1543,8 @@
 "CrowdStrike приобретает Zscaler за $43,9 млрд, оплата полностью акциями. В материале разбираются расчёт сделки, синергия и риски.",
 "Чипы Nvidia обнаружены в иранских дронах, которые атакуют силы США, сообщает The New York Times.",
 "Биткоин вырос с $45 502 до более $48 000 между 15:24 и 17:00 по восточному времени. Трейдеры связывают ралли с заметками о криптографии для квантовой защиты, которые написал Claude от Anthropic.",
-"Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю."
+"Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю.",
+"Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ»."
 ],
 "premarket_slot": "2026-12-22"
 }
