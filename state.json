@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://newsmaker.md/ru/glava-byuro-goskanczelyarii-v-komrate-ushel-v-otstavku-chernev-prizyval-boikotirovat-vybory-iz-za-pravil-o-rumynskom-yazyke",
 "https://www.investing.com/news/stock-market-news/why-is-jabil-stock-surging-today-93CH-5089952",
 "https://www.investing.com/news/stock-market-news/how-much-does-oracle-actually-depend-on-nvidia-5089978",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/belgiums-december-2026-inflation-rises-to-515-93CH-5102069",
 "https://www.investing.com/news/stock-market-news/raymond-james-sees-improving-european-airline-pricing-environment-favours-this-st-5102067",
 "https://www.investing.com/news/economy-news/us-stock-futures-steady-before-inflation-data-ai-worries-in-focus-5102071",
-"https://forklog.com/news/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut"
+"https://forklog.com/news/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut",
+"https://forklog.com/v-ukraine-podpisali-zakon-o-regulirovanii-kriptovalyut"
 ],
-"last_run": 1798024472,
+"last_run": 1798024607,
 "prices_slot": "2026-12-23-07",
 "feeds_version": 3,
 "recent": [
