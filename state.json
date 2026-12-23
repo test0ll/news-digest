@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/meta-launches-teen-safety-controls-for-instagram-facebook-in-us-5090114",
 "https://www.investing.com/news/stock-market-news/databricks-raises-4-billion-at-236-billion-valuation-as-revenue-surges-5090122",
 "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
 "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
@@ -1499,9 +1498,10 @@
 "https://point.md/ru/novosti/ekonomika/tofilat-o-tsenakh-na-gaz-v-rumynii-i-ukraine-oni-dobyvaiut-sobstvennyi-gaz/",
 "https://www.investing.com/news/stock-market-news/morgan-stanley-downgrades-reckitt-after-profit-warning-5102193",
 "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
-"https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/the-s-p-500-winning-streak-was-snapped-heres-why-309-stocks-tell-a-different-story-152b2b96?mod=mw_rss_topstories",
+"https://forklog.com/audc-izuchit-vypusk-stejblkoinov-s-postkvantovoj-zashhitoj"
 ],
-"last_run": 1798027675,
+"last_run": 1798028071,
 "prices_slot": "2026-12-23-07",
 "feeds_version": 3,
 "recent": [
