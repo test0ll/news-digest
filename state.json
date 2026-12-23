@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/more-than-80-crypto-firms-jointly-commit-to-developing-postquantum-security-measures-5090500",
 "https://www.investing.com/news/stock-market-news/lam-research-texas-instruments-among-market-cap-stock-movers-on-wednesday-93CH-5090518",
 "https://www.investing.com/news/stock-market-news/why-is-strategy-stock-sliding-to-a-new-52week-low-today-93CH-5090521",
 "https://www.investing.com/news/stock-market-news/why-is-sealsq-stock-plunging-today-93CH-5090524",
@@ -1499,9 +1498,10 @@
 "https://www.investing.com/news/stock-market-news/wall-st-opens-subdued-after-inflation-data-ai-worries-linger-5102520",
 "https://www.investing.com/news/stock-market-news/why-is-ondas-stock-rallying-today-93CH-5102524",
 "https://forklog.com/news/v-glassnode-otsenili-perspektivy-vosstanovleniya-bitkoina-posle-obvala",
-"https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/"
+"https://cryptoslate.com/bitcoins-january-futures-premium-was-just-71-before-borrowing-costs/",
+"https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647"
 ],
-"last_run": 1798037586,
+"last_run": 1798037853,
 "prices_slot": "2026-12-23-07",
 "feeds_version": 3,
 "recent": [
