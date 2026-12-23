@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/analysisroundtheclock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia-5089434",
 "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
 "https://forklog.com/galaxy-research-obem-peremeshhenij-bitkoinov-posle-15-let-bezdejstviya-dostig-rekorda",
 "https://www.investing.com/news/stock-market-news/ad-stocks-drag-european-media-shares-lower-as-ai-clouds-outlook-5089464",
@@ -1499,13 +1498,13 @@
 "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
 "https://forklog.com/news/bitkoin-priblizilsya-k-50-000-na-fone-publikatsii-kriptograficheskih-zametok-claude",
 "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-341-5101961",
-"https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965"
+"https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5101965",
+"https://forklog.com/ottok-iz-bitkoin-etf-v-ssha-s-oktyabrya-2025-goda-dostig-14-mlrd"
 ],
-"last_run": 1798007222,
+"last_run": 1798007628,
 "prices_slot": "2026-12-23-07",
 "feeds_version": 3,
 "recent": [
-"Anthropic войдёт в индекс Nasdaq-100. По данным CNBC, акции могут вырасти, несмотря на истечение сроков блокировки и продажи со стороны хедж-фондов.",
 "Биткоин-ETF за шесть дней потеряли $1,15 млрд, а эфирные ETF привлекли новый капитал. ETHA от BlackRock получил почти весь чистый приток в эфирные ETF в четверг, а биткоин-фонд BlackRock зафиксировал ",
 "Аналитики JPMorgan: позиционирование по биткоину достигло рекордных медвежьих уровней на фоне страхов из-за квантовых вычислений. Reuters сообщает, что Джейми Даймон поставил банку цель перейти на пос",
 "Биткоин упал ниже $44 000 и достиг $43 773,67 к 8:36 по восточному времени в пятницу, это минимум с вечера среды. Акции Micron упали на 6,7% в премаркете после отчёта, Strategy и Strive снизились боле",
@@ -1544,7 +1543,8 @@
 "Чипы Nvidia обнаружены в иранских дронах, которые атакуют силы США, сообщает The New York Times.",
 "Биткоин вырос с $45 502 до более $48 000 между 15:24 и 17:00 по восточному времени. Трейдеры связывают ралли с заметками о криптографии для квантовой защиты, которые написал Claude от Anthropic.",
 "Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю.",
-"Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ»."
+"Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ».",
+"Средний инвестор американских спотовых биткоин-ETF в убытке около 40%. С октября 2025 года из фондов вывели $14 млрд, запасы сократились примерно на 15% от пика — до 1,15 млн BTC (около $52 млрд), по "
 ],
 "premarket_slot": "2026-12-22"
 }
