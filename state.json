@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/uk-stocks-lower-at-close-of-trade-investingcom-united-kingdom-100-down-104-5090635",
-"https://cryptoslate.com/why-a-faster-theoretical-attack-on-bitcoin-keys-still-falls-short/",
 "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
 "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
 "https://www.investing.com/news/stock-market-news/carlsbergs-india-unit-draws-sbi-blackrock-as-investors-in-1197-million-ipo-anchor-book-5090669",
@@ -1499,13 +1497,14 @@
 "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-099-5102641",
 "https://www.investing.com/news/stock-market-news/why-is-mimedx-stock-surging-today-93CH-5102642",
 "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-"https://point.md/ru/novosti/politika/stamate-podorozhanie-kreditov-prima-casa-mozhet-sprovotsirovat-emigratsiiu/"
+"https://point.md/ru/novosti/politika/stamate-podorozhanie-kreditov-prima-casa-mozhet-sprovotsirovat-emigratsiiu/",
+"https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+"https://cryptoslate.com/france-offers-bitcoin-holders-lower-tax-penalties-but-wants-their-wallet-histories/"
 ],
-"last_run": 1798045048,
-"prices_slot": "2026-12-23-07",
+"last_run": 1798045328,
+"prices_slot": "2026-12-23-19",
 "feeds_version": 3,
 "recent": [
-"SEC отменяет десятилетиями действовавшее правило торговли акциями в рамках масштабной реформы рынка.",
 "С 1 января 2027 года новые федеральные налоговые правила обяжут криптобиржи удерживать 24% от выручки при продаже биткоина у части клиентов, даже если продажа идёт с убытком. Coinbase может ограничить",
 "Сенат США одобрил законопроект об экспортном контроле на фоне опасений, связанных с Nvidia.",
 "Биткоин опустился ниже $46 000 после недельного оттока $900 млн из биткоин-ETF. Эфирные ETF завершили серию из 11 недель оттоков. Инвесторы ждут данных по инфляции в США и экспирации опционов на битко",
@@ -1544,7 +1543,8 @@
 "Ценовой индикатор, на который ориентируется ФРС, в ноябре показал устойчивую инфляцию без учёта нефти. Подешевевший бензин немного смягчил картину, но США движутся к самой высокой инфляции за четыре г",
 "Altria и Japan Tobacco выставили окончательное предложение о поглощении Imperial Brands. Срок по сделке близится.",
 "Месячная инфляция в США в ноябре замедлилась, как и ожидалось.",
-"Акции MediciNova упали на 70% после того, как испытание препарата от «боковой амиотрофический склероз» не достигло ключевой цели."
+"Акции MediciNova упали на 70% после того, как испытание препарата от «боковой амиотрофический склероз» не достигло ключевой цели.",
+"Акции производителей редкоземельных металлов выросли на сообщениях, что Китай может ограничить экспорт критически важных минералов. Это ответ на ограничения США на продажу чипов и угроза новой торгово"
 ],
 "premarket_slot": "2026-12-23"
 }
