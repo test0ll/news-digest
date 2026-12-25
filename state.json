@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/aebi-schmidt-stock-rises-on-10m-norway-rail-snow-blower-order-5093115",
-"https://www.investing.com/news/stock-market-news/ondas-stock-rises-as-cyberhawk-wins-faa-waiver-for-4-drones-per-pilot-5093118",
 "https://www.investing.com/news/stock-market-news/spx-technologies-stock-rises-after-61m-aries-industries-acquisition-5093125",
 "https://www.investing.com/news/stock-market-news/webull-stock-rises-after-adding-realtime-x-posts-to-platform-5093128",
 "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
@@ -1499,9 +1497,11 @@
 "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-082-5104103",
 "https://cryptoslate.com/bitcoin-could-cut-its-quantum-exposure-by-27-without-touching-its-oldest-coins/",
-"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cryptoslate.com/coinbase-suffers-85-million-christmas-day-exploit-as-crypto-thefts-approach-9-billion-in-2026/",
+"https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061"
 ],
-"last_run": 1798221988,
+"last_run": 1798225344,
 "prices_slot": "2026-12-25-19",
 "feeds_version": 3,
 "recent": [
