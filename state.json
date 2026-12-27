@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://bitcoinmagazine.com/markets/bitcoin-price-soars-above-46000",
 "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
 "https://www.investing.com/news/stock-market-news/why-is-agility-robotics-stock-surging-today-93CH-5093330",
 "https://www.investing.com/news/stock-market-news/why-is-galaxy-digital-stock-surging-today-93CH-5093337",
@@ -1499,9 +1498,10 @@
 "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cryptoslate.com/lido-is-moving-259596-eth-after-a-security-incident-who-covers-missed-rewards/",
 "https://forklog.com/news/top-menedzher-coinbase-proveril-odnu-iz-starejshih-zatsepok-v-poiskah-satoshi-nakamoto",
-"https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193"
+"https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-066-5104193",
+"https://cryptoslate.com/why-grayscales-bitcoin-etfs-showed-premiums-above-2-on-christmas-eve/"
 ],
-"last_run": 1798376735,
+"last_run": 1798376868,
 "prices_slot": "2026-12-27-07",
 "feeds_version": 3,
 "recent": [
