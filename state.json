@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/lennar-earnings-analysis-questions-answered-and-next-catalysts-93CH-5093411",
 "https://www.investing.com/news/stock-market-news/micron-earnings-preview-key-levels-guidance-bar-and-memory-market-signals-93CH-5093414",
 "https://www.investing.com/news/stock-market-news/nike-fiscal-q2-earnings-outlook-low-bar-high-stakes-for-recovery-signals-93CH-5093415",
 "https://www.investing.com/news/economy-news/trump-disappointed-so-far-with-feds-warsh-says-rate-cuts-could-help-pay-down-debt-5093430",
@@ -1499,13 +1498,13 @@
 "https://cryptoslate.com/nine-major-altcoins-rallied-during-christmas-week-but-bitcoin-beat-seven-of-them/",
 "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
 "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-unchanged-5104211",
-"https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213"
+"https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks-5104213",
+"https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214"
 ],
-"last_run": 1798408020,
+"last_run": 1798410359,
 "prices_slot": "2026-12-27-19",
 "feeds_version": 3,
 "recent": [
-"Палата представителей США голосует за пакет экспортного контроля, который ограничит доступ иностранных держателей к ИИ-чипам. Ранее его одобрил Сенат.",
 "Акции AST SpaceMobile (ASTS) растут на фоне совместной компании AT&T, Verizon и T-Mobile, которая объединяется с AST SpaceMobile. Компания считается главным конкурентом SpaceX на рынке спутниковых тех",
 "Биткоин снижается к $45 000 на фоне роста цен на нефть из-за напряжённости с Ираном. Иран пообещал прорвать военно-морскую блокаду США. Инвесторы закладывают в цены очередное повышение ставки ФРС в ян",
 "Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд.",
@@ -1544,7 +1543,8 @@
 "Спотовые биткоин-ETF в США за укороченную неделю получили чистый приток $7,6 млн после оттока почти $294 млн в понедельник и вторник. В заголовке указан приток $282 млн в сочельник.",
 "Coinbase подтвердила взлом в Рождество: ошибка в обработке депозитов привела к краже корпоративных средств. По словам компании, злоумышленники не получили доступа к её системам и аккаунтам клиентов, с",
 "Оператор Lido Launchnodes выводит валидаторы Ethereum после взлома системы безопасности. По оценке onchain-анализа, на валидаторах с $289 млн в эфире работа остановилась за два дня до того, как Lido р",
-"Хакеры из КНДР взломали компьютеры двух руководителей Binance, после чего другая группа похитила $6,3 млрд, сообщает WSJ. Хакеры также получили доступ к данным инвесторов, основателей и сотрудников др"
+"Хакеры из КНДР взломали компьютеры двух руководителей Binance, после чего другая группа похитила $6,3 млрд, сообщает WSJ. Хакеры также получили доступ к данным инвесторов, основателей и сотрудников др",
+"Трамп заявил, что не подпишет законопроект об ограничении экспорта ИИ-чипов в Китай, но позволит ему стать законом без своей подписи."
 ],
 "premarket_slot": "2026-12-25"
 }
