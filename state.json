@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-spotify-stock-sliding-today-93CH-5093349",
-"https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack",
 "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://www.investing.com/news/stock-market-news/canadian-yields-surge-as-traders-dump-bonds-and-flock-to-stocks-5093375",
 "https://www.investing.com/news/stock-market-news/meta-plans-enterprise-version-of-muse-ai-assistant-in-first-half-of-2027-the-information-reports-5093381",
@@ -1499,9 +1497,11 @@
 "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
 "https://point.md/ru/novosti/politika/kabmin-planiruet-sokratit-shtat-v-naoz-nalogovoi-sluzhbe-i-drugikh-uchrezhdeniiakh/",
 "https://point.md/ru/novosti/ekonomika/na-arendu-zhil-ia-dlia-deputatov-potratili-pochti-5-mln-leev-pri-nalichii-pustykh-kvartir/",
-"https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+"https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+"https://cryptoslate.com/tokenized-gold-kept-trading-over-christmas-as-the-price-gap-between-tether-and-paxos-widened-61/"
 ],
-"last_run": 1798380159,
+"last_run": 1798383975,
 "prices_slot": "2026-12-27-07",
 "feeds_version": 3,
 "recent": [
