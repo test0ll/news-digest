@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://cryptoslate.com/japans-interest-rates-hit-1-5-but-bitcoins-bigger-risk-could-be-a-stronger-yen/",
-"https://bani.md/rusia-prinsa-in-capcana-inflatiei-banca-centrala-mentine-dobanda-la-14-si-avertizeaza-ca-ar-putea-sa-o-majoreze/",
-"https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
 "https://www.investing.com/news/economy-news/wall-street-brokerages-shift-boe-rate-hike-bets-to-february-5094938",
 "https://bani.md/visul-lui-bolea-circula-pe-sine-de-aur-noua-cale-ferata-ungheni-chisinau-ar-costa-aproape-14-miliarde-de-lei/",
 "https://www.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5094930",
@@ -1499,9 +1496,12 @@
 "https://www.investing.com/news/stock-market-news/conduent-stock-surges-on-225m-receivables-facility-deal-5104827",
 "https://ipn.md/ru/gagauziya-perejdyot-na-vremennyj-byudzhet-poskolku-byudzhet-na-2027-god-ne-byl-utverzhdyon/",
 "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
-"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit"
+"https://bitcoinmagazine.com/news/coinbase-coin-confirms-christmas-exploit",
+"https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-065-5104835",
+"https://www.investing.com/news/stock-market-news/israel-stocks-lower-at-close-of-trade-ta-35-down-032-5104836",
+"https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-054-5104837"
 ],
-"last_run": 1798473878,
+"last_run": 1798474014,
 "prices_slot": "2026-12-28-07",
 "feeds_version": 3,
 "recent": [
