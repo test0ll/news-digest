@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
 "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
 "https://cryptoslate.com/sec-proposal-gives-wall-street-a-980000-reason-to-favor-one-stablecoin-over-another/",
 "https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-155-5093570",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222",
 "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
 "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5104228"
+"https://www.investing.com/news/economy-news/investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year-5104228",
+"https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
 ],
-"last_run": 1798422379,
+"last_run": 1798425221,
 "prices_slot": "2026-12-27-19",
 "feeds_version": 3,
 "recent": [
-"Акции AST SpaceMobile (ASTS) растут на фоне совместной компании AT&T, Verizon и T-Mobile, которая объединяется с AST SpaceMobile. Компания считается главным конкурентом SpaceX на рынке спутниковых тех",
 "Биткоин снижается к $45 000 на фоне роста цен на нефть из-за напряжённости с Ираном. Иран пообещал прорвать военно-морскую блокаду США. Инвесторы закладывают в цены очередное повышение ставки ФРС в ян",
 "Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд.",
 "Конгресс США принял законопроект об ужесточении экспортного контроля за ИИ-чипами и инструментами. Документ направлен на подпись Трампу.",
@@ -1544,7 +1543,8 @@
 "Coinbase подтвердила взлом в Рождество: ошибка в обработке депозитов привела к краже корпоративных средств. По словам компании, злоумышленники не получили доступа к её системам и аккаунтам клиентов, с",
 "Оператор Lido Launchnodes выводит валидаторы Ethereum после взлома системы безопасности. По оценке onchain-анализа, на валидаторах с $289 млн в эфире работа остановилась за два дня до того, как Lido р",
 "Хакеры из КНДР взломали компьютеры двух руководителей Binance, после чего другая группа похитила $6,3 млрд, сообщает WSJ. Хакеры также получили доступ к данным инвесторов, основателей и сотрудников др",
-"Трамп заявил, что не подпишет законопроект об ограничении экспорта ИИ-чипов в Китай, но позволит ему стать законом без своей подписи."
+"Трамп заявил, что не подпишет законопроект об ограничении экспорта ИИ-чипов в Китай, но позволит ему стать законом без своей подписи.",
+"Трамп призывает снизить ставки: «ФРС, А НЕ КИТАЙ, РОССИЯ ИЛИ КТО-ЛИБО ДРУГОЙ, — НАШ ГЛАВНЫЙ И САМЫЙ ОПАСНЫЙ ВРАГ». — Трамп"
 ],
 "premarket_slot": "2026-12-25"
 }
