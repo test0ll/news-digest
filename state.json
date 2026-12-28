@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-fuelcell-energy-stock-sliding-today-93CH-5095218",
-"https://www.investing.com/news/stock-market-news/ondas-stock-rises-after-subsidiary-wins-500m-army-drone-contract-93CH-5095225",
-"https://www.investing.com/news/stock-market-news/why-is-palo-alto-networks-stock-surging-today-93CH-5095244",
-"https://www.investing.com/news/stock-market-news/why-is-tesla-stock-rallying-today-93CH-5095247",
 "https://cryptoslate.com/bitcoin-needs-to-reclaim-45250-for-some-efficient-miners-to-cover-electricity-costs/",
 "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
 "https://forklog.com/news/v-jpmorgan-zafiksirovali-krajne-medvezhe-pozitsionirovanie-po-bitkoinu",
@@ -1499,9 +1495,13 @@
 "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://cryptoslate.com/coinbase-closes-third-solana-transfer-alert-since-christmas-day/",
 "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-186-5105132"
+"https://www.investing.com/news/stock-market-news/russia-stocks-lower-at-close-of-trade-moex-russia-index-down-186-5105132",
+"https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-057-5105144",
+"https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-001-5105159",
+"https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-047-5105179",
+"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-011-5105189"
 ],
-"last_run": 1798493195,
+"last_run": 1798494371,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
