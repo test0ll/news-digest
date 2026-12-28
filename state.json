@@ -1,8 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/trading-day-nvidia-supercharges-wall-street-surge-5093771",
-"https://www.investing.com/news/stock-market-news/spinnova-delays-us-ipo-and-nasdaq-dual-listing-to-early-2027-432SI-5093732",
-"https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
 "https://cryptoslate.com/solanas-inflation-overhaul-could-cut-staking-issuance-rewards-by-22-over-three-years/",
 "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
 "https://www.investing.com/news/stock-market-news/laris-growth-acquisition-corp-prices-150m-ipo-on-nasdaq-432SI-5093811",
@@ -1499,13 +1496,15 @@
 "https://point.md/ru/novosti/ekonomika/v-moldove-dolia-uiazvimykh-potrebitelei-energii-vtroe-vyshe-chem-v-kosovo/",
 "https://point.md/ru/novosti/ekonomika/schetnaia-palata-bor-ba-s-bednost-iu-v-moldove-ne-dostigla-tselei/",
 "https://www.investing.com/news/stock-market-news/taiwan-stocks-lower-at-close-of-trade-taiwan-weighted-down-034-5104253",
-"https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264"
+"https://www.investing.com/news/stock-market-news/singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips-5104264",
+"https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
+"https://mf.gov.md/ro/content/comunicat-privind-rezultatele-licita%C8%9Biei-din-13012026",
+"https://point.md/ru/novosti/obschestvo/v-moldove-sozdaiut-iskusstvennyi-defitsit-grechki-i-vzvinchivaiut-tseny/"
 ],
-"last_run": 1798439222,
+"last_run": 1798441441,
 "prices_slot": "2026-12-28-07",
 "feeds_version": 3,
 "recent": [
-"Биткоин снижается к $45 000 на фоне роста цен на нефть из-за напряжённости с Ираном. Иран пообещал прорвать военно-морскую блокаду США. Инвесторы закладывают в цены очередное повышение ставки ФРС в ян",
 "Сенатор Уоррен призвала Минюст США проверить сделку Nvidia по покупке Hugging Face на $13 млрд.",
 "Конгресс США принял законопроект об ужесточении экспортного контроля за ИИ-чипами и инструментами. Документ направлен на подпись Трампу.",
 "ФРС оставила надбавки к капиталу JPMorgan и Bank of America без изменений до 2027 года.",
@@ -1544,7 +1543,8 @@
 "Оператор Lido Launchnodes выводит валидаторы Ethereum после взлома системы безопасности. По оценке onchain-анализа, на валидаторах с $289 млн в эфире работа остановилась за два дня до того, как Lido р",
 "Хакеры из КНДР взломали компьютеры двух руководителей Binance, после чего другая группа похитила $6,3 млрд, сообщает WSJ. Хакеры также получили доступ к данным инвесторов, основателей и сотрудников др",
 "Трамп заявил, что не подпишет законопроект об ограничении экспорта ИИ-чипов в Китай, но позволит ему стать законом без своей подписи.",
-"Трамп призывает снизить ставки: «ФРС, А НЕ КИТАЙ, РОССИЯ ИЛИ КТО-ЛИБО ДРУГОЙ, — НАШ ГЛАВНЫЙ И САМЫЙ ОПАСНЫЙ ВРАГ». — Трамп"
+"Трамп призывает снизить ставки: «ФРС, А НЕ КИТАЙ, РОССИЯ ИЛИ КТО-ЛИБО ДРУГОЙ, — НАШ ГЛАВНЫЙ И САМЫЙ ОПАСНЫЙ ВРАГ». — Трамп",
+"Mt. Gox перевёл биткоины на сумму $1,66 млрд на новые кошельки после шестимесячной паузы. Получатели уже переслали BTC на другие новые адреса без истории транзакций."
 ],
 "premarket_slot": "2026-12-25"
 }
