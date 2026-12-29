@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/is-wall-street-too-bullish-for-2027-5097093",
 "https://www.investing.com/news/economy-news/us-senate-republicans-cap-judge-approvals-race-with-trumps-appeals-court-nominee-5097096",
 "https://www.investing.com/news/stock-market-news/alphabet-pays-362-million-in-eu-tax-outside-ireland-despite-100-billion-in-european-sales-5097104",
 "https://point.md/ru/novosti/ekonomika/posle-zaderzhek-zarplat-rabotniki-zhdm-stolknulis-s-problemoi-oplaty-bol-nichnykh/",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
 "https://point.md/ru/novosti/politika/aleksandr-stoianoglo-otkazalsia-ot-deputatskogo-mandata-parlament-prinial-otstavku/",
 "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-"https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories"
+"https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+"https://bitcoinmagazine.com/news/judge-halts-stock-perpetuals-at-coinbase"
 ],
-"last_run": 1798573409,
+"last_run": 1798573552,
 "prices_slot": "2026-12-29-19",
 "feeds_version": 3,
 "recent": [
-"Трамп, по сообщениям, предупредил, что законопроект об ограничении экспорта передовых ИИ-чипов в Китай может вызвать «масштабную торговую войну».",
 "По сообщениям СМИ, SpaceX Илона Маска покупает ИИ-чипы Nvidia на $250 млрд. Часть выручки Nvidia останется в США на фоне внимания к экспорту чипов в Азию. Инвесторы пока без энтузиазма.",
 "Акции компаний, которые производят ИИ-чипы, с октября потеряли до половины своей стоимости, показало исследование.",
 "Citi ожидает, что выручка Anthropic превысит $1 трлн к 2031 году. Банк поддерживает целевую цену «$185» за акцию.",
@@ -1544,7 +1543,8 @@
 "ТРАМП ЗАЯВИЛ, ЧТО У США «ПОЛНЫЙ КОНТРОЛЬ» НАД ОРМУЗСКИМ ПРОЛИВОМ. Иран ставит под сомнение готовность Вашингтона к переговорам, а с 14 декабря в районе пролива атакованы десятки судов. — Трамп",
 "Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це",
 "Акции Lifezone Metals растут после продажи доли в проекте Kabanga Nickel на $831 млн.",
-"Google сообщила в регуляторной подаче, что злоумышленник с помощью учётной записи сотрудника украл код двух популярных ИИ-моделей компании из тестовой среды на прошлой неделе."
+"Google сообщила в регуляторной подаче, что злоумышленник с помощью учётной записи сотрудника украл код двух популярных ИИ-моделей компании из тестовой среды на прошлой неделе.",
+"Судья Лорна Шофилд дала CFTC семь дней на исполнение решения и приостановила одобрение контрактов с дневным объёмом торгов выше $1 млрд. Речь о бессрочных фьючерсах на отдельные акции у Coinbase (COIN"
 ],
 "premarket_slot": "2026-12-29"
 }
