@@ -1,12 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.investing.com/news/stock-market-news/microsofts-nadella-urges-cheaper-ai-access-for-cybersecurity-defenders-5097400",
-"https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-"https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-ai-optimism-offsets-fresh-us-chipexport-curbs-5097437",
-"https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://ipn.md/ru/mozhet-li-respublika-moldova-vstupit-v-es-ranshe-ukrainy-stavki-na-razedinenie-op-ed-anatola-czeranu/",
-"https://www.investing.com/news/stock-market-news/why-is-dr-reddys-laboratories-stock-sliding-today-93CH-5097465",
 "https://www.investing.com/news/stock-market-news/why-is-adani-enterprises-stock-sliding-today-93CH-5097466",
 "https://point.md/ru/novosti/ekonomika/ekonomist-o-povyshenii-zarplat-deputaty-zazhivut-luchshe-no-ne-obychnye-grazhdane/",
 "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469",
@@ -1499,9 +1492,16 @@
 "https://www.investing.com/news/stock-market-news/cinemark-vs-amc-outlook-and-fundamentals-for-movie-theater-stocks-93CH-5106471",
 "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
 "https://www.investing.com/news/stock-market-news/meta-ai-chief-said-ai-will-be-better-than-humans-contradicted-zuckerberg--nyt-5106493",
-"https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html"
+"https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+"https://www.investing.com/news/stock-market-news/russia-stocks-higher-at-close-of-trade-moex-russia-index-up-038-5106552",
+"https://www.investing.com/news/stock-market-news/colombia-stocks-lower-at-close-of-trade-colcap-down-037-5106569",
+"https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-074-5106575",
+"https://www.investing.com/news/stock-market-news/canada-stocks-higher-at-close-of-trade-sptsx-composite-up-021-5106591",
+"https://www.investing.com/news/stock-market-news/mexico-stocks-lower-at-close-of-trade-spbmv-ipc-down-029-5106608",
+"https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-005-5106612",
+"https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
 ],
-"last_run": 1798580021,
+"last_run": 1798580294,
 "prices_slot": "2026-12-29-19",
 "feeds_version": 3,
 "recent": [
