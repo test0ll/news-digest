@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203",
-"https://www.investing.com/news/stock-market-news/lifemd-stock-rises-after-adding-novos-glemway-to-its-platform-5095735",
-"https://www.investing.com/news/stock-market-news/diagonal-therapeutics-files-for-nasdaq-ipo-under-symbol-diag-5095743",
-"https://cryptoslate.com/block-estimated-suspected-unemployment-fraud-accounted-for-15-4-of-its-bitcoin-profits-in-one-quarter/",
 "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
 "https://www.investing.com/news/stock-market-news/cannabis-stocks-drop-as-dea-judge-urges-recreational-marijuana-to-remain-in-same-classification-5095897",
 "https://www.investing.com/news/stock-market-news/nvidia-board-consulted-us-national-security-officials-before-huangs-return-5095899",
@@ -1499,13 +1495,16 @@
 "https://bitcoinmagazine.com/news/putin-signs-law-making-illegal-crypto-min",
 "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://forklog.com/news/chislo-tranzaktsij-v-seti-bitkoina-vpervye-prevysilo-1-mln-za-sutki",
-"https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/"
+"https://cryptoslate.com/how-a-one-cent-move-in-blackrocks-bitcoin-etf-could-cost-jpmorgan-investors-300/",
+"https://www.investing.com/news/stock-market-news/why-is-aveanna-healthcare-stock-rallying-today-93CH-5106072",
+"https://www.investing.com/news/stock-market-news/trumps-taiwan-remarks-raise-concerns-over-us-policy-shift-5105728",
+"https://www.investing.com/news/stock-market-news/lifezone-metals-stock-rises-on-831m-kabanga-nickel-stake-sale-5106075",
+"https://www.investing.com/news/stock-market-news/monday-insider-buys-and-sells-value-plays-and-profittaking-93CH-5106087"
 ],
-"last_run": 1798553045,
+"last_run": 1798553194,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ».",
 "Средний инвестор американских спотовых биткоин-ETF в убытке около 40%. С октября 2025 года из фондов вывели $14 млрд, запасы сократились примерно на 15% от пика — до 1,15 млн BTC (около $52 млрд), по ",
 "Трамп, по сообщениям, предупредил, что законопроект об ограничении экспорта передовых ИИ-чипов в Китай может вызвать «масштабную торговую войну».",
 "По сообщениям СМИ, SpaceX Илона Маска покупает ИИ-чипы Nvidia на $250 млрд. Часть выручки Nvidia останется в США на фоне внимания к экспорту чипов в Азию. Инвесторы пока без энтузиазма.",
@@ -1544,7 +1543,8 @@
 "США расширили расследование по дверным ручкам Tesla до 3,7 млн автомобилей.",
 "Слабые аукционы казначейских облигаций США тянут вниз мировые облигационные рынки. Спрос со стороны крупных технокомпаний сталкивается с рекордным дефицитом бюджета и растущим инфляционным давлением.",
 "ТРАМП ЗАЯВИЛ, ЧТО У США «ПОЛНЫЙ КОНТРОЛЬ» НАД ОРМУЗСКИМ ПРОЛИВОМ. Иран ставит под сомнение готовность Вашингтона к переговорам, а с 14 декабря в районе пролива атакованы десятки судов. — Трамп",
-"Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це"
+"Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це",
+"Акции Lifezone Metals растут после продажи доли в проекте Kabanga Nickel на $831 млн."
 ],
 "premarket_slot": "2026-12-29"
 }
