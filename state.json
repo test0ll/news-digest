@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
 "https://cryptoslate.com/bitcoin-options-expire-16-hours-apart-this-christmas-when-does-your-hedge-end/",
 "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
 "https://cryptoslate.com/japan-could-allow-bitcoin-etfs-and-still-leave-them-out-of-nisas-growth-allowance/",
@@ -1499,13 +1498,13 @@
 "https://ipn.md/ru/2027-god-iona-i-dojny-aldya-teodorovich-konczerty-spektakli-i-vystavki-posvyashhyonnye-artistam/",
 "https://www.investing.com/news/stock-market-news/greece-stocks-higher-at-close-of-trade-athens-general-composite-up-103-5106227",
 "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-013-5106234",
-"https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-108-5106237"
+"https://www.investing.com/news/stock-market-news/norway-stocks-higher-at-close-of-trade-oslo-obx-up-108-5106237",
+"https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
 ],
-"last_run": 1798560427,
+"last_run": 1798561092,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"Средний инвестор американских спотовых биткоин-ETF в убытке около 40%. С октября 2025 года из фондов вывели $14 млрд, запасы сократились примерно на 15% от пика — до 1,15 млн BTC (около $52 млрд), по ",
 "Трамп, по сообщениям, предупредил, что законопроект об ограничении экспорта передовых ИИ-чипов в Китай может вызвать «масштабную торговую войну».",
 "По сообщениям СМИ, SpaceX Илона Маска покупает ИИ-чипы Nvidia на $250 млрд. Часть выручки Nvidia останется в США на фоне внимания к экспорту чипов в Азию. Инвесторы пока без энтузиазма.",
 "Акции компаний, которые производят ИИ-чипы, с октября потеряли до половины своей стоимости, показало исследование.",
@@ -1544,7 +1543,8 @@
 "Слабые аукционы казначейских облигаций США тянут вниз мировые облигационные рынки. Спрос со стороны крупных технокомпаний сталкивается с рекордным дефицитом бюджета и растущим инфляционным давлением.",
 "ТРАМП ЗАЯВИЛ, ЧТО У США «ПОЛНЫЙ КОНТРОЛЬ» НАД ОРМУЗСКИМ ПРОЛИВОМ. Иран ставит под сомнение готовность Вашингтона к переговорам, а с 14 декабря в районе пролива атакованы десятки судов. — Трамп",
 "Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це",
-"Акции Lifezone Metals растут после продажи доли в проекте Kabanga Nickel на $831 млн."
+"Акции Lifezone Metals растут после продажи доли в проекте Kabanga Nickel на $831 млн.",
+"Google сообщила в регуляторной подаче, что злоумышленник с помощью учётной записи сотрудника украл код двух популярных ИИ-моделей компании из тестовой среды на прошлой неделе."
 ],
 "premarket_slot": "2026-12-29"
 }
