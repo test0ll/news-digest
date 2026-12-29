@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-surging-today-93CH-5095568",
 "https://www.investing.com/news/stock-market-news/micron-earnings-analysis-questions-answered-and-next-catalysts-93CH-5095569",
 "https://www.investing.com/news/stock-market-news/carnival-corp-earnings-analysis-questions-answered-and-next-catalysts-93CH-5095570",
 "https://www.investing.com/news/stock-market-news/darden-restaurants-earnings-analysis-questions-answered-and-next-catalysts-93CH-5095571",
@@ -1499,13 +1498,13 @@
 "https://bani.md/se-schimba-socoteala-concediului-din-2028-salariatii-vor-avea-cel-putin-22-de-zile-lucratoare-de-odihna/",
 "https://www.marketwatch.com/story/wall-street-took-the-cuba-strikes-in-stride-what-would-it-take-for-a-market-shock-to-tip-the-u-s-into-recession-1e13546a?mod=mw_rss_topstories",
 "https://www.marketwatch.com/story/openai-may-lead-the-next-big-wave-of-ipos-after-a-historic-2026-on-wall-street-f078a2d0?mod=mw_rss_topstories",
-"https://forklog.com/eksperty-zapodozrili-vzlom-birzhi-brasil-bitcoin-na-4-mln"
+"https://forklog.com/eksperty-zapodozrili-vzlom-birzhi-brasil-bitcoin-na-4-mln",
+"https://www.marketwatch.com/story/how-weak-u-s-treasury-auctions-are-leading-global-bond-markets-lower-7288639a?mod=mw_rss_topstories"
 ],
-"last_run": 1798547557,
+"last_run": 1798547967,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"Чипы Nvidia обнаружены в иранских дронах, которые атакуют силы США, сообщает The New York Times.",
 "Биткоин вырос с $45 502 до более $48 000 между 15:24 и 17:00 по восточному времени. Трейдеры связывают ралли с заметками о криптографии для квантовой защиты, которые написал Claude от Anthropic.",
 "Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю.",
 "Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ».",
@@ -1544,7 +1543,8 @@
 "По заголовку, Amazon готовит кредитную сделку с Nvidia на $80 млрд, связанную с чипами. Подробностей в новости нет.",
 "Спотовые биткоин-ETF в США получили $449 млн чистого притока за три дня и продолжают рождественское восстановление. По оценке James Butterfill из CoinShares, отток в этом году составил лишь 13% от чис",
 "Предварительный ущерб от взлома Coinbase оценили в $87,56 млн. Оценку дала аналитическая компания BitOK.",
-"США расширили расследование по дверным ручкам Tesla до 3,7 млн автомобилей."
+"США расширили расследование по дверным ручкам Tesla до 3,7 млн автомобилей.",
+"Слабые аукционы казначейских облигаций США тянут вниз мировые облигационные рынки. Спрос со стороны крупных технокомпаний сталкивается с рекордным дефицитом бюджета и растущим инфляционным давлением."
 ],
 "premarket_slot": "2026-12-28"
 }
