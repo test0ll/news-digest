@@ -1,10 +1,5 @@
 {
 "seen": [
-"https://point.md/ru/novosti/ekonomika/moldova-protestiruet-novuiu-sistemu-rascheta-tseny-na-elektroenergiiu/",
-"https://www.theblock.co/news/business/2026-12-18-justin-sun-usd1-not-safe-witkoff-world-liberty-stablecoin-456171",
-"https://www.investing.com/news/stock-market-news/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts-5095448",
-"https://www.investing.com/news/stock-market-news/goldman-sachs-flags-top-us-chemicals-stocks-to-watch-in-2027-5095450",
-"https://cryptoslate.com/traders-are-shorting-blackrocks-bitcoin-etf-at-record-levels-as-its-assets-shrink-by-30-billion/",
 "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
 "https://www.investing.com/news/stock-market-news/pfizerbacked-oncology-firm-artios-pharma-files-for-us-ipo-under-symbol-ddr-5095461",
 "https://www.investing.com/news/economy-news/colombia-central-bank-seen-torn-between-rate-hold-or-hike-at-final-meeting-of-year-reuters-poll-5094229",
@@ -1499,13 +1494,17 @@
 "https://www.investing.com/news/stock-market-news/amper-stock-jumps-after-elinsa-wins-two-navantia-contracts-93CH-5105809",
 "https://ipn.md/ru/vsm-otlozhil-konkurs-po-naznacheniyu-chlena-czik/",
 "https://point.md/ru/novosti/proisshestviya/sem-ia-pogibshego-v-kishiniove-iunoshi-ne-verit-v-neschastnyi-sluchai-i-ishchet-svidetelei/",
-"https://ipn.md/ru/s-1-yanvarya-vvoditsya-6-nalog-na-sredstva-vnosimye-dlya-uchastiya-v-azartnyh-igrah/"
+"https://ipn.md/ru/s-1-yanvarya-vvoditsya-6-nalog-na-sredstva-vnosimye-dlya-uchastiya-v-azartnyh-igrah/",
+"https://www.investing.com/news/stock-market-news/why-is-ionq-stock-surging-today-93CH-5105813",
+"https://www.investing.com/news/stock-market-news/why-is-amper-stock-rallying-today-93CH-5105814",
+"https://www.investing.com/news/stock-market-news/why-is-irce-stock-sliding-today-93CH-5105815",
+"https://www.investing.com/news/stock-market-news/indonesia-stocks-lower-at-close-of-trade-idx-composite-index-down-103-5105817",
+"https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818"
 ],
-"last_run": 1798537559,
+"last_run": 1798537708,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"CrowdStrike приобретает Zscaler за $43,9 млрд, оплата полностью акциями. В материале разбираются расчёт сделки, синергия и риски.",
 "Чипы Nvidia обнаружены в иранских дронах, которые атакуют силы США, сообщает The New York Times.",
 "Биткоин вырос с $45 502 до более $48 000 между 15:24 и 17:00 по восточному времени. Трейдеры связывают ралли с заметками о криптографии для квантовой защиты, которые написал Claude от Anthropic.",
 "Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю.",
@@ -1544,7 +1543,8 @@
 "Goldman Sachs ожидает, что ФРС проведёт два повышения ставки, а к концу 2027 года — снижение. В банке менее оптимистичны насчёт рынков труда и жилья.",
 "По заголовку, Amazon готовит кредитную сделку с Nvidia на $80 млрд, связанную с чипами. Подробностей в новости нет.",
 "Спотовые биткоин-ETF в США получили $449 млн чистого притока за три дня и продолжают рождественское восстановление. По оценке James Butterfill из CoinShares, отток в этом году составил лишь 13% от чис",
-"Предварительный ущерб от взлома Coinbase оценили в $87,56 млн. Оценку дала аналитическая компания BitOK."
+"Предварительный ущерб от взлома Coinbase оценили в $87,56 млн. Оценку дала аналитическая компания BitOK.",
+"США расширили расследование по дверным ручкам Tesla до 3,7 млн автомобилей."
 ],
 "premarket_slot": "2026-12-28"
 }
