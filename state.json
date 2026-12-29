@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/mexico-stocks-higher-at-close-of-trade-spbmv-ipc-up-229-5095676",
 "https://www.investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-123-5095679",
 "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
 "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
@@ -1499,13 +1498,13 @@
 "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
 "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026",
 "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-001-5105960",
-"https://point.md/ru/novosti/obschestvo/v-sud-peredali-delo-ob-obmane-investorov-v-nedvizhimost-na-2-mln-leev/"
+"https://point.md/ru/novosti/obschestvo/v-sud-peredali-delo-ob-obmane-investorov-v-nedvizhimost-na-2-mln-leev/",
+"https://bitcoinmagazine.com/news/kazakhstan-launches-first-bitcoin"
 ],
-"last_run": 1798549774,
+"last_run": 1798550217,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"Tesla судят из-за смертельной аварии 2025 года, связанной с технологией помощи водителю.",
 "Nvidia в 2026 году инвестировала $70 млрд в компании, которые работают с её чипами, и это усиливает их зависимость от чипмейкера. CNBC называет Nvidia «центральным банком ИИ».",
 "Средний инвестор американских спотовых биткоин-ETF в убытке около 40%. С октября 2025 года из фондов вывели $14 млрд, запасы сократились примерно на 15% от пика — до 1,15 млн BTC (около $52 млрд), по ",
 "Трамп, по сообщениям, предупредил, что законопроект об ограничении экспорта передовых ИИ-чипов в Китай может вызвать «масштабную торговую войну».",
@@ -1544,7 +1543,8 @@
 "Предварительный ущерб от взлома Coinbase оценили в $87,56 млн. Оценку дала аналитическая компания BitOK.",
 "США расширили расследование по дверным ручкам Tesla до 3,7 млн автомобилей.",
 "Слабые аукционы казначейских облигаций США тянут вниз мировые облигационные рынки. Спрос со стороны крупных технокомпаний сталкивается с рекордным дефицитом бюджета и растущим инфляционным давлением.",
-"ТРАМП ЗАЯВИЛ, ЧТО У США «ПОЛНЫЙ КОНТРОЛЬ» НАД ОРМУЗСКИМ ПРОЛИВОМ. Иран ставит под сомнение готовность Вашингтона к переговорам, а с 14 декабря в районе пролива атакованы десятки судов. — Трамп"
+"ТРАМП ЗАЯВИЛ, ЧТО У США «ПОЛНЫЙ КОНТРОЛЬ» НАД ОРМУЗСКИМ ПРОЛИВОМ. Иран ставит под сомнение готовность Вашингтона к переговорам, а с 14 декабря в районе пролива атакованы десятки судов. — Трамп",
+"Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це"
 ],
 "premarket_slot": "2026-12-28"
 }
