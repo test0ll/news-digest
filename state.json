@@ -1,12 +1,5 @@
 {
 "seen": [
-"https://newsmaker.md/ru/prokurory-trebuyut-12-let-tyurmy-dlya-platona-po-delu-ob-izgotovlenii-poddelnoi-bankovskoi-karty-na-imya-byvshei-sudi",
-"https://www.investing.com/news/stock-market-news/france-stocks-higher-at-close-of-trade-cac-40-up-099-5095410",
-"https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-121-5095412",
-"https://www.investing.com/news/stock-market-news/italy-stocks-higher-at-close-of-trade-investingcom-italy-40-up-102-5095415",
-"https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-133-5095416",
-"https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-043-5095417",
-"https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-088-5095418",
 "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-084-5095419",
 "https://www.investing.com/news/stock-market-news/microsoft-speeds-up-postquantum-encryption-overhaul-after-nsa-warning-on-ai-threats-5095413",
 "https://newsmaker.md/ru/spustya-15-let-obeshanii-stroitelstvo-novoi-tyurmy-ostaetsya-strategicheskoi-investicziei-tofan-2027-god-doljen-stat-godom-otvetstvennosti",
@@ -1499,13 +1492,19 @@
 "https://www.investing.com/news/stock-market-news/why-is-acg-metals-stock-rallying-today-93CH-5105799",
 "https://www.investing.com/news/stock-market-news/why-is-jubilee-metals-stock-climbing-today-93CH-5105800",
 "https://www.investing.com/news/stock-market-news/why-is-cadeler-stock-rallying-today-93CH-5105801",
-"https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/"
+"https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
+"https://cryptoslate.com/selling-11000-in-stablecoins-could-trigger-two-irs-tax-forms-or-none-at-all/",
+"https://forklog.com/news/analitiki-otsenili-ushherb-ot-ataki-na-coinbase-v-87-6-mln",
+"https://bani.md/35-000-de-lei-in-amenzi-fiscul-a-prins-21-de-persoane-care-faceau-afaceri-ilegal/",
+"https://bani.md/directorul-interimar-si-unul-dintre-adjunctii-sai-printre-cei-patru-candidati-ramasi-in-cursa-pentru-sefia-drumurilor/",
+"https://bani.md/lituania-inlocuieste-vinieta-cu-taxa-pe-kilometru-pentru-transportatorii-de-marfuri-si-pasageri/",
+"https://forklog.com/dlya-bitkoin-koshelkov-predlozhili-standart-podderzhki-bip-360",
+"https://bani.md/revelion-cu-emotii-pe-piata-gazelor-preturile-europene-au-sarit-cu-aproape-71/"
 ],
-"last_run": 1798534847,
+"last_run": 1798535003,
 "prices_slot": "2026-12-28-19",
 "feeds_version": 3,
 "recent": [
-"Компания с Kosdaq, владеющая биткоинами, ожидает получить около 25,77 млн USDT от продажи. Итоговая сумма зависит от сделок на криптобирже. По заголовку, так может быть продано около 40% публично торг",
 "CrowdStrike приобретает Zscaler за $43,9 млрд, оплата полностью акциями. В материале разбираются расчёт сделки, синергия и риски.",
 "Чипы Nvidia обнаружены в иранских дронах, которые атакуют силы США, сообщает The New York Times.",
 "Биткоин вырос с $45 502 до более $48 000 между 15:24 и 17:00 по восточному времени. Трейдеры связывают ралли с заметками о криптографии для квантовой защиты, которые написал Claude от Anthropic.",
@@ -1544,7 +1543,8 @@
 "Bitmine Immersion Technologies за неделю увеличила запасы на 1106 ETH, до 6 117 059 ETH. Это около 5% предложения Ethereum. Цель достигнута через 17 месяцев после запуска стратегии накопления. Около 8",
 "Goldman Sachs ожидает, что ФРС проведёт два повышения ставки, а к концу 2027 года — снижение. В банке менее оптимистичны насчёт рынков труда и жилья.",
 "По заголовку, Amazon готовит кредитную сделку с Nvidia на $80 млрд, связанную с чипами. Подробностей в новости нет.",
-"Спотовые биткоин-ETF в США получили $449 млн чистого притока за три дня и продолжают рождественское восстановление. По оценке James Butterfill из CoinShares, отток в этом году составил лишь 13% от чис"
+"Спотовые биткоин-ETF в США получили $449 млн чистого притока за три дня и продолжают рождественское восстановление. По оценке James Butterfill из CoinShares, отток в этом году составил лишь 13% от чис",
+"Предварительный ущерб от взлома Coinbase оценили в $87,56 млн. Оценку дала аналитическая компания BitOK."
 ],
 "premarket_slot": "2026-12-28"
 }
