@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/morning-bid-nvidia-aims-for-sleeper-hit-of-the-holidays-5097480",
 "https://www.investing.com/news/stock-market-news/why-is-hyundai-motor-stock-surging-today-93CH-5097481",
 "https://www.investing.com/news/stock-market-news/microsofts-nadella-warns-ai-is-making-cyberattacks-easier-urges-cheaper-defences-5097482",
 "https://www.investing.com/news/stock-market-news/why-is-kia-stock-surging-today-93CH-5097483",
@@ -1499,13 +1498,13 @@
 "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss",
 "https://cryptoslate.com/ethereum-upgrade-could-leave-some-lido-validators-without-rewards-for-73-days/",
 "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1798582414,
+"last_run": 1798582709,
 "prices_slot": "2026-12-29-19",
 "feeds_version": 3,
 "recent": [
-"По сообщениям СМИ, SpaceX Илона Маска покупает ИИ-чипы Nvidia на $250 млрд. Часть выручки Nvidia останется в США на фоне внимания к экспорту чипов в Азию. Инвесторы пока без энтузиазма.",
 "Акции компаний, которые производят ИИ-чипы, с октября потеряли до половины своей стоимости, показало исследование.",
 "Citi ожидает, что выручка Anthropic превысит $1 трлн к 2031 году. Банк поддерживает целевую цену «$185» за акцию.",
 "Ценовой индикатор, на который ориентируется ФРС, в ноябре показал устойчивую инфляцию без учёта нефти. Подешевевший бензин немного смягчил картину, но США движутся к самой высокой инфляции за четыре г",
@@ -1544,7 +1543,8 @@
 "Казахстан запустил первый стратегический проект майнинга биткоина для государственного криптовалютного резерва на $700 млн. Проект объявил вице-премьер Жаслан Мадиев. Правила торговли ограниченными це",
 "Акции Lifezone Metals растут после продажи доли в проекте Kabanga Nickel на $831 млн.",
 "Google сообщила в регуляторной подаче, что злоумышленник с помощью учётной записи сотрудника украл код двух популярных ИИ-моделей компании из тестовой среды на прошлой неделе.",
-"Судья Лорна Шофилд дала CFTC семь дней на исполнение решения и приостановила одобрение контрактов с дневным объёмом торгов выше $1 млрд. Речь о бессрочных фьючерсах на отдельные акции у Coinbase (COIN"
+"Судья Лорна Шофилд дала CFTC семь дней на исполнение решения и приостановила одобрение контрактов с дневным объёмом торгов выше $1 млрд. Речь о бессрочных фьючерсах на отдельные акции у Coinbase (COIN",
+"Strategy докупила 2 500 BTC, но запасы биткоина на акцию упали на 5%. За четыре недели компания потратила $1,17 млрд на выкуп привилегированных акций, что более чем в 10 раз больше, чем на биткоин."
 ],
 "premarket_slot": "2026-12-29"
 }
