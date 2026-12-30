@@ -1,9 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/economy-news/us-senate-confirms-key-treasury-department-officials-5098598",
-"https://bitcoinmagazine.com/news/bitwise-says-quantum-progress-lifts-odds",
-"https://newsmaker.md/ru/v-moldove-operatora-yandex-go-obyazali-smenit-vladelcza-v-techenie-90-dnei-povliyaet-li-eto-na-tarify-taksi",
-"https://www.theblock.co/news/markets/2026-12-21-strategy-buys-1500-bitcoin-855000-btc-strive-bitmine-456324",
 "https://cryptoslate.com/tethers-55-million-usdt-wind-down-reveals-a-growing-liquidity-divide/",
 "https://ipn.md/ru/produkty-pitaniya-iz-tretih-stran-budut-vvozit-v-moldovu-tolko-ot-proizvoditelej-odobrennyh-es/",
 "https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606",
@@ -1499,9 +1495,13 @@
 "https://www.investing.com/news/stock-market-news/israel-stocks-higher-at-close-of-trade-ta-35-up-014-5107572",
 "https://www.investing.com/news/stock-market-news/norway-stocks-lower-at-close-of-trade-oslo-obx-down-013-5107574",
 "https://www.investing.com/news/economy-news/eia-us-crude-stocks-rise-gasoline-inventories-fall-5107576",
-"https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+"https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+"https://www.investing.com/news/stock-market-news/amazon-keeps-raising-the-rent-on-nvidias-chips-but-not-on-its-own-5107599",
+"https://www.investing.com/news/stock-market-news/why-is-nebius-stock-sliding-today-93CH-5107601",
+"https://www.investing.com/news/stock-market-news/why-is-lam-research-stock-sliding-today-93CH-5107603",
+"https://www.investing.com/news/stock-market-news/denmark-stocks-higher-at-close-of-trade-omx-copenhagen-20-up-011-5107615"
 ],
-"last_run": 1798648066,
+"last_run": 1798648602,
 "prices_slot": "2026-12-30-07",
 "feeds_version": 3,
 "recent": [
