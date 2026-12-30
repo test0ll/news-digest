@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://cryptoslate.com/adam-back-thinks-satoshi-will-move-his-bitcoin-what-would-that-actually-prove/",
 "https://www.investing.com/news/stock-market-news/anthropic-is-taking-over-the-ai-trade-nvidia-still-powers-it-5098660",
 "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-077-5098663",
 "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-064-5098665",
@@ -1499,9 +1497,11 @@
 "https://www.investing.com/news/stock-market-news/portugal-stocks-higher-at-close-of-trade-psi-up-009-5107646",
 "https://www.investing.com/news/stock-market-news/spain-stocks-higher-at-close-of-trade-ibex-35-up-005-5107647",
 "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-006-5107648",
-"https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052"
+"https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+"https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+"https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
 ],
-"last_run": 1798651396,
+"last_run": 1798651530,
 "prices_slot": "2026-12-30-19",
 "feeds_version": 3,
 "recent": [
