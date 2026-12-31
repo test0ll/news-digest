@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/cantor-fitzgerald-downgrades-four-ai-infrastructure-stocks-what-to-monitor-93CH-5098827",
 "https://www.investing.com/news/stock-market-news/mining-stocks-outlook-for-2027-kinross-gold-leads-on-valuation-93CH-5098829",
 "https://www.investing.com/news/stock-market-news/freight-sector-outlook-for-2027-xpo-csx-and-rail-stocks-after-the-cycle-turn-93CH-5098830",
 "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
@@ -1499,13 +1498,13 @@
 "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
 "https://www.investing.com/news/economy-news/china-extends-tariff-suspensions-on-canadian-farm-seafood-goods-through-2028-5108448",
 "https://www.investing.com/news/stock-market-news/asia-stocks-ease-on-ai-worries-fed-tightening-outlook-annual-gains-intact-5108449",
-"https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453"
+"https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453",
+"https://www.investing.com/news/economy-news/trump-signs-legislation-banning-chinese-cars-from-us-market-reuters-reports-5108456"
 ],
-"last_run": 1798690679,
+"last_run": 1798691759,
 "prices_slot": "2026-12-30-19",
 "feeds_version": 3,
 "recent": [
-"США и Китай продлили торговое перемирие до 10 июля. Одновременно Трамп рассматривает законопроект об ужесточении экспортного контроля за ИИ-чипами.",
 "Акции XPLR Infrastructure (XIFR) выросли на новости о сделке с Ares: цена поглощения составит $11 за unit.",
 "Акции Oracle растут сегодня. Причина в источнике не указана.",
 "Биткоин приблизился к $50 000 на фоне снижения геополитической напряжённости. Низкая торговая активность на Рождество и слабый спрос на спотовые ETF могут поставить под угрозу восстановление.",
@@ -1544,7 +1543,8 @@
 "Годовой темп выручки Palantir от системы управления полем боя Mavin AI превысил $1 млрд. По оценке аналитика William Blair Луи ДиПалмы, в 2027 году выручка от Пентагона в этом направлении может выраст",
 "Биткоин на короткое время поднялся выше $51 000. За это движение ликвидировано шорт-позиций по BTC на $350 млн. Рост пришёлся на новости о квантовой безопасности и ястребиный протокол заседания ФРС.",
 "Трамп рассматривает новые удары по Ирану на фоне напряжённости в Ормузском проливе, которая может привести к эскалации.",
-"США введут 15%-ную пошлину на импорт рафинированной меди. Цены на металл резко выросли."
+"США введут 15%-ную пошлину на импорт рафинированной меди. Цены на металл резко выросли.",
+"Трамп подписал законопроект, запрещающий китайские автомобили на рынке США, сообщает Reuters."
 ],
 "premarket_slot": "2026-12-30"
 }
