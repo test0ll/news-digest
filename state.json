@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://bitcoinmagazine.com/news/coinbase-ceo-brian-armstrong-says-bitcoin",
 "https://www.investing.com/news/economy-news/dollar-holds-ground-ahead-of-key-us-inflation-reading-5099269",
 "https://www.investing.com/news/stock-market-news/tamron-shares-plunge-17-after-sony-scraps-takeover-proposal-5099324",
 "https://www.investing.com/news/economy-news/south-korea-upgrades-2027-growth-outlook-as-ai-chip-demand-surges-5099335",
@@ -1499,13 +1498,13 @@
 "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-eye-sixth-yearly-gain-as-miners-rally-on-copper-surge-5108505",
 "https://point.md/ru/novosti/proisshestviya/v-moldove-muzhchina-domogalsia-rebenka-v-trolleibuse-emu-dali-10-let-tiur-my/",
 "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://forklog.com/base-vozglavila-rejting-l2-setej-ethereum-po-chislu-tranzaktsij"
+"https://forklog.com/base-vozglavila-rejting-l2-setej-ethereum-po-chislu-tranzaktsij",
+"https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
 ],
-"last_run": 1798707637,
+"last_run": 1798707785,
 "prices_slot": "2026-12-31-07",
 "feeds_version": 3,
 "recent": [
-"Акции XPLR Infrastructure (XIFR) выросли на новости о сделке с Ares: цена поглощения составит $11 за unit.",
 "Акции Oracle растут сегодня. Причина в источнике не указана.",
 "Биткоин приблизился к $50 000 на фоне снижения геополитической напряжённости. Низкая торговая активность на Рождество и слабый спрос на спотовые ETF могут поставить под угрозу восстановление.",
 "Акции Anthropic выросли, и капитализация компании снова превысила $2 трлн. ИИ-агенты Anthropic начали распределять работу между собой.",
@@ -1544,7 +1543,8 @@
 "Биткоин на короткое время поднялся выше $51 000. За это движение ликвидировано шорт-позиций по BTC на $350 млн. Рост пришёлся на новости о квантовой безопасности и ястребиный протокол заседания ФРС.",
 "Трамп рассматривает новые удары по Ирану на фоне напряжённости в Ормузском проливе, которая может привести к эскалации.",
 "США введут 15%-ную пошлину на импорт рафинированной меди. Цены на металл резко выросли.",
-"Трамп подписал законопроект, запрещающий китайские автомобили на рынке США, сообщает Reuters."
+"Трамп подписал законопроект, запрещающий китайские автомобили на рынке США, сообщает Reuters.",
+"Доходность 10-летних казначейских облигаций США выросла выше 5,1% на фоне подорожания нефти из-за сообщений об Иране. Главный ориентир для американских кредитов может впервые с 2001 года закрыть год в"
 ],
 "premarket_slot": "2026-12-30"
 }
