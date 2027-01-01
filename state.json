@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-chubb-stock-climbing-today-93CH-5100709",
 "https://www.investing.com/news/stock-market-news/sp-cuts-nvidia-credit-rating-slaps-negative-outlook-amid-governance-concerns-5100715",
 "https://www.investing.com/news/stock-market-news/why-is-space-exploration-technologies-stock-sliding-today-93CH-5100717",
 "https://www.investing.com/news/stock-market-news/gm-taps-google-cloud-and-gemini-for-nextgeneration-onstar-ai-assistant-5100722",
@@ -1499,9 +1498,10 @@
 "https://cryptoslate.com/bitcoin-core-fixes-a-bug-that-could-leave-a-multisig-payment-one-signature-short/",
 "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://point.md/ru/novosti/v-mire/postavki-gaza-iz-rossii-v-evropu-po-truboprovodam-budut-prodolzhat-sia-do-oseni-2027-goda/",
-"https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check"
+"https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check",
+"https://cointelegraph.com/news/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1798819592,
+"last_run": 1798820249,
 "prices_slot": "2027-01-01-07",
 "feeds_version": 3,
 "recent": [
