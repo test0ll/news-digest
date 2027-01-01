@@ -1501,7 +1501,7 @@
 "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
 "https://point.md/ru/novosti/v-mire/postavki-gaza-iz-rossii-v-evropu-po-truboprovodam-budut-prodolzhat-sia-do-oseni-2027-goda/"
 ],
-"last_run": 1798810594,
+"last_run": 1798812027,
 "prices_slot": "2027-01-01-07",
 "feeds_version": 3,
 "recent": [
@@ -1546,5 +1546,5 @@
 "Биткоин упал ниже $50 000 за несколько часов до конца 2026 года. По итогам года он снизился на 43,6%, в декабре — на 17,2%.",
 "Американские спотовые биткоин-ETF впервые за год получили чистый отток $7,3 млрд. В последнюю торговую неделю 2026 года приток составил $155,9 млн, а биткоин за год подешевел более чем на 43%."
 ],
-"premarket_slot": "2026-12-31"
+"premarket_slot": "2027-01-01"
 }
