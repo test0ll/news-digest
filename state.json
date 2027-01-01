@@ -1,6 +1,5 @@
 {
 "seen": [
-"https://www.investing.com/news/stock-market-news/why-is-western-digital-stock-sliding-today-93CH-5100686",
 "https://www.investing.com/news/stock-market-news/why-is-seagate-technology-stock-sliding-today-93CH-5100689",
 "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
 "https://point.md/ru/novosti/ekonomika/za-rastamozhku-nedorogikh-posylok-v-moldove-prikhoditsia-platit-bolee-100-leev/",
@@ -1499,13 +1498,13 @@
 "https://point.md/ru/novosti/v-mire/tseny-na-elektrichestvo-v-evrope-vzleteli-do-maksimuma-s-2022-goda/",
 "https://bani.md/rezervele-valutare-se-apropie-de-58-miliarde-de-euro-unde-isi-tine-bnm-miliardele/",
 "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-"https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676"
+"https://www.investing.com/news/economy-news/binance-wallet-suspends-crypto-relay-services-after-security-incident-5109676",
+"https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
 ],
-"last_run": 1798805722,
+"last_run": 1798806506,
 "prices_slot": "2027-01-01-07",
 "feeds_version": 3,
 "recent": [
-"Хакеры из КНДР взломали компьютеры двух руководителей Binance, после чего другая группа похитила $6,3 млрд, сообщает WSJ. Хакеры также получили доступ к данным инвесторов, основателей и сотрудников др",
 "Трамп заявил, что не подпишет законопроект об ограничении экспорта ИИ-чипов в Китай, но позволит ему стать законом без своей подписи.",
 "Трамп призывает снизить ставки: «ФРС, А НЕ КИТАЙ, РОССИЯ ИЛИ КТО-ЛИБО ДРУГОЙ, — НАШ ГЛАВНЫЙ И САМЫЙ ОПАСНЫЙ ВРАГ». — Трамп",
 "Mt. Gox перевёл биткоины на сумму $1,66 млрд на новые кошельки после шестимесячной паузы. Получатели уже переслали BTC на другие новые адреса без истории транзакций.",
@@ -1544,7 +1543,8 @@
 "Акции JetBlue и Frontier упали более чем на 11% на фоне роста нефти, который бьёт по авиакомпаниям и круизным операторам.",
 "Акции Nvidia по итогам 2026 года упали на 28%, компания потеряла $1,3 трлн рыночной капитализации.",
 "Трамп повысил пошлины на автомобили из Канады до 35%. Белый дом объяснил решение «ответными действиями Канады, которые подрывают национальную безопасность США».",
-"Индекс S&P 500 по итогам 2026 года вырос, несмотря на убытки в последние четыре месяца года."
+"Индекс S&P 500 по итогам 2026 года вырос, несмотря на убытки в последние четыре месяца года.",
+"Биткоин упал ниже $50 000 за несколько часов до конца 2026 года. По итогам года он снизился на 43,6%, в декабре — на 17,2%."
 ],
 "premarket_slot": "2026-12-31"
 }
