@@ -1,7 +1,5 @@
 {
 "seen": [
-"https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-"https://bitcoinmagazine.com/news/nomad-exploiter-pleads-guilty-laundering",
 "https://cryptoslate.com/flares-148-million-xrp-vault-reveals-why-backing-and-liquidity-are-different/",
 "https://www.investing.com/news/stock-market-news/crypto-stocks-rally-as-bitcoin-jumps-on-anthropic-quantum-research-5101363",
 "https://www.investing.com/news/stock-market-news/us-judge-blocks-new-york-city-delivery-driver-protection-law-in-win-for-amazon-uber-5101372",
@@ -1499,13 +1497,14 @@
 "https://www.cnbc.com/2027/01/02/berkshire-beats-sp-500-in-2026-by-biggest-margin-in-four-years.html",
 "https://www.investing.com/news/stock-market-news/tesla-beats-quarterly-delivery-estimates-5109759",
 "https://forklog.com/bitkoin-vernulsya-vyshe-47000-posle-snizheniya-do-46346",
-"https://forklog.com/v-interfejse-bitcoin-core-32-2-vernuli-format-psbt-v0"
+"https://forklog.com/v-interfejse-bitcoin-core-32-2-vernuli-format-psbt-v0",
+"https://cryptoslate.com/ethereums-stablecoin-lead-grew-by-6-billion-as-tron-lost-3-billion-in-usdt/",
+"https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html"
 ],
-"last_run": 1798901072,
+"last_run": 1798901216,
 "prices_slot": "2027-01-02-07",
 "feeds_version": 3,
 "recent": [
-"Mt. Gox перевёл биткоины на сумму $1,66 млрд на новые кошельки после шестимесячной паузы. Получатели уже переслали BTC на другие новые адреса без истории транзакций.",
 "Биткоин опустился до $47 700 и ниже $48 000 после заявления президента США Дональда Трампа о военной операции против Кубы.",
 "Strategy может израсходовать 94% своих гибких денежных средств на одно погашение долга. Покрытие процентов и дивидендов составляет 3,8 года, а первый вариант погашения способен поглотить почти весь ги",
 "Минфин Молдовы с 28 декабря запускает новую эмиссию государственных ценных бумаг (VMS) для физлиц через платформу eVMS.md. Годовая доходность составит 9,05–9,20%, как в предыдущем выпуске, но она оста",
@@ -1544,7 +1543,8 @@
 "Индекс S&P 500 по итогам 2026 года вырос, несмотря на убытки в последние четыре месяца года.",
 "Биткоин упал ниже $50 000 за несколько часов до конца 2026 года. По итогам года он снизился на 43,6%, в декабре — на 17,2%.",
 "Американские спотовые биткоин-ETF впервые за год получили чистый отток $7,3 млрд. В последнюю торговую неделю 2026 года приток составил $155,9 млн, а биткоин за год подешевел более чем на 43%.",
-"Цены на нефть выросли, биткоин снизился после новых ударов США и Израиля по Ирану. Американские биржи закрыты из-за Новогоднего праздника, нефть котируется на офшорных платформах, таких как Hyperliqui"
+"Цены на нефть выросли, биткоин снизился после новых ударов США и Израиля по Ирану. Американские биржи закрыты из-за Новогоднего праздника, нефть котируется на офшорных платформах, таких как Hyperliqui",
+"Tesla поставила 511 000 автомобилей в четвёртом квартале и 1,84 млн за 2026 год. Акции компании по итогам года подешевели впервые с 2022 года на фоне усиления конкуренции, особенно в Китае."
 ],
 "premarket_slot": "2027-01-01"
 }
